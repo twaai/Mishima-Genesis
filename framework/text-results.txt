@@ -1,0 +1,31 @@
+{
+  "ticket": {
+    "source": "pattern:reference",
+    "clean": "upper"
+  },
+  "email": {
+    "source": "pattern:email",
+    "clean": "lower"
+  },
+  "queue": {
+    "keywords": {
+      "login": "Accounts",
+      "invoice": "Billing",
+      "parcel": "Delivery"
+    }
+  }
+}
+{'record': 10000, 'review': 1000}
+support 11000 checks passed
+{
+  "location": {
+    "source": "field:bin",
+    "clean": "upper"
+  },
+  "item": {
+    "source": "field:product",
+    "clean": "lower"
+  }
+}
+{'record': 2000, 'review': 0}
+stock 2000 checks passed

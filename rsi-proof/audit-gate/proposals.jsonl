@@ -1,0 +1,10 @@
+{"iteration": 1, "source": "DIAG-00", "weakest_stage": "risk_charge", "formula": "cr*(cl+cy)", "signature": ["risk_charge", "cr*(cl+cy)"], "decision": "REJECT"}
+{"iteration": 2, "source": "iter01", "weakest_stage": "net_quote", "formula": "rc+bc*rc", "signature": ["net_quote", "rc+bc*rc"], "decision": "REJECT"}
+{"iteration": 3, "source": "iter02", "weakest_stage": "net_quote", "formula": "prod", "signature": ["net_quote", "prod"], "decision": "REJECT"}
+{"iteration": 4, "source": "iter03", "weakest_stage": "base_cost", "formula": "fs*(fs+br)", "signature": ["base_cost", "fs*(fs+br)"], "decision": "REJECT"}
+{"iteration": 5, "source": "iter04", "weakest_stage": "base_cost", "formula": "prod", "signature": ["base_cost", "prod"], "decision": "REJECT"}
+{"iteration": 6, "source": "iter05", "weakest_stage": "net_quote", "formula": "bc-rc", "signature": ["net_quote", "bc-rc"], "decision": "REJECT"}
+{"iteration": 7, "source": "iter06", "weakest_stage": "net_quote", "formula": "bc*bc-rc", "signature": ["net_quote", "bc*bc-rc"], "decision": "REJECT"}
+{"iteration": 8, "source": "iter07", "weakest_stage": "risk_charge", "formula": "sum", "signature": ["risk_charge", "sum"], "decision": "REJECT"}
+{"iteration": 9, "source": "iter08", "weakest_stage": "risk_charge", "formula": "cy*(cl+cr)", "signature": ["risk_charge", "cy*(cl+cr)"], "decision": "REJECT"}
+{"iteration": 10, "source": "iter09", "weakest_stage": "base_cost", "formula": "fs*(fs-br)", "signature": ["base_cost", "fs*(fs-br)"], "decision": "REJECT"}

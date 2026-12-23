@@ -1,0 +1,1 @@
+Build a document assistant with separate workspaces called "Customer support" and "Engineering".

@@ -1,0 +1,137 @@
+MISHIMA GENESIS v1.11 | INTENT-ROUTING STUDY PROTOCOL
+Locked before scoring the final held-out test split. See limitations at the end: this is a
+fresh authored benchmark, not a formal preregistration or an untouched natural-user sample.
+
+QUESTION
+Does a small locally trained intent model measurably help deterministic offline routing on
+unseen requests? Keep it in the product only if the pre-specified test criterion passes.
+The product's deterministic router is not changed while this study runs.
+
+RELATIONSHIP TO THE PROTOTYPE
+An earlier temporary prototype dataset was inspected before this protocol was written. That
+prototype had flaws: proposal requests lacked named integer values, its baseline was not a
+faithful mirror of live routing, and wordings were inspected. Therefore the final protocol,
+model grid, decision rule and final dataset below were fixed first; final dev/test wording
+templates were freshly authored and checked for disjointness, and the final test split is
+scored once. We do not claim blindness to broad task design or formal preregistration.
+
+DATA (synthetic, authored, data-only)
+Files: intent_data/train.jsonl (300 rows), dev.jsonl (100 rows), test.jsonl (300 rows).
+Every row has fields template, intent, text, selected. Only export_code rows have
+selected=true; selected is the fixture's prior-tool-selection flag. No logs, chats, database,
+credentials or private data are used. JSONL is UTF-8 with one JSON object per line.
+Locked SHA-256:
+  train.jsonl 82e92ff621b75096547e1dd4ec787d3eb2d89bd943f403b12ae4c36e8313c785
+  dev.jsonl   10f958e930237df7073ecd76727f400ce1d843cc6ee92a0dc079fb7fb6c7e504
+  test.jsonl  8b483b76b1662cc3619691cd0ff48e66bd0fbeafd72dc45a5400d17e4b5d9831
+  combined   0cc5e75f6cb3f6fb11014bc9d5ae18dfb80b54f345557dca61b32083c02531c3
+Combined = SHA-256 of the concatenated split hashes in train,dev,test order (ASCII).
+
+Split design:
+- 10 balanced intents (30 test, 10 dev, 30 train rows per intent).
+- 120 train / 100 dev / 120 test wording-template IDs; 340 total. A template ID names a
+  phrasing frame, with repeated rows varying CSV values, numeric assignments, tails or
+  capitalized/Please/Can-you variants. Template IDs and normalized texts are disjoint across
+  splits (0 overlap). Lexical/bigram overlap is measured and reported, not denied.
+- fit_formula attaches one of 6 train / 5 dev / 6 test small integer CSVs with a target column.
+- saved_calc uses named integer assignments. Saved-tool field triples in the fixture library:
+  train w/h/waste, price/units/refund, depth/radius/height, distance/speed/delay,
+  hours/power/offset; dev-only length/width/thickness; test-only principal/rate/years and
+  score/bonus/penalty. The 8 triples are in the deterministic fixture library; the model
+  never reads the library. Dev/test triples are not used by train saved_calc rows.
+- export_code gives a follow-up export request with selected=true (no saved values repeated).
+- events_project, connector_project, notes_project, energy_project and factory_project use
+  product-related paraphrases, including synonyms deterministic cues miss (e.g. power,
+  electricity, kilowatt, plant, production, journal, memo, message bus).
+- tool_proposal uses named integer field pairs, including unseen field names and phrasings
+  that do not match capabilities.WANT; the deterministic baseline may therefore refuse them.
+- help is general non-offline chatter/recipes/facts, deliberately including cue-word questions
+  (energy, events, providers, notes, manufacturing, documents) that deterministic regexes
+  can misroute.
+
+INTENT DEFINITIONS (desired product action)
+fit_formula: fit an integer formula from CSV with target column.
+saved_calc: evaluate a saved formula using named integer inputs.
+export_code: export the selected saved tool as Python code/ZIP.
+events_project: Python event/pubsub/message framework project.
+connector_project: provider/model/API connector project.
+notes_project: notes/journal/document assistant project.
+energy_project: energy/electricity/power/kWh calculator.
+factory_project: factory/plant/manufacturing/production calculator.
+tool_proposal: record a non-executable data-only tool contract from named inputs.
+help: no offline buildable action; answer/refuse conversationally.
+
+FIXTURE AND DETERMINISTIC BASELINE
+Fixture: connection present, not learning, no pending context; eight fixture skills from
+the five train triples plus the dev and two test triples above; context is {} except selected={valid saved
+tool} when row selected=true. The baseline is a pure function mirroring live v1.10/v1.11
+precedence in workspace.respond, registry.route and capabilities:
+1. CSV target header line -> fit_formula (overrides all chat routing).
+2. registry.route when connection and not learning:
+   exact named saved-tool field set -> saved_calc; otherwise wants_proposal(text) with named
+   values and no conflict -> tool_proposal. (Field names were chosen so non-proposal rows do
+   not accidentally collide with fixture saved fields; test_intent_study checks every split
+   row against live routing.)
+3. selected=true and export word (turn/convert/make/python/module/package/zip/export/
+   download/calculator/code) and no other-project cue -> export_code.
+4. events?/pubsub/publish/subscribe cue -> events_project.
+5. connector/providers? cue -> connector_project.
+6. documents?/notes? cue -> notes_project.
+7. energy|manufacturing cue -> energy_project if "energy" in text else factory_project.
+8. otherwise deterministic offline refusal -> help.
+All 700 rows are checked against actual workspace.respond routing branch logic with only
+downstream build/export execution stubbed.
+
+MODEL (local, stdlib only)
+Multinomial Naive Bayes implemented in intent_model.py (intent_study.py uses it; product is
+untouched unless the decision passes). Features: lowercase [a-z0-9]+ tokens, pure digit runs
+replaced by <num>, plus adjacent bigram tokens; add-alpha multinomial likelihood with a
+uniform prior over observed feature vocab. Trained only on train.jsonl. No external model,
+hosted service, pretrained weights, embeddings or new dependency.
+
+DEV SELECTION ONLY (test not loaded for tuning)
+Alpha grid fixed: 0.05, 0.1, 0.25, 0.5, 1.0, 2.0, 5.0. Select by highest dev accuracy, then
+lowest dev log loss, then higher alpha. Threshold grid fixed: 0.50, 0.60, 0.70, 0.75, 0.80,
+0.85, 0.90, 0.95, 0.97, 0.99. Hybrid policy: if deterministic output is not help, keep it;
+if deterministic output is help, consult the model, and override only when the predicted
+label is one of the five buildable project intents and confidence >= threshold. On dev,
+among thresholds with harmful misroutes <= deterministic harmful misroutes, pick highest
+accuracy (tie: higher threshold); if none is safe, pick the highest threshold.
+
+EVALUATION ON LOCKED TEST (scored once)
+Report deterministic, model-alone and hybrid accuracy, macro F1, harmful misroutes (true help
+predicted non-help plus cross-action non-help confusion), help false positives, cross-action
+errors, missed-to-help, per-intent accuracy, confusion/error counts. Harmful does not count
+missed_to_help. Report cold-start rows with no normalized 4-token sequence shared with train
+and lexical/bigram unseen-token overlap. Paired differences and 95% percentile bootstrap CIs:
+primary = paired template-cluster bootstrap (resample template IDs; 5000 draws, seed
+20261223); example-level bootstrap reported descriptively. Paired gained/lost counts are
+reported. intent-paired.csv contains per-test-row baseline/model/confidence/hybrid.
+
+PRE-SPECIFIED DECISION (all on locked test)
+ADOPT the model as a conservative offline fallback only if ALL hold:
+1. hybrid accuracy - deterministic accuracy >= +0.03 (+3.0 percentage points);
+2. lower bound of the 95% paired template-cluster bootstrap CI for hybrid - deterministic > 0;
+3. hybrid harmful misroutes <= deterministic harmful misroutes.
+Otherwise DO NOT ADOPT; modify no runtime routing. Do not tune features, alpha, threshold
+or dataset after seeing test scores. The pure model is never deployed: even if adopted, only
+the conservative 5-project-intent hybrid fallback is wired in, only when deterministic would
+refuse, learning is off, no tool context is active, and model confidence >= chosen threshold.
+
+REPRODUCE
+From the project directory: python -B intent_study.py
+Writes intent-results.txt and intent-paired.csv; hash constants in intent_study.py must match
+the checked-in JSONL or run_study raises. Tests: test_intent_study.py.
+
+LIMITATIONS
+Synthetic templates authored by the developer, not real user logs; 10 single-label intents;
+small set of saved-tool fixtures; CSV examples and numeric assignments are synthetic. Many
+test prompts share task vocabulary or sentence patterns with train; lexical overlap and
+cold-start slices are reported so gains are not overstated. The prototype was seen before
+this protocol, and the final test was authored and inspected for disjointness before model
+scoring, so this is not formal preregistration or a human-blind holdout. The model uses bag-
+of-words features and has no negation, syntax, compositional or multi-intent understanding;
+confidence is not calibration-tested; the fixture does not cover workflows, pending prompts,
+ambiguous saved-tool collisions, learning mode, model chat or arbitrary natural requests.
+Any measured gain applies to this authored benchmark and must not be claimed as general
+routing intelligence or recursive self-improvement.

@@ -1,0 +1,10 @@
+Eligible: 1/1 | Selected: net
+energy : ((((generated * hours) - startup) - (draw * hours)) * sites) | ignored: ['temp'] | tested: 4800
+Previous solver and net-only control both failed to fit.
+20/20 renamed training sets, 1000 probe predictions matched. Inconsistent data rejected.
+Unseen rows: 50000 | mismatches: 0
+factory : ((((output * batches) - reserve) - (rejects * batches)) - scrap) | ignored: ['shift'] | tested: 4800
+Previous solver and net-only control both failed to fit.
+20/20 renamed training sets, 1000 probe predictions matched. Inconsistent data rejected.
+Unseen rows: 50000 | mismatches: 0
+PASS: ambiguous inputs and unrelated task rejected

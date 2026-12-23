@@ -1,0 +1,30 @@
+{"text": "Please email another invoice", "label": "Billing"}
+{"text": "Who changed the bill amount?", "label": "Billing"}
+{"text": "Why was the charge doubled?", "label": "Billing"}
+{"text": "Where did our payment go?", "label": "Billing"}
+{"text": "I can sign in now, but this charge is unfamiliar", "label": "Billing"}
+{"text": "Parcel arrived; the bill seems excessive", "label": "Billing"}
+{"text": "Not a password issue. The invoice is blank", "label": "Billing"}
+{"text": "The package is fine but payment was taken twice", "label": "Billing"}
+{"text": "My card got debited twice", "label": "Billing"}
+{"text": "I want a refund for my parcel", "label": "Billing"}
+{"text": "Please unlock this login", "label": "Accounts"}
+{"text": "My new password fails", "label": "Accounts"}
+{"text": "How do I sign in from home?", "label": "Accounts"}
+{"text": "The account has been disabled", "label": "Accounts"}
+{"text": "The bill is correct; reset my password", "label": "Accounts"}
+{"text": "Not about tracking. My login expired", "label": "Accounts"}
+{"text": "The parcel arrived but I cannot sign in", "label": "Accounts"}
+{"text": "Invoice resolved. Account disabled", "label": "Accounts"}
+{"text": "Cannot authenticate on mobile", "label": "Accounts"}
+{"text": "I need credentials to read my invoice", "label": "Accounts"}
+{"text": "Please locate the parcel", "label": "Delivery"}
+{"text": "When does the shipment arrive?", "label": "Delivery"}
+{"text": "Tracking has not updated", "label": "Delivery"}
+{"text": "A package was left outside", "label": "Delivery"}
+{"text": "The invoice is fine but the shipment is overdue", "label": "Delivery"}
+{"text": "No problem with my login; the parcel was stolen", "label": "Delivery"}
+{"text": "My payment went through. Lost package", "label": "Delivery"}
+{"text": "Password reset worked, but where is tracking?", "label": "Delivery"}
+{"text": "The courier missed our street", "label": "Delivery"}
+{"text": "Paid the invoice but the box never came", "label": "Delivery"}

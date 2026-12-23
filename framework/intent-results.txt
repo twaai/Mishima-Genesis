@@ -1,0 +1,58 @@
+Mishima Genesis v1.11 | Intent-routing study
+Synthetic authored benchmark; protocol in INTENT-STUDY.txt. Test not used for alpha or threshold selection.
+Dataset: 300 train / 100 dev / 300 test requests; 10 balanced intents; 120 / 100 / 120 wording templates.
+SHA-256 train 82e92ff621b75096547e1dd4ec787d3eb2d89bd943f403b12ae4c36e8313c785
+SHA-256 dev   10f958e930237df7073ecd76727f400ce1d843cc6ee92a0dc079fb7fb6c7e504
+SHA-256 test  8b483b76b1662cc3619691cd0ff48e66bd0fbeafd72dc45a5400d17e4b5d9831
+Combined dataset digest 0cc5e75f6cb3f6fb11014bc9d5ae18dfb80b54f345557dca61b32083c02531c3 (locked constants verified: True)
+Split overlap: templates train/dev, train/test, dev/test = 0, 0, 0; normalized texts = 0, 0, 0.
+Model: multinomial Naive Bayes; lowercase alphanumeric unigram + adjacent-bigram features; digit runs -> <num>.
+Selected alpha on dev: 0.05 (dev accuracy 98.0%, dev log loss 0.099); vocab 857, observed feature tokens 5092, stored label-feature entries 1086.
+Alpha grid (dev only):
+  * alpha=0.05 dev_acc=98.0% dev_logloss=0.099
+    alpha=0.1  dev_acc=97.0% dev_logloss=0.094
+    alpha=0.25 dev_acc=96.0% dev_logloss=0.094
+    alpha=0.5  dev_acc=95.0% dev_logloss=0.103
+    alpha=1.0  dev_acc=95.0% dev_logloss=0.126
+    alpha=2.0  dev_acc=94.0% dev_logloss=0.180
+    alpha=5.0  dev_acc=91.0% dev_logloss=0.328
+Dev selection (not test): deterministic acc 70.0%, harmful 3; model acc 98.0%; hybrid threshold 0.99 (rule: maximum dev accuracy with harmful misroutes <= deterministic; tie-break higher threshold).
+Threshold grid (dev only; hybrid consults the model only when deterministic would reply 'help'):
+    threshold=0.5  dev_acc=93.0% dev_harmful=4
+    threshold=0.6  dev_acc=91.0% dev_harmful=4
+    threshold=0.7  dev_acc=91.0% dev_harmful=4
+    threshold=0.75 dev_acc=91.0% dev_harmful=4
+    threshold=0.8  dev_acc=91.0% dev_harmful=4
+    threshold=0.85 dev_acc=90.0% dev_harmful=4
+    threshold=0.9  dev_acc=90.0% dev_harmful=4
+    threshold=0.95 dev_acc=90.0% dev_harmful=4
+    threshold=0.97 dev_acc=89.0% dev_harmful=4
+  * threshold=0.99 dev_acc=86.0% dev_harmful=3
+Test results (locked split, scored once):
+  predictor       accuracy  macroF1  harmful  help_FP  cross_action  missed_to_help
+  deterministic    56.0%  0.597      6        6            0            126
+  model alone      96.3%  0.963     11        1           10              0
+  hybrid           86.7%  0.864     10        7            3             30
+  counts: baseline 168/300, model 289/300, hybrid 260/300.
+Paired hybrid - deterministic: +30.7pp; gained 93, lost 1; cluster bootstrap 95% CI [+21.4pp, +39.8pp] (120 templates, 5000 draws, seed 20261223); example bootstrap 95% CI [+25.3pp, +36.0pp].
+Paired model alone - deterministic: +40.3pp; gained 124, lost 3; cluster bootstrap 95% CI [+30.3pp, +50.3pp] (120 templates, 5000 draws, seed 20261223); example bootstrap 95% CI [+34.7pp, +46.0pp].
+Per-intent accuracy (deterministic / model alone / hybrid):
+  fit_formula        100.0% / 100.0% / 100.0%  (n=30)
+  saved_calc         100.0% /  93.3% / 100.0%  (n=30)
+  export_code         90.0% / 100.0% /  90.0%  (n=30)
+  events_project      50.0% / 100.0% / 100.0%  (n=30)
+  connector_project   40.0% /  90.0% /  90.0%  (n=30)
+  notes_project       30.0% /  83.3% /  80.0%  (n=30)
+  energy_project      20.0% / 100.0% / 100.0%  (n=30)
+  factory_project     20.0% / 100.0% / 100.0%  (n=30)
+  tool_proposal       30.0% / 100.0% /  30.0%  (n=30)
+  help                80.0% /  96.7% /  76.7%  (n=30)
+Cold-start test rows (no shared normalized 4-token sequence with train): 181/300; accuracy deterministic 51.9%, model 95.6%, hybrid 82.9%.
+Lexical overlap (normalized tokens): train token types 285, test 350, unseen types 159; test token occurrences unseen 460/2997 (15.3%), rows with an unseen token 202/300.
+Bigram overlap: train bigram types 572, test 717, unseen types 496; test bigram occurrences unseen 1272/2697 (47.2%), rows with an unseen bigram 282/300.
+Deterministic test errors (true -> predicted): energy_project -> help: 24, factory_project -> help: 24, notes_project -> help: 21, tool_proposal -> help: 21, connector_project -> help: 18, events_project -> help: 15, export_code -> help: 3, help -> notes_project: 2, help -> connector_project: 1, help -> energy_project: 1, help -> events_project: 1, help -> factory_project: 1
+Model alone test errors (true -> predicted): connector_project -> events_project: 3, notes_project -> factory_project: 3, notes_project -> connector_project: 2, saved_calc -> fit_formula: 2, help -> connector_project: 1
+Hybrid test errors (true -> predicted): tool_proposal -> help: 21, connector_project -> help: 3, export_code -> help: 3, notes_project -> factory_project: 3, notes_project -> help: 3, help -> connector_project: 2, help -> notes_project: 2, help -> energy_project: 1, help -> events_project: 1, help -> factory_project: 1
+Decision criteria (pre-specified): hybrid accuracy gain >= +3.0pp, 95% cluster-bootstrap lower bound > 0, and test harmful misroutes <= deterministic.
+Checks: gain=+30.7pp (True), cluster_lower=+21.4pp (True), harmful 10 vs 6 (False).
+DECISION: DO NOT ADOPT; keep deterministic routing unchanged.

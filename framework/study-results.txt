@@ -1,0 +1,18 @@
+Familiar | 6912 trials | each arm
+cold 174 top-12 2.52 % mean rank 229.4
+positive 1734 top-12 25.09 % mean rank 50.88
+contrastive 1724 top-12 24.94 % mean rank 49.53
+after second family 1611 top-12 23.31 % mean rank 51.31
+contrast-cold 22.42 pp, paired CI [20.89 23.96]
+contrast-positive -0.14 pp, paired CI [-1.58  1.26]
+later-contrast -1.63 pp, paired CI [-3.67  0.26]
+Lost: 654 gained: 541
+Shifted | 6912 trials | each arm
+cold 192 top-12 2.78 % mean rank 230.56
+positive 1261 top-12 18.24 % mean rank 62.71
+contrastive 1198 top-12 17.33 % mean rank 61.43
+after second family 1134 top-12 16.41 % mean rank 61.34
+contrast-cold 14.55 pp, paired CI [13.31 15.78]
+contrast-positive -0.91 pp, paired CI [-1.69 -0.13]
+later-contrast -0.93 pp, paired CI [-2.14  0.3 ]
+Lost: 518 gained: 454

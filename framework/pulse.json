@@ -1,0 +1,8 @@
+{
+  "name":"Pulse Events",
+  "files":{
+    "pulse/__init__.py":"from .events import Bus\n",
+    "pulse/events.py":"class Bus:\n    def __init__(self):\n        self.handlers = {}\n\n    def on(self, topic, handler):\n        self.handlers.setdefault(topic, []).append(handler)\n\n    def emit(self, topic, value):\n        for handler in tuple(self.handlers.get(topic, ())):\n            handler(value)\n",
+    "test_pulse.py":"import unittest\nfrom pulse import Bus\n\nclass TestBus(unittest.TestCase):\n    def test_dispatch(self):\n        log = []\n        bus = Bus()\n        bus.on('ready', log.append)\n        bus.emit('other', 0)\n        bus.emit('ready', 42)\n        self.assertEqual(log, [42])\n"
+  }
+}

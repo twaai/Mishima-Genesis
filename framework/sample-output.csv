@@ -1,0 +1,5 @@
+id,queue,rule
+101,Incident response,1
+102,EU billing,2
+103,Account support,4
+104,Manual review,0

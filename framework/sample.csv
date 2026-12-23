@@ -1,0 +1,5 @@
+id,category,impact,region
+101,invoice,outage,EU
+102,invoice,normal,EU
+103,login,normal,US
+104,other,normal,US

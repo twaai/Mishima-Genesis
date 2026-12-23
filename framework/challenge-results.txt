@@ -1,0 +1,11 @@
+correct Please resend the invoice | expected: Billing | predicted: Billing
+correct Parcel is late | expected: Delivery | predicted: Delivery
+review I cannot sign in | expected: Accounts | predicted: None
+review The bill is wrong | expected: Billing | predicted: None
+review My shipment never arrived | expected: Delivery | predicted: None
+wrong Not an invoice issue. I cannot sign in | expected: Accounts | predicted: Billing
+wrong The login works fine. My shipment is missing | expected: Delivery | predicted: Accounts
+review Login works, please resend the invoice | expected: Billing | predicted: None
+correct login stopped working | expected: Accounts | predicted: Accounts
+wrong My parcel was delivered but the bill is wrong | expected: Billing | predicted: Delivery
+{'correct': 3, 'review': 4, 'wrong': 3}

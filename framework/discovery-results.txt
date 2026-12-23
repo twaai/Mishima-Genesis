@@ -1,0 +1,15 @@
+STOP      No exact match within two operations
+STOP      No exact match within two operations
+derived0 = ((boxes * rate) + fee)
+result = (f02 - derived0) (12 examples)
+derived0 = ((boxes * rate) + fee)
+STOP      Independent check failed; nothing saved
+derived0 = ((boxes * rate) + fee)
+Verified helper and final formula on 50 unseen rows
+result = (f02 - derived0) (12 examples)
+f07 -> f02 -> derived0 -> result : 100000 rows
+result : 100000/100000 helper and output pairs matched
+Eligible: 2/9 | Selected: derived0
+quote = (insurance + (derived0 * loads)) (14 examples)
+derived0 -> quote : 100000 rows
+quote : 100000/100000 helper and output pairs matched

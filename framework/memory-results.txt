@@ -1,0 +1,6 @@
+200 new width * height - waste tasks; 23 distinct three-field candidates per task
+fixed catalog order mean rank 11.0 first correct 0
+cold random ties mean rank 12.46 first correct 14
+trained after restart mean rank 3.415 first correct 36
+Previously missed, now first: 25
+Previously first, now missed: 3

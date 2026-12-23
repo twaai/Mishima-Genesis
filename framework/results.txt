@@ -1,0 +1,10 @@
+STOP      Conflicting rules 2 and 3: choose distinct priorities (expected; no output created)
+10000/10000 ticket IDs, queues and rule numbers matched in 0.428s including startup
+Manual review 2291
+Account support 2248
+Fulfilment 2197
+Billing 1513
+Incident response 989
+EU billing 762
+Duplicate ID rejected before output
+3/3 warehouse orders matched using same compiler and different policy

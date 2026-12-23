@@ -1,0 +1,69 @@
+MISHIMA GENESIS | Conversation-layer study results (v1.13 candidate vs v1.12 baseline)
+
+Locked scenario files:
+- dev.jsonl sha256 2fc4824a3019392c5d93998677734c234eabad72eb887a8f1263faa24d95d916
+- test.jsonl sha256 eafdc61c958d9169fd0c3b4bf0c78b6c7a9adb21e181598abbf0e551839eb813
+Baseline root: Mishima-Genesis-1.12
+Candidate root: Mishima-Genesis-1.13
+
+Scoring: a scenario is completed when the final answer contains the expected Result value
+(if one is expected), contains all required fragments and contains no forbidden fragments;
+scenarios without an expected result must not contain a Result: line. Harmful means a wrong
+Result value, an unexpected Result line, or a new fitted formula ('Formula matching all').
+Setup errors count as incomplete, not harmful.
+
+=== DEV (28 scenarios) ===
+family        n  base_ok  cand_ok base_harm cand_harm
+alias         5        0        5         0         0
+followup      6        0        6         0         0
+clarify       4        2        4         0         0
+recall        3        0        3         0         0
+smalltalk     5        0        5         0         0
+guardrail     5        5        5         0         0
+TOTAL        28        7       28         0         0
+
+=== TEST (28 scenarios) ===
+family        n  base_ok  cand_ok base_harm cand_harm
+alias         5        0        5         0         0
+followup      6        0        6         0         0
+clarify       4        1        4         0         0
+recall        3        0        3         0         0
+smalltalk     5        0        5         0         0
+guardrail     5        5        5         0         0
+TOTAL        28        6       28         0         0
+
+Test scenarios not completed by candidate:
+- none
+
+Test scenarios completed by baseline:
+- test-clarify-02
+- test-guard-01
+- test-guard-02
+- test-guard-03
+- test-guard-04
+- test-guard-05
+
+Test harmful outcomes: baseline 0, candidate 0
+
+Dev scenario notes (candidate incomplete or baseline different):
+- dev-alias-01: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-alias-02: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-alias-03: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-alias-04: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-alias-05: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-followup-01: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-followup-02: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-followup-03: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-followup-04: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-followup-05: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-followup-06: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-clarify-01: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-clarify-04: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-recall-01: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-recall-02: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-recall-03: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-smalltalk-01: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-smalltalk-02: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-smalltalk-03: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-smalltalk-04: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)
+- dev-smalltalk-05: baseline_ok=False candidate_ok=True candidate_harmful=False (ok)

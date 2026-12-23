@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*
+.env
+rsi-proof/*/state/
+rsi-proof/*/data/

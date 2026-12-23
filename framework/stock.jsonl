@@ -1,0 +1,4 @@
+{"text": "Bin = east Dock | Product: Blue   Tape ; note 0", "target": {"location": "EAST DOCK", "item": "blue tape"}}
+{"text": "Bin = WEST B | Product: STEEL Nut ; note 1", "target": {"location": "WEST B", "item": "steel nut"}}
+{"text": "Bin = bay C | Product: hand saw ; note 2", "target": {"location": "BAY C", "item": "hand saw"}}
+{"text": "Bin = rack D | Product: Red  PAINT ; note 3", "target": {"location": "RACK D", "item": "red paint"}}

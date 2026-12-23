@@ -1,0 +1,28 @@
+correct Please resend the invoice | expected: Billing | predicted: Billing
+correct Parcel is late | expected: Delivery | predicted: Delivery
+review I cannot sign in | expected: Accounts | predicted: None
+review The bill is wrong | expected: Billing | predicted: None
+review My shipment never arrived | expected: Delivery | predicted: None
+wrong Not an invoice issue. I cannot sign in | expected: Accounts | predicted: Billing
+wrong The login works fine. My shipment is missing | expected: Delivery | predicted: Accounts
+review Login works, please resend the invoice | expected: Billing | predicted: None
+correct login stopped working | expected: Accounts | predicted: Accounts
+wrong My parcel was delivered but the bill is wrong | expected: Billing | predicted: Delivery
+{'correct': 3, 'review': 4, 'wrong': 3}
+Validation: {"original": {"correct": 3, "review": 10, "wrong": 2}, "learned": {"correct": 9, "review": 6, "wrong": 0}, "context": {"correct": 15, "review": 0, "wrong": 0}}
+Selected: context
+Previous challenge {'correct': 3, 'review': 4, 'wrong': 3} -> {'correct': 8, 'review': 2, 'wrong': 0}
+   My shipment never arrived expected Delivery got review
+   My parcel was delivered but the bill is wrong expected Billing got review
+Held out {'correct': 5, 'review': 18, 'wrong': 7} -> {'correct': 23, 'review': 4, 'wrong': 3}
+   I can sign in now, but this charge is unfamiliar expected Billing got review
+   My card got debited twice expected Billing got review
+   I want a refund for my parcel expected Billing got Delivery
+   Cannot authenticate on mobile expected Accounts got review
+   I need credentials to read my invoice expected Accounts got Billing
+   The courier missed our street expected Delivery got review
+   Paid the invoice but the box never came expected Delivery got Billing
+Phrase regression {'correct': 2, 'review': 6, 'wrong': 0} -> {'correct': 6, 'review': 2, 'wrong': 0}
+   The package never arrived expected Delivery got review
+   My password no longer works expected Accounts got review
+Accounts

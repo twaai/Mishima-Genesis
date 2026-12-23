@@ -1,0 +1,9 @@
+STOP      No exact match within two operations
+net = ((price * units) - refund) (6 examples)
+profit = (net - (cost * units)) (6 examples)
+net = ((price * units) - refund)
+profit = (net - (cost * units))
+net -> profit : 100000 rows
+100000 new rows; 46608 negative results; zero mismatches
+STOP      Ambiguous examples: add varied inputs
+Ambiguous rule not saved

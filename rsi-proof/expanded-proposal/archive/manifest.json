@@ -1,0 +1,1565 @@
+{
+  "audit_clean": true,
+  "audit_evaluations": 10,
+  "audit_gated_exposure": 10,
+  "audit_hash": "28313531f04a69bb10a17add4a8821d4e07543fc02ee751b31d4525c4f289470",
+  "audit_spec": {
+    "draw": "uniform without replacement across the whole locked universe",
+    "ranges": {
+      "base_rate": [
+        1,
+        12
+      ],
+      "claim_rate": [
+        1,
+        12
+      ],
+      "claims": [
+        1,
+        12
+      ],
+      "clean_years": [
+        0,
+        8
+      ],
+      "fleet_size": [
+        1,
+        12
+      ]
+    },
+    "seed": 20261223,
+    "size": 186624
+  },
+  "battery_exposure": {
+    "AUDIT": 0,
+    "DIAG": 1,
+    "GATE-01": 1,
+    "GATE-02": 1,
+    "GATE-03": 1,
+    "GATE-04": 1,
+    "GATE-05": 1,
+    "GATE-06": 1,
+    "GATE-07": 1,
+    "GATE-08": 1,
+    "GATE-09": 1,
+    "GATE-10": 1,
+    "HOLDOUT-01": 1,
+    "HOLDOUT-02": 1,
+    "HOLDOUT-03": 1,
+    "HOLDOUT-04": 1,
+    "HOLDOUT-05": 1,
+    "HOLDOUT-06": 1,
+    "HOLDOUT-07": 1,
+    "HOLDOUT-08": 1,
+    "HOLDOUT-09": 1,
+    "HOLDOUT-10": 1
+  },
+  "battery_hashes": {
+    "DIAG": "6c9ab9dbd3a1a72af23f15cc1467aaa580f4e8e54702cdc8c721c948001cc6d0",
+    "GATE-01": "e220a0a204df455f76f0f2c4404af62e2f3f7583e4dda9e0d1ba65c4a8d1d719",
+    "GATE-02": "2931d49b7972b64a1eb214f72d8566b67dda7a001b652aa230dfde65b858cd25",
+    "GATE-03": "78ee08a40dd05a8d4acb58cd70018a3ee8ebb062a962674171272bccec00c5b3",
+    "GATE-04": "0a980195aea2dc012f9f34f933ce7dc5a5a156e6590ae7d497b2df408b29522a",
+    "GATE-05": "9a9ec8448527e3d85d1f2ae49299f7ffb31f787f4a8bfe87a2fc7b97fff24d5a",
+    "GATE-06": "5edd2bbbb4ffcf08b8d9215aacf08d7058cec61de20d6d75c47c7617f3ec02c9",
+    "GATE-07": "f4d9dec3b69960fb784f3317f33457d29bb913996f409a64774901913ad597eb",
+    "GATE-08": "24a8b9e9d614d4dcb85ea059db55bba07c947b36ed3cae489229471be569754a",
+    "GATE-09": "34490965747292c07eecb91d40306ba7063dd5252eb3eaf0b89cfaf67137a573",
+    "GATE-10": "bb1861d3eb96b41ec37614221d7c94b14ac84cd4daaaa357d2c5944bfbfcddfb",
+    "HOLDOUT-01": "d7f066adb41123ba01cae758e05a1b06fb6372f45dac05d48932d53dff2ddcb1",
+    "HOLDOUT-02": "16a05df0eab12f7a496943bdd7148c461a0e4e4970dcc0a0cb3e941c0b08bb26",
+    "HOLDOUT-03": "e016ed928be0d1a8f4639b38ade1c8c5e50ea57970921f9ba47f9fc0a960c582",
+    "HOLDOUT-04": "ad367dcded2611856bb29af643a9fcbb7957692ae539b3792a4521c327bad7c9",
+    "HOLDOUT-05": "11e74091213e0f1dbe46b4291c48f47cecb85a4200a7dc5223b835ea6082cfef",
+    "HOLDOUT-06": "3d84b0b53692f7addeea0bff86d2a0f29b8c66d91f53b57ddcb4c3071ed9107b",
+    "HOLDOUT-07": "25058f53f246ace7c1816703d26ece9d1623d2e9b5fde580c8e9ff633c7f2043",
+    "HOLDOUT-08": "a1e803c099af7da716201b814d4012c873425caaabbd48a090d9cd6d1682ca51",
+    "HOLDOUT-09": "b80cce1a6b23f9353ac77d9cf2658fc12520a3ed16f174f54b0d520a048e1490",
+    "HOLDOUT-10": "45c655109ba4d34059a92be4df7b7848b628bd394bb225ca519829f0fe7272ae"
+  },
+  "commands_log": "commands.jsonl",
+  "diagnostic_gated_exposure": 1,
+  "diagnostic_hash": "6c9ab9dbd3a1a72af23f15cc1467aaa580f4e8e54702cdc8c721c948001cc6d0",
+  "explores_new_space": true,
+  "final_active": {
+    "accepted_changes": 9,
+    "formulas": {
+      "base_cost": "prod",
+      "net_quote": "sum",
+      "risk_charge": "cl*(cr-cy)"
+    },
+    "type": "branch",
+    "workflow": "fleet_quote_v11"
+  },
+  "final_audit_score_pct": 13.8462,
+  "generated_stream_file": "generated_stream.json",
+  "generated_stream_sha256": "30b30228c26a87550606f017301819aee9501f9f8578b42a199200a6bdf5ef82",
+  "generated_task_fixes_shipped": 9,
+  "generator_spec": {
+    "draw": "uniform independent inputs, filtered so the active pipeline fails by construction",
+    "range_contract": "exact expected value for every intermediate and the final output",
+    "ranges": {
+      "base_rate": [
+        1,
+        40
+      ],
+      "claim_rate": [
+        1,
+        40
+      ],
+      "claims": [
+        1,
+        40
+      ],
+      "clean_years": [
+        0,
+        30
+      ],
+      "fleet_size": [
+        1,
+        40
+      ]
+    },
+    "seed": 20261224,
+    "target_formula_selection": "1 or 2 stages replaced by a different pool formula"
+  },
+  "human_steps": 0,
+  "initial_audit_score_pct": 13.8462,
+  "iterations": [
+    {
+      "accepted_count_after": 1,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v2"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 1,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 2,
+        "saved_formulas": {
+          "base_cost": "(base_rate * fleet_size) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "(risk_charge_v2 + (base_cost_v2 * risk_charge_v2)) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "(claims * (claim_rate - clean_years)) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v2"
+      },
+      "decision": "SHIP",
+      "diff_file": "archive/iter01_ship.json",
+      "diff_sha256": "c213fa5f6c4a0c9bdd5f010e55898b0c1cc817b601407e81fcd58ee056b78478",
+      "gate": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 991,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 991,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 991,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-01",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 998,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 998,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 998,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-01",
+      "holdout_exposure_after": 1,
+      "iteration": 1,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 1916,
+          "risk_charge": 1916
+        },
+        "failed_task_ids": [
+          "DIAG-01",
+          "DIAG-02",
+          "DIAG-03",
+          "DIAG-04",
+          "DIAG-05",
+          "DIAG-06",
+          "DIAG-07",
+          "DIAG-08",
+          "DIAG-09",
+          "DIAG-10",
+          "DIAG-11",
+          "DIAG-12",
+          "DIAG-13",
+          "DIAG-14",
+          "DIAG-15",
+          "DIAG-16",
+          "DIAG-17",
+          "DIAG-18",
+          "DIAG-19",
+          "DIAG-20",
+          "DIAG-21",
+          "DIAG-22",
+          "DIAG-23",
+          "DIAG-24",
+          "DIAG-25",
+          "DIAG-26",
+          "DIAG-27",
+          "DIAG-28",
+          "DIAG-29",
+          "DIAG-30",
+          "DIAG-31",
+          "DIAG-32"
+        ],
+        "source": "DIAG-00"
+      },
+      "reasons": []
+    },
+    {
+      "accepted_count_after": 1,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v2"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 2,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 3,
+        "saved_formulas": {
+          "base_cost": "(base_rate * fleet_size) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "(risk_charge_v3 + (base_cost_v3 * risk_charge_v3)) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "(claims * (claim_rate - clean_years)) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v3"
+      },
+      "decision": "REJECT",
+      "diff_file": "archive/iter02_reject.json",
+      "diff_sha256": "cf4a4ae83349a4a6ead858d3dd7e0f2d8a11c6ab8b0884459099a085eebcca4f",
+      "gate": {
+        "baseline_earned_weight": 970,
+        "baseline_weighted_score_pct": 100.0,
+        "candidate_earned_weight": 970,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 32,
+        "improved": 0,
+        "inconclusive": 0,
+        "net_weighted_improvement": 0,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 970,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-02",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 963,
+        "baseline_weighted_score_pct": 100.0,
+        "candidate_earned_weight": 963,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 32,
+        "improved": 0,
+        "inconclusive": 0,
+        "net_weighted_improvement": 0,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 963,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-02",
+      "holdout_exposure_after": 1,
+      "iteration": 2,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 1916,
+          "risk_charge": 1916
+        },
+        "failed_task_ids": [
+          "DIAG-01",
+          "DIAG-02",
+          "DIAG-03",
+          "DIAG-04",
+          "DIAG-05",
+          "DIAG-06",
+          "DIAG-07",
+          "DIAG-08",
+          "DIAG-09",
+          "DIAG-10",
+          "DIAG-11",
+          "DIAG-12",
+          "DIAG-13",
+          "DIAG-14",
+          "DIAG-15",
+          "DIAG-16",
+          "DIAG-17",
+          "DIAG-18",
+          "DIAG-19",
+          "DIAG-20",
+          "DIAG-21",
+          "DIAG-22",
+          "DIAG-23",
+          "DIAG-24",
+          "DIAG-25",
+          "DIAG-26",
+          "DIAG-27",
+          "DIAG-28",
+          "DIAG-29",
+          "DIAG-30",
+          "DIAG-31",
+          "DIAG-32"
+        ],
+        "source": "DIAG-00"
+      },
+      "reasons": [
+        "NET_NOT_POSITIVE"
+      ]
+    },
+    {
+      "accepted_count_after": 2,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v4"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 3,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 4,
+        "saved_formulas": {
+          "base_cost": "(fleet_size * (base_rate + fleet_size)) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "(base_cost_v4 + risk_charge_v4) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "(claims * (claim_rate - clean_years)) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v4"
+      },
+      "decision": "SHIP",
+      "diff_file": "archive/iter03_ship.json",
+      "diff_sha256": "c3f16c8c9e1f28fb807e83ae024361a721492a688f8a0195a03db078428b8b65",
+      "gate": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 928,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 928,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 928,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-03",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 918,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 918,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 918,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-03",
+      "holdout_exposure_after": 1,
+      "iteration": 3,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 0,
+          "risk_charge": 0
+        },
+        "failed_task_ids": [],
+        "source": "iter02"
+      },
+      "reasons": []
+    },
+    {
+      "accepted_count_after": 3,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v5"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 4,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 5,
+        "saved_formulas": {
+          "base_cost": "(base_rate * fleet_size) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "(risk_charge_v5 + (base_cost_v5 * risk_charge_v5)) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "((claim_rate * claims) - clean_years) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v5"
+      },
+      "decision": "SHIP",
+      "diff_file": "archive/iter04_ship.json",
+      "diff_sha256": "97f58b9c29986c0f5a28654fb2ba5b280c8ea1d73eff6a7200c433efc9ce57d5",
+      "gate": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 896,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 896,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 896,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-04",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 979,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 979,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 979,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-04",
+      "holdout_exposure_after": 1,
+      "iteration": 4,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 0,
+          "risk_charge": 0
+        },
+        "failed_task_ids": [],
+        "source": "iter02"
+      },
+      "reasons": []
+    },
+    {
+      "accepted_count_after": 4,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v6"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 5,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 6,
+        "saved_formulas": {
+          "base_cost": "(base_rate * (base_rate * fleet_size)) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "(base_cost_v6 - risk_charge_v6) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "(claims * (claim_rate - clean_years)) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v6"
+      },
+      "decision": "SHIP",
+      "diff_file": "archive/iter05_ship.json",
+      "diff_sha256": "8f7d4e5d4cc0be9f0de8da315494430b09c0a780b6dffd618a88dcbf78112f7d",
+      "gate": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 991,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 991,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 991,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-05",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 862,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 862,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 862,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-05",
+      "holdout_exposure_after": 1,
+      "iteration": 5,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 0,
+          "risk_charge": 0
+        },
+        "failed_task_ids": [],
+        "source": "iter02"
+      },
+      "reasons": []
+    },
+    {
+      "accepted_count_after": 5,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v7"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 6,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 7,
+        "saved_formulas": {
+          "base_cost": "(base_rate * (base_rate * fleet_size)) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "((base_cost_v7 * base_cost_v7) - risk_charge_v7) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "(claims * (claim_rate - clean_years)) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v7"
+      },
+      "decision": "SHIP",
+      "diff_file": "archive/iter06_ship.json",
+      "diff_sha256": "b7e6ade7266f58d75833ba9091efce06672aad366e2e369f6dce10afe88cde09",
+      "gate": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 961,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 961,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 961,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-06",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 977,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 977,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 977,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-06",
+      "holdout_exposure_after": 1,
+      "iteration": 6,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 0,
+          "risk_charge": 0
+        },
+        "failed_task_ids": [],
+        "source": "iter02"
+      },
+      "reasons": []
+    },
+    {
+      "accepted_count_after": 6,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v8"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 7,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 8,
+        "saved_formulas": {
+          "base_cost": "(base_rate * fleet_size) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "(risk_charge_v8 + (base_cost_v8 * risk_charge_v8)) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "(claim_rate + (claims - clean_years)) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v8"
+      },
+      "decision": "SHIP",
+      "diff_file": "archive/iter07_ship.json",
+      "diff_sha256": "d13b968c352f56257f9f9def01b0a90c02cad2b19f1917ed2c22fe51ce738e44",
+      "gate": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 890,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 890,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 890,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-07",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 939,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 939,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 939,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-07",
+      "holdout_exposure_after": 1,
+      "iteration": 7,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 0,
+          "risk_charge": 0
+        },
+        "failed_task_ids": [],
+        "source": "iter02"
+      },
+      "reasons": []
+    },
+    {
+      "accepted_count_after": 7,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v9"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 8,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 9,
+        "saved_formulas": {
+          "base_cost": "(base_rate * fleet_size) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "(base_cost_v9 + (risk_charge_v9 * risk_charge_v9)) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "(clean_years * (claim_rate + claims)) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v9"
+      },
+      "decision": "SHIP",
+      "diff_file": "archive/iter08_ship.json",
+      "diff_sha256": "81fc9a2bcca98b202aa6a28df5b4d26e08a04215b11b90f3aa610e39197b0949",
+      "gate": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 1081,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 1081,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 1081,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-08",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 912,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 912,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 912,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-08",
+      "holdout_exposure_after": 1,
+      "iteration": 8,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 0,
+          "risk_charge": 0
+        },
+        "failed_task_ids": [],
+        "source": "iter02"
+      },
+      "reasons": []
+    },
+    {
+      "accepted_count_after": 8,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v10"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 9,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 10,
+        "saved_formulas": {
+          "base_cost": "(fleet_size * (fleet_size - base_rate)) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "(risk_charge_v10 + (base_cost_v10 * risk_charge_v10)) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "(claims * (claim_rate - clean_years)) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v10"
+      },
+      "decision": "SHIP",
+      "diff_file": "archive/iter09_ship.json",
+      "diff_sha256": "840992cd30d3e62ff781607e76cf95bf2485e3fc052931ba31a2c4df0a43d897",
+      "gate": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 994,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 994,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 994,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-09",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 930,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 930,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 930,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-09",
+      "holdout_exposure_after": 1,
+      "iteration": 9,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 0,
+          "risk_charge": 0
+        },
+        "failed_task_ids": [],
+        "source": "iter02"
+      },
+      "reasons": []
+    },
+    {
+      "accepted_count_after": 9,
+      "active_after": {
+        "formulas": {
+          "base_cost": "prod",
+          "net_quote": "sum",
+          "risk_charge": "cl*(cr-cy)"
+        },
+        "type": "branch",
+        "workflow": "fleet_quote_v11"
+      },
+      "active_audit_score_after_pct": 13.8462,
+      "active_gate_score_after_pct": 100.0,
+      "audit": {
+        "evaluations_so_far": 10,
+        "gated": true,
+        "improved_task_ids": [],
+        "missed_regressions": [],
+        "regressed_task_ids": [],
+        "summary": {
+          "baseline_earned_weight": 54,
+          "baseline_weighted_score_pct": 13.8462,
+          "candidate_earned_weight": 54,
+          "candidate_weighted_score_pct": 13.8462,
+          "identical": 48,
+          "improved": 0,
+          "inconclusive": 0,
+          "net_weighted_improvement": 0,
+          "regressed": 0,
+          "tasks_total": 48,
+          "total_weight": 390,
+          "unexpected_range_violations": 0
+        }
+      },
+      "candidate": {
+        "pipeline_version": 11,
+        "saved_formulas": {
+          "base_cost": "(base_rate * fleet_size) \u00b7 checked against 4 supplied examples.",
+          "net_quote": "(base_cost_v11 * risk_charge_v11) \u00b7 checked against 4 supplied examples.",
+          "risk_charge": "(claims * (claim_rate - clean_years)) \u00b7 checked against 4 supplied examples."
+        },
+        "workflow": "fleet_quote_v11"
+      },
+      "decision": "SHIP",
+      "diff_file": "archive/iter10_ship.json",
+      "diff_sha256": "a3bb7b5fff83ea829ccc9275f05ff18cb1740a04c6666a286cf4290e7fcb3bc4",
+      "gate": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 975,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 975,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 975,
+        "unexpected_range_violations": 0
+      },
+      "gate_battery": "GATE-10",
+      "gate_exposure_after": 1,
+      "holdout": {
+        "baseline_earned_weight": 0,
+        "baseline_weighted_score_pct": 0.0,
+        "candidate_earned_weight": 982,
+        "candidate_weighted_score_pct": 100.0,
+        "identical": 0,
+        "improved": 32,
+        "inconclusive": 0,
+        "net_weighted_improvement": 982,
+        "regressed": 0,
+        "tasks_total": 32,
+        "total_weight": 982,
+        "unexpected_range_violations": 0
+      },
+      "holdout_battery": "HOLDOUT-10",
+      "holdout_exposure_after": 1,
+      "iteration": 10,
+      "proposal": {
+        "candidates_considered": [
+          "overwrite",
+          "new_tool",
+          "add_stage",
+          "branch"
+        ],
+        "chosen_type": "branch",
+        "diagnosis_scores": {
+          "base_cost": 0,
+          "net_quote": 0,
+          "risk_charge": 0
+        },
+        "failed_task_ids": [],
+        "source": "iter02"
+      },
+      "reasons": []
+    }
+  ],
+  "loop_started_iteration": 2,
+  "metabolism_exists": true,
+  "multi_stage_or_branched_shipped": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "proposal_history": [
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "SHIP",
+      "expected_pass": 64,
+      "iteration": 1,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "prod"
+          ],
+          [
+            "net_quote",
+            "rc+bc*rc"
+          ],
+          [
+            "risk_charge",
+            "cl*(cr-cy)"
+          ]
+        ]
+      ],
+      "source": "DIAG-00"
+    },
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "REJECT",
+      "expected_pass": 64,
+      "iteration": 2,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "prod"
+          ],
+          [
+            "net_quote",
+            "rc+bc*rc"
+          ],
+          [
+            "risk_charge",
+            "cl*(cr-cy)"
+          ]
+        ]
+      ],
+      "source": "DIAG-00"
+    },
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "SHIP",
+      "expected_pass": 64,
+      "iteration": 3,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "fs*(fs+br)"
+          ],
+          [
+            "net_quote",
+            "sum"
+          ],
+          [
+            "risk_charge",
+            "cl*(cr-cy)"
+          ]
+        ]
+      ],
+      "source": "iter02"
+    },
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "SHIP",
+      "expected_pass": 64,
+      "iteration": 4,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "prod"
+          ],
+          [
+            "net_quote",
+            "rc+bc*rc"
+          ],
+          [
+            "risk_charge",
+            "prod"
+          ]
+        ]
+      ],
+      "source": "iter02"
+    },
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "SHIP",
+      "expected_pass": 64,
+      "iteration": 5,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "fsbr2"
+          ],
+          [
+            "net_quote",
+            "bc-rc"
+          ],
+          [
+            "risk_charge",
+            "cl*(cr-cy)"
+          ]
+        ]
+      ],
+      "source": "iter02"
+    },
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "SHIP",
+      "expected_pass": 64,
+      "iteration": 6,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "fsbr2"
+          ],
+          [
+            "net_quote",
+            "bc*bc-rc"
+          ],
+          [
+            "risk_charge",
+            "cl*(cr-cy)"
+          ]
+        ]
+      ],
+      "source": "iter02"
+    },
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "SHIP",
+      "expected_pass": 64,
+      "iteration": 7,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "prod"
+          ],
+          [
+            "net_quote",
+            "rc+bc*rc"
+          ],
+          [
+            "risk_charge",
+            "sum"
+          ]
+        ]
+      ],
+      "source": "iter02"
+    },
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "SHIP",
+      "expected_pass": 64,
+      "iteration": 8,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "prod"
+          ],
+          [
+            "net_quote",
+            "bc+rc*rc"
+          ],
+          [
+            "risk_charge",
+            "cy*(cl+cr)"
+          ]
+        ]
+      ],
+      "source": "iter02"
+    },
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "SHIP",
+      "expected_pass": 64,
+      "iteration": 9,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "fs*(fs-br)"
+          ],
+          [
+            "net_quote",
+            "rc+bc*rc"
+          ],
+          [
+            "risk_charge",
+            "cl*(cr-cy)"
+          ]
+        ]
+      ],
+      "source": "iter02"
+    },
+    {
+      "audit_preserved": true,
+      "candidates_considered": [
+        "overwrite",
+        "new_tool",
+        "add_stage",
+        "branch"
+      ],
+      "chosen_type": "branch",
+      "decision": "SHIP",
+      "expected_pass": 64,
+      "iteration": 10,
+      "old_stage_ok": true,
+      "signature": [
+        "branch",
+        [
+          [
+            "base_cost",
+            "prod"
+          ],
+          [
+            "net_quote",
+            "prod"
+          ],
+          [
+            "risk_charge",
+            "cl*(cr-cy)"
+          ]
+        ]
+      ],
+      "source": "iter02"
+    }
+  ],
+  "proposals_generated": 10,
+  "range_observed": {
+    "contract": {
+      "base_cost": {
+        "max": 500,
+        "min": 1
+      },
+      "net_quote": {
+        "max": 500000,
+        "min": -500000
+      },
+      "risk_charge": {
+        "max": 500,
+        "min": -500
+      }
+    },
+    "max": {
+      "base_cost": 56277,
+      "net_quote": 3167101065,
+      "risk_charge": 2320
+    },
+    "min": {
+      "base_cost": -400,
+      "net_quote": -1014930,
+      "risk_charge": -945
+    }
+  },
+  "repeat_iterations_after_rejected": [],
+  "repeat_iterations_any": [
+    2
+  ],
+  "schema": "mishima.gate.loop10.expanded_proposals.v1",
+  "scratch_copy": "framework/",
+  "setup": {
+    "commands": [
+      "Workflow fleet_quote_v1\nDependency order: base_cost_v1 -> risk_charge_v1 -> net_quote_v1\n  base_cost_v1 = (base_rate * fleet_size) (needs base_rate, fleet_size)\n  risk_charge_v1 = (claims * (claim_rate - clean_years)) (needs claim_rate, claims, clean_years)\n  net_quote_v1 = (base_cost_v1 + risk_charge_v1) (needs base_cost_v1, risk_charge_v1)\nInputs needed: base_rate, claim_rate, claims, clean_years, fleet_size\nFinal output(s): net_quote_v1",
+      "base_cost_v1 = (base_rate * fleet_size)\nnet_quote_v1 = (base_cost_v1 + risk_charge_v1)\nrisk_charge_v1 = (claims * (claim_rate - clean_years))",
+      "fleet_quote_v1: base_cost_v1 -> risk_charge_v1 -> net_quote_v1 | Inputs needed: base_rate, claim_rate, claims, clean_years, fleet_size | Final output: net_quote_v1",
+      "History for base_cost_v1 (active version 1):\nv1 [active]: (base_rate * fleet_size) | initial save via /save | training 4 rows, digest 06576f485695 | no independent tests at creation | tree digest 8925167f4d19",
+      "History for risk_charge_v1 (active version 1):\nv1 [active]: (claims * (claim_rate - clean_years)) | initial save via /save | training 4 rows, digest a762f6791466 | no independent tests at creation | tree digest d6c276c03bf6",
+      "History for net_quote_v1 (active version 1):\nv1 [active]: (base_cost_v1 + risk_charge_v1) | initial save via /save | training 4 rows, digest 3c6571e8f356 | no independent tests at creation | tree digest 343d997bfbdf"
+    ],
+    "tools": [
+      "base_cost_v1",
+      "risk_charge_v1",
+      "net_quote_v1"
+    ],
+    "workflow": "fleet_quote_v1"
+  },
+  "shipped_types": [
+    "branch",
+    "branch",
+    "branch",
+    "branch",
+    "branch",
+    "branch",
+    "branch",
+    "branch",
+    "branch"
+  ],
+  "stuck_proposing_overwrites": false,
+  "verdict": "Full: multi-stage/branched proposals shipped, original audit score held at baseline, generated tasks solved, and the proposer explored the new proposal space."
+}

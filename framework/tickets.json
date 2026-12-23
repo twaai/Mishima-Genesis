@@ -1,0 +1,13 @@
+{
+ "name":"Mishima Genesis",
+ "template":"routing",
+ "fields":["category","impact","region"],
+ "default":"Manual review",
+ "rules":[
+  {"when":{"impact":"outage"},"queue":"Incident response","priority":100},
+  {"when":{"category":"invoice","region":"EU"},"queue":"EU billing","priority":50},
+  {"when":{"category":"invoice"},"queue":"Billing","priority":20},
+  {"when":{"category":"login"},"queue":"Account support","priority":20},
+  {"when":{"category":"shipping"},"queue":"Fulfilment","priority":20}
+ ]
+}

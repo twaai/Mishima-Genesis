@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mishima Genesis</title>
+<style>
+*{box-sizing:border-box}body{--ink:#202120;--muted:#646763;--red:#c9372b;--line:#dedfd9;margin:0;background:#f6f5f0;color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}button,a,select,input,textarea{color:inherit;font:inherit}a,button{cursor:pointer;text-decoration:none}button,a,select{border:0;background:none;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:550;padding:9px 12px;border-radius:9px}button:hover,a:hover{background:#ebeae5}button:disabled{opacity:.55;cursor:wait}button:active{transform:translateY(1px)}button:focus-visible,a:focus-visible,select:focus,textarea:focus,input:focus{outline:3px solid #dfa598;outline-offset:2px}[hidden]{display:none!important}svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}header{border-bottom:1px solid var(--line);background:#fffefa}main,.head{width:min(1100px,92%);margin:auto}.head,.row,nav,.brand,.tools,.actions,.legend div{display:flex;align-items:center}.head,.row,.legend div{justify-content:space-between;gap:10px}.head{height:67px}.brand{gap:10px;letter-spacing:-.8px;font-size:21px;font-weight:700}.brand svg{height:32px;width:36px;color:var(--red)}.tools{gap:6px}.local{display:flex;gap:7px;align-items:center;font-size:13px;color:var(--muted);margin-right:9px}.local:before{content:"";width:7px;height:7px;background:#398264;border-radius:50%;box-shadow:0 0 0 4px #e8f2e8}.hero{position:relative;isolation:isolate;padding:42px 0 34px;overflow:hidden}.hero svg{width:53%;position:absolute;right:0;bottom:0;height:100%;z-index:-1;stroke:none}.eyebrow{color:var(--red);font:600 11px/1.4 'Segoe UI',sans-serif;letter-spacing:2px;text-transform:uppercase}h1{font-size:clamp(35px,4vw,52px);font-weight:600;line-height:1.14;letter-spacing:-.055em;margin:7px 0 9px}p{margin:6px 0}.muted,small,.hero p{color:var(--muted)}.hero p{max-width:53%}nav{gap:26px;border-bottom:1px solid #d6d7d1;margin:0 0 23px}nav button{position:relative;padding:12px 2px 14px;color:var(--muted);border-radius:0}nav button[aria-pressed=true]{color:var(--red)}nav button[aria-pressed=true]:after{position:absolute;content:"";height:3px;background:currentColor;left:0;right:0;bottom:-1px;border-radius:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.52fr) minmax(305px,1fr);gap:20px;align-items:start}section,dialog{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff;box-shadow:0 3px 5px #39352204,0 10px 25px #39352203}h2{font-size:20px;letter-spacing:-.6px;font-weight:620;margin:0}h3{font-size:16px;margin:14px 0 4px}small{font-size:13px}.small{font-size:13px;color:var(--muted);padding:6px;gap:5px}.small svg{width:15px}.box{padding:15px;border:1px solid #d5d6d0;border-radius:12px;margin:18px 0 14px;background:#fcfcfa}.box:focus-within{border-color:var(--red);box-shadow:0 0 0 3px #ca382816}textarea{width:100%;resize:vertical;display:block;min-height:92px;font-size:16px;background:none;border:0;outline:0!important}.box .row{margin-top:8px}#count{font-variant-numeric:tabular-nums;font-size:12px}.primary,.dark{padding:11px 18px;color:white;background:var(--red);box-shadow:inset 0 1px #ffffff30,0 2px 3px #49272117}.primary:hover{background:#a82a20}.dark{background:#262826;width:100%}.dark:hover{background:#414341}.ghost,select,input{border:1px solid var(--line);border-radius:9px;padding:9px 12px}input{width:100%;min-width:0}#fields{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}label{font-size:13px;color:var(--muted)}label input{display:block;color:var(--ink);font-size:15px;margin-top:4px}.actions{gap:8px;flex-wrap:wrap;margin-top:12px}.metrics{display:flex;align-items:center;gap:24px;margin:23px 0}.ring{height:116px;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;flex:none}.ring div{width:81%;height:81%;background:white;border-radius:50%;display:grid;place-content:center;text-align:center;line-height:1.2}.ring b{font-size:27px;letter-spacing:-1.2px}.ring small{font-size:12px}.legend{flex:1}.legend div{font-size:14px;padding:5px 0;gap:7px;white-space:nowrap}.legend b{margin-left:auto}.dot{display:inline-block;width:9px;height:9px;border-radius:50%}.fine{font-size:13px;color:var(--muted);margin:9px 0 0}.tag{font-size:12px;background:#efefeb;border-radius:6px;padding:4px 8px}.result{margin-top:16px;padding:16px;background:#f2f5ee;border-radius:10px;overflow-wrap:anywhere}.result strong{display:block;font-size:21px}.entry{border-top:1px solid var(--line);padding:13px 0;overflow-wrap:anywhere}.entry:first-child{margin-top:15px}.entry small{display:block}.detail{color:var(--red);font-size:13px;font-weight:550}.compare{margin-top:20px}.compare .row{margin-top:10px}.track{height:8px;display:flex;overflow:hidden;border-radius:5px;margin-top:6px}details{margin-top:14px}summary{cursor:pointer;font-size:14px;font-weight:600}.notice{padding:12px;background:#fff0e9;margin-bottom:14px;border-radius:8px}dialog{width:min(500px,94%);color:inherit;max-height:80vh}dialog::backdrop{background:#1c1e2055;backdrop-filter:blur(4px)}footer{margin:20px 0 36px;color:var(--muted);font-size:13px}.link{color:var(--red);font-size:13px;padding:6px 0}#feedback{border-top:1px solid var(--line);padding-top:12px}#resultText{white-space:pre-line}#method{font-size:13px;color:var(--muted)}#status:empty{display:none}
+@media(max-width:930px){.head{height:59px}.hero{padding:25px 0 19px}section{padding:18px}.grid{gap:14px;grid-template-columns:minmax(0,1.25fr) minmax(273px,1fr)}.metrics{gap:15px}.ring{height:96px}.legend div{font-size:13px}nav{margin-bottom:16px}.hero p{font-size:14px}h2{font-size:18px}.box{padding:12px;margin-top:14px}textarea{min-height:85px}.local{display:none}.hero svg{width:48%}.brand{font-size:19px}}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.tools span{display:none}.tools{gap:0}.tools button,.tools a{padding:9px}.hero svg{width:43%;height:84%;top:0}.hero p{max-width:100%;margin-top:14px}.hero{padding:22px 0 10px}.hero h1{font-size:29px;max-width:63%}nav{justify-content:space-between;gap:2px}nav button{gap:5px;font-size:13px}.ring{height:108px}.metrics{gap:30px}nav svg{width:15px}.hero .eyebrow{font-size:10px}.brand{font-size:18px}.grid>*{min-width:0}.primary{padding:11px 14px}}
+
+body{background:#f6f5f0}main{max-width:820px;padding:0 0 48px}.head{max-width:1200px}.brand{letter-spacing:-.85px}.tools{gap:4px}
+#intro{padding:clamp(28px,7vh,84px) 0 22px;text-align:center}
+#art{width:min(420px,83%);height:auto;display:block;stroke:none;margin:0 auto 6px}
+h1{font-size:clamp(30px,5.3vw,48px);margin:5px 0 10px;letter-spacing:-.055em}
+#composer{position:sticky;bottom:14px;background:#fff;border:1px solid #d7d5ce;box-shadow:0 12px 30px #3c2b1510,0 2px 5px #3c2b1508;padding:18px;border-radius:20px}
+#composer:focus-within{border-color:#aeaaa0}
+#prompt{background:white;min-height:76px;height:80px;max-height:26vh;resize:vertical}
+#submit{height:41px;width:41px;padding:0;border-radius:13px}
+#submit svg{width:22px;height:22px}
+#composer .row{gap:6px}select{font-size:13px;padding:7px 9px;background:#f5f5f2;border-color:#e7e7e4}#attach{padding:8px}
+#suggest{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:20px 0}
+#suggest button{border:1px solid #dadad4;border-radius:22px;background:#fffefa;font-size:13px;padding:9px 13px}
+#suggest button:hover{border-color:#b0a59a}#suggest svg{color:#b43229;width:16px}
+#feed{margin:24px 0}#feed:empty{margin:0}
+#feed p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+.question{max-width:85%;padding:12px 17px;background:#eae9e2;border-radius:17px 17px 2px 17px;margin:24px 0 21px auto!important;max-height:190px;overflow:auto}
+.answer{padding:0 2px 14px}
+.answer b{display:block;margin-bottom:8px}
+.steps{font-size:13px;color:#686861;line-height:1.8;margin:10px 0}
+#threads button{width:100%;justify-content:start;text-align:left;overflow-wrap:anywhere}
+#threads button.selected{background:#f3eae5}
+#message{margin:7px 0;color:#a5372d;font-size:13px}
+#message:empty{display:none}#hint{font-size:13px;text-align:center;color:#62645f}
+#quick{display:flex;align-items:center;gap:4px}
+@media(max-width:720px){.brand{font-size:17px;gap:6px}.brand svg{width:27px}.tools a,.tools button{padding:7px 5px;font-size:13px}.tools{gap:0}.tools svg{display:none}.head{gap:4px}.tools span{display:inline}#new{font-size:0;gap:0}#new svg{display:block}#attach{font-size:0;gap:0}#intro{padding-top:24px}}
+@media(max-width:480px){.head{height:auto;flex-wrap:wrap;padding:10px 0 6px}.tools{width:100%;justify-content:space-between}#new{font-size:13px;gap:4px}#suggest{gap:6px}#suggest button{padding:7px 9px}#composer{padding:12px}}
+</style>
+<header><div class="head"><div class="brand"><svg viewBox="0 0 40 32" aria-hidden="true"><path fill="currentColor" stroke="none" d="M0 29 12 3h7L7 29zm10 0L22 3h7L17 29zm10 0 10-21 10 21h-8l-2-6-3 6z"/></svg>Mishima Genesis</div>
+<div class="tools"><button id="new" aria-label="New chat"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>New chat</button><button id="past">History</button><a href="/documents" target="_blank" rel="noopener">Documents</a><a href="/research">Research</a></div></div></header>
+<main>
+<div id="intro"><svg viewBox="0 0 480 175" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" id="art"><defs>
+<linearGradient id="fade"><stop stop-color="#f6f5f0"/><stop offset=".32" stop-color="#f6f5f0" stop-opacity="0"/><stop offset=".92" stop-color="#f6f5f0" stop-opacity="0"/><stop offset="1" stop-color="#f6f5f0"/></linearGradient>
+<linearGradient id="mist" x2="0" y2="1"><stop stop-color="#f6f5f0" stop-opacity="0"/><stop offset="1" stop-color="#f6f5f0"/></linearGradient>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#eeeadd" stroke-width=".6" d="M0 4L4 0"/></pattern></defs>
+<circle cx="329" cy="77" r="58" fill="#dd4735"/><path stroke="#f6f5f0" stroke-width="2" d="M248 81h59m-44 5h24m65-18h72m-58-6h44"/>
+<g id="mountains"></g><path stroke="#383b39" d="M127 54q6-2 10 3 2-6 10-7m-46 20q5 0 8 3 3-6 9-5m50-31q4-1 7 2 1-3 7-5"/><rect width="480" height="175" fill="url(#fade)"/><rect y="146" width="480" height="29" fill="url(#mist)"/></svg><h1>What do you want to build?</h1><p class="muted">Plan a Python project, find a formula or turn examples into code.</p></div>
+<div id="feed" aria-live="polite"></div>
+<div id="composer"><textarea id="prompt" aria-label="Message" placeholder="Describe a project or paste examples…" maxlength="12000"></textarea>
+<div class="row"><div id="quick"><select id="mode" aria-label="Mode"><option value="local">Offline tools</option><option value="learn">Learn from fits</option><option value="model">Model chat</option></select>
+<input hidden type="file" id="file" accept=".csv,text/csv"><button id="attach" aria-label="Attach CSV"><svg viewBox="0 0 24 24"><path d="m20 11-8 8a6 6 0 1 1-8-8l9-9a4 4 0 0 1 6 6l-9 9a2 2 0 0 1-3-3l8-8"/></svg>CSV</button></div>
+<button id="submit" class="primary" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button></div>
+<div id="message" role="status"></div></div>
+<div id="suggest"><button><svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>Build a framework</button><button><svg viewBox="0 0 24 24"><path d="M3 19h18M4 15l6-6 4 3 6-8"/></svg>Learn a formula</button><button><svg viewBox="0 0 24 24"><path d="M4 3h16v14H9l-5 4zM8 8h8m-8 4h5"/></svg>Make a notes app</button><button><svg viewBox="0 0 24 24"><path d="M8 3v4m8-4v4M5 8h14v4a7 7 0 0 1-14 0zM12 19v3"/></svg>AI connector</button></div>
+<p id="hint"></p><details><summary>Saved tools · local</summary><p>After learning a formula, send <code>/save area</code>. List saved formulas with <code>/tools</code>. In any chat, give named integer values and Mishima Genesis will look for a matching saved formula, for example <code>I have width 12, height 9 and waste 7. What is the result?</code> It shows the formula, matched inputs and computation. Missing, extra, conflicting or damaged inputs are reported instead of guessed. Explicit calls still work: <code>/run area width=8 height=5 waste=3</code>.</p><p>Compose saved formulas into workflows with <code>/workflow save build_area area usable_area</code> when one skill's input matches another skill's name. Use <code>/workflow list</code>, <code>/workflow show build_area</code>, <code>/workflow run build_area width=12 height=9 waste=7</code> or <code>/workflow delete build_area</code>. In chat, try <code>Use build_area with width 12, height 9 and waste 7.</code> Cycles and damaged dependencies are rejected.</p><p>When no saved formula or workflow accepts the supplied inputs, Mishima diagnoses the gap: try <code>width 12 depth 4</code> or <code>/diagnose width=12 depth=4</code>. It shows the closest saved capabilities and computes nothing. Record a non-executable contract with <code>/propose calc depth radius -&gt; volume</code>, then use <code>/proposals list</code>, <code>/proposals show calc</code> or <code>/proposals drop calc</code>; saying <code>I need a new tool for depth 4 and radius 3</code> stores one from chat. Proposals never run on their own. Supply matching integer CSV examples and <code>/save calc</code> to retire the placeholder when the tool is saved; one-input contracts can be stored but the current CSV builder needs 2-8 inputs and 4-100 distinct examples.</p><p>Version tools with <code>/history area</code>. Send a CSV of held-out rows, then <code>/tests add area</code>; inspect with <code>/tests show area</code> or clear with <code>/tests clear area</code>. <code>/verify area</code> runs saved training and independent tests. Send a CSV of new repair examples, then <code>/repair area</code> stages a candidate without changing the active tool; <code>/approve area</code> rechecks and promotes it, or <code>/repair discard area</code> drops it. <code>/rollback area 1</code> restores an earlier version as a new verified version. Rollback is refused if that version fails stored independent tests; clearing tests removes that protection. Asking to export a reused saved tool embeds its stored independent tests as <code>test_independent.py</code> and adds <code>PROVENANCE.json</code> with the active version, digests, provenance and history. Export is refused if the live row differs from the active version, stored tests are damaged or overlap training, or stored tests fail the formula; no tests stored is documented rather than invented.</p><p>Conversational helpers are deterministic and local: teach personal input names with <code>/alias revenue price</code> and list them with <code>/alias list</code>; ask follow-ups like <code>same formula with width 10</code>, <code>again, waste 5</code>, <code>what if height is 4?</code> or <code>change waste to 3</code>; reply with a bare number such as <code>7</code> when exactly one field is still missing; ask <code>what was my last result?</code>, <code>what did I save?</code> or <code>list my saved tools</code>; say <code>/help</code>, or just <code>Hello</code> or <code>Thanks</code>. Extra, conflicting or damaged inputs are still rejected, and open-ended questions still need Model chat.</p></details><div id="learnPanel" hidden style="text-align:center"><small id="learnInfo"></small> <button id="undo" class="ghost">Undo last update</button></div>
+</main>
+<dialog id="modal"><div class="row"><h2>Recent chats</h2><button id="close" aria-label="Close">✕</button></div><div id="threads"></div></dialog>
+<script>
+const $=id=>document.getElementById(id),el=(tag,t,cls='')=>{let n=document.createElement(tag);n.textContent=t;n.className=cls;return n};
+let seed=73;const rand=()=>((seed=seed*16807%2147483647)/2147483647);
+const art=(d,c)=>{let path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',d);path.setAttribute('fill',c);$('mountains').append(path)};
+function ridge(points,c,trees=false){
+let d='M0 180',shade='';for(let i=1;i<points.length;i++){let [x,y]=points[i-1],[u,v]=points[i],h=0;
+for(let j=x;j<u;j++){h=h*.78+rand()*3-1.5;let l=Math.round(y+(v-y)*(j-x)/(u-x)+h);d+='L'+j+' '+l;if(trees&&rand()<.23){let t=rand()*14+3;d+='l-2 1 2 -'+t+' 2 '+t}
+if(rand()<.14)shade+='M'+j+' '+l+'l-'+Math.round(10+rand()*35)+' 31 6 -3Z'}}
+art(d+'L480 180Z',c);art(shade,'#f6f5f02e')}
+ridge([[0,130],[106,95],[165,112],[259,70],[338,109],[435,71],[480,93]],'#cac9c1');
+ridge([[0,146],[130,109],[190,85],[242,46],[261,46],[312,86],[390,124],[480,91]],'#555959');
+art('M179 93L242 45 261 45 320 93 277 66 282 78 260 58 254 67 253 53 236 74 240 59 207 88 225 62Z','#f6f5f0');
+ridge([[0,142],[72,120],[145,106],[248,133],[295,120],[366,109],[452,134],[480,144]],'#a5aaa6');
+ridge([[0,140],[60,151],[117,131],[172,127],[258,151],[366,123],[480,98]],'#535a58',true);
+ridge([[0,130],[82,137],[167,153],[210,167],[309,151],[438,123],[480,106]],'#282f2e',true);
+
+let state={id:'',history:[]},urls=[],busy=false;
+const examples=['Plan a Python event framework with publish and subscribe.','Find a formula for these examples:\nwidth,height,waste,target\n7,8,3,53\n2,10,1,19\n5,3,6,9\n4,12,2,46\n8,3,5,19','Build a local notes app with saved history and search.','Build a Python model connector with offline tests.'];
+function hint(){
+ const learning=$('mode').value==='learn',local=$('mode').value!=='model';
+ $('learnPanel').hidden=!learning;$('undo').hidden=!state.last;
+ $('learnInfo').textContent=(state.count||0)+' saved updates'+(state.last?' · Latest: '+state.last[1]:'');
+ $('hint').textContent=learning?'Experimental: use a CSV to train the shared formula ranking. Fits are not proof.':local?'Offline tools use templates and arithmetic search. Chats are saved on this computer.':state.model?'Model: '+state.model+' · Replies are text only.':'No model configured. Set AI_MODEL before launching to use model chat.';
+ $('attach').hidden=!local;$('suggest').hidden=!local||!!state.history.length
+}
+function render(){
+ urls.forEach(x=>URL.revokeObjectURL(x));urls=[];$('feed').replaceChildren();$('threads').replaceChildren();$('intro').hidden=!!state.history.length;
+ for(const [id,name] of state.threads){let b=el('button',name,id===state.id?'selected':'');b.onclick=()=>{$('modal').close();load(id)};$('threads').append(b)}
+ if(!state.threads.length)$('threads').append(el('p','No saved chats yet.'));
+ for(const m of state.history){
+ let block=el('div','','answer');block.append(el('b','Mishima Genesis'),el('p',m.answer));
+ if(m.steps.length)block.append(el('div',m.steps.join('  →  '),'steps'));
+ if(m.archive){let a=el('a','Download project ↓','primary');a.href=URL.createObjectURL(new Blob([Uint8Array.from(atob(m.archive),c=>c.charCodeAt(0))],{type:'application/zip'}));urls.push(a.href);a.download='Mishima-Genesis-project.zip';block.append(a)}
+ $('feed').append(el('p',m.prompt,'question'),block)}
+ hint();if(state.history.length)window.scrollTo(0,document.body.scrollHeight);else window.scrollTo(0,0)
+}
+async function load(id='',send=false,undo=false){
+ if(busy)return;
+ const prompt=$('prompt').value.trim(),mode=$('mode').value;
+ if(send&&!prompt)return;
+ if(send&&mode==='model'){
+ if(!state.model){$('message').textContent='Choose Offline tools or configure a model first.';return}
+ if(!confirm('Send this message and up to four earlier exchanges from this chat to '+state.endpoint+'?'))return}
+ busy=true;const controls=document.querySelectorAll('button,textarea,select');controls.forEach(n=>n.disabled=true);
+ $('message').textContent=send?'Working…':'';
+ try{const response=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,action:undo?'undo':send?'send':'state',last:state.last?.[0],prompt:send?prompt:'',mode})});
+ const data=await response.json();if(!response.ok)throw Error(data.error||'Could not open chat');state=data;if(!undo)$('prompt').value='';$('message').textContent='';render()}
+ catch(e){$('message').textContent=e.message}
+ finally{busy=false;controls.forEach(n=>n.disabled=false)}
+}
+$('undo').onclick=()=>{if(confirm('Undo the most recent learning step across all chats? Saved conversations will remain.'))load(state.id,false,true)};
+$('mode').onchange=hint;$('past').onclick=()=>$('modal').showModal();$('close').onclick=()=>$('modal').close();
+$('new').onclick=()=>load();$('submit').onclick=()=>load(state.id,true);
+$('prompt').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();load(state.id,true)}};
+[...$('suggest').children].forEach((b,i)=>b.onclick=()=>{$('prompt').value=examples[i];$('prompt').focus()});
+$('attach').onclick=()=>$('file').click();$('file').onchange=async()=>{let f=$('file').files[0];if(!f)return;$('file').value='';if(f.size>11000){$('message').textContent='Choose a smaller file (11 KB maximum).';return}
+$('prompt').value=($('prompt').value.trim()||'Find a formula for these examples:')+'\n'+await f.text();$('prompt').focus()};
+load();
+</script></html>

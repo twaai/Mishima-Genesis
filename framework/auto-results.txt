@@ -1,0 +1,18 @@
+STOP      No exact match within two operations
+Eligible: 0/0 | Selected: raw inputs only
+f07 = ((price * units) - refund) (6 examples)
+Eligible: 1/1 | Selected: f07
+f02 = (f07 - (cost * units)) (6 examples)
+f04 = (price * units) (10 examples)
+f01 = (price - cost) (10 examples)
+f09 = (cost * units) (10 examples)
+f05 = (boxes * rate) (10 examples)
+f08 = (fee + rate) (10 examples)
+f06 = (hours * wage) (10 examples)
+f03 = (fee + (boxes * rate)) (10 examples)
+Eligible: 8/9 | Selected: f07, f02, f03
+result = (f02 - f03) (12 examples)
+f07 -> f02 -> f03 -> result : 100000 rows
+100000/100000 unseen synthetic rows matched. No --use supplied.
+STOP      Ambiguous examples: add varied inputs
+PASS: ambiguous tool rejected

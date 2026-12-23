@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mishima Genesis</title>
+<style>
+*{box-sizing:border-box}body{--ink:#202120;--muted:#646763;--red:#c9372b;--line:#dedfd9;margin:0;background:#f6f5f0;color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}button,a,select,input,textarea{color:inherit;font:inherit}a,button{cursor:pointer;text-decoration:none}button,a,select{border:0;background:none;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:550;padding:9px 12px;border-radius:9px}button:hover,a:hover{background:#ebeae5}button:disabled{opacity:.55;cursor:wait}button:active{transform:translateY(1px)}button:focus-visible,a:focus-visible,select:focus,textarea:focus,input:focus{outline:3px solid #dfa598;outline-offset:2px}[hidden]{display:none!important}svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}header{border-bottom:1px solid var(--line);background:#fffefa}main,.head{width:min(1100px,92%);margin:auto}.head,.row,nav,.brand,.tools,.actions,.legend div{display:flex;align-items:center}.head,.row,.legend div{justify-content:space-between;gap:10px}.head{height:67px}.brand{gap:10px;letter-spacing:-.8px;font-size:21px;font-weight:700}.brand svg{height:32px;width:36px;color:var(--red)}.tools{gap:6px}.local{display:flex;gap:7px;align-items:center;font-size:13px;color:var(--muted);margin-right:9px}.local:before{content:"";width:7px;height:7px;background:#398264;border-radius:50%;box-shadow:0 0 0 4px #e8f2e8}.hero{position:relative;isolation:isolate;padding:42px 0 34px;overflow:hidden}.hero svg{width:53%;position:absolute;right:0;bottom:0;height:100%;z-index:-1;stroke:none}.eyebrow{color:var(--red);font:600 11px/1.4 'Segoe UI',sans-serif;letter-spacing:2px;text-transform:uppercase}h1{font-size:clamp(35px,4vw,52px);font-weight:600;line-height:1.14;letter-spacing:-.055em;margin:7px 0 9px}p{margin:6px 0}.muted,small,.hero p{color:var(--muted)}.hero p{max-width:53%}nav{gap:26px;border-bottom:1px solid #d6d7d1;margin:0 0 23px}nav button{position:relative;padding:12px 2px 14px;color:var(--muted);border-radius:0}nav button[aria-pressed=true]{color:var(--red)}nav button[aria-pressed=true]:after{position:absolute;content:"";height:3px;background:currentColor;left:0;right:0;bottom:-1px;border-radius:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.52fr) minmax(305px,1fr);gap:20px;align-items:start}section,dialog{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff;box-shadow:0 3px 5px #39352204,0 10px 25px #39352203}h2{font-size:20px;letter-spacing:-.6px;font-weight:620;margin:0}h3{font-size:16px;margin:14px 0 4px}small{font-size:13px}.small{font-size:13px;color:var(--muted);padding:6px;gap:5px}.small svg{width:15px}.box{padding:15px;border:1px solid #d5d6d0;border-radius:12px;margin:18px 0 14px;background:#fcfcfa}.box:focus-within{border-color:var(--red);box-shadow:0 0 0 3px #ca382816}textarea{width:100%;resize:vertical;display:block;min-height:92px;font-size:16px;background:none;border:0;outline:0!important}.box .row{margin-top:8px}#count{font-variant-numeric:tabular-nums;font-size:12px}.primary,.dark{padding:11px 18px;color:white;background:var(--red);box-shadow:inset 0 1px #ffffff30,0 2px 3px #49272117}.primary:hover{background:#a82a20}.dark{background:#262826;width:100%}.dark:hover{background:#414341}.ghost,select,input{border:1px solid var(--line);border-radius:9px;padding:9px 12px}input{width:100%;min-width:0}#fields{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}label{font-size:13px;color:var(--muted)}label input{display:block;color:var(--ink);font-size:15px;margin-top:4px}.actions{gap:8px;flex-wrap:wrap;margin-top:12px}.metrics{display:flex;align-items:center;gap:24px;margin:23px 0}.ring{height:116px;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;flex:none}.ring div{width:81%;height:81%;background:white;border-radius:50%;display:grid;place-content:center;text-align:center;line-height:1.2}.ring b{font-size:27px;letter-spacing:-1.2px}.ring small{font-size:12px}.legend{flex:1}.legend div{font-size:14px;padding:5px 0;gap:7px;white-space:nowrap}.legend b{margin-left:auto}.dot{display:inline-block;width:9px;height:9px;border-radius:50%}.fine{font-size:13px;color:var(--muted);margin:9px 0 0}.tag{font-size:12px;background:#efefeb;border-radius:6px;padding:4px 8px}.result{margin-top:16px;padding:16px;background:#f2f5ee;border-radius:10px;overflow-wrap:anywhere}.result strong{display:block;font-size:21px}.entry{border-top:1px solid var(--line);padding:13px 0;overflow-wrap:anywhere}.entry:first-child{margin-top:15px}.entry small{display:block}.detail{color:var(--red);font-size:13px;font-weight:550}.compare{margin-top:20px}.compare .row{margin-top:10px}.track{height:8px;display:flex;overflow:hidden;border-radius:5px;margin-top:6px}details{margin-top:14px}summary{cursor:pointer;font-size:14px;font-weight:600}.notice{padding:12px;background:#fff0e9;margin-bottom:14px;border-radius:8px}dialog{width:min(500px,94%);color:inherit;max-height:80vh}dialog::backdrop{background:#1c1e2055;backdrop-filter:blur(4px)}footer{margin:20px 0 36px;color:var(--muted);font-size:13px}.link{color:var(--red);font-size:13px;padding:6px 0}#feedback{border-top:1px solid var(--line);padding-top:12px}#resultText{white-space:pre-line}#method{font-size:13px;color:var(--muted)}#status:empty{display:none}
+@media(max-width:930px){.head{height:59px}.hero{padding:25px 0 19px}section{padding:18px}.grid{gap:14px;grid-template-columns:minmax(0,1.25fr) minmax(273px,1fr)}.metrics{gap:15px}.ring{height:96px}.legend div{font-size:13px}nav{margin-bottom:16px}.hero p{font-size:14px}h2{font-size:18px}.box{padding:12px;margin-top:14px}textarea{min-height:85px}.local{display:none}.hero svg{width:48%}.brand{font-size:19px}}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.tools span{display:none}.tools{gap:0}.tools button,.tools a{padding:9px}.hero svg{width:43%;height:84%;top:0}.hero p{max-width:100%;margin-top:14px}.hero{padding:22px 0 10px}.hero h1{font-size:29px;max-width:63%}nav{justify-content:space-between;gap:2px}nav button{gap:5px;font-size:13px}.ring{height:108px}.metrics{gap:30px}nav svg{width:15px}.hero .eyebrow{font-size:10px}.brand{font-size:18px}.grid>*{min-width:0}.primary{padding:11px 14px}}
+</style>
+<header><div class="head"><div class="brand" role="link" tabindex="0" title="Return to workspace" style="cursor:pointer"><svg viewBox="0 0 40 32" aria-hidden="true"><path fill="currentColor" stroke="none" d="M0 29 12 3h7L7 29zm10 0L22 3h7L17 29zm10 0 10-21 10 21h-8l-2-6-3 6z"/></svg>Mishima Genesis</div>
+<div class="tools"><button id="openTransfer" aria-label="Transfer"><svg viewBox="0 0 24 24"><path d="M3 7h17l-5-5m6 15H4l5 5"/></svg>Transfer</button><button id="past" aria-label="History"><svg viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7M12 7v5l4 2"/></svg><span>History</span></button><a href="/documents" aria-label="Documents" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6M9 17h4"/></svg><span>Documents</span></a></div></div></header>
+<main aria-label="Improvement dashboard"><div class="hero"><div class="eyebrow">Workspace</div><h1 id="title">Support routing</h1><p id="description">See where a customer message gets sent.</p><svg viewBox="0 0 480 175" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" id="art"><defs>
+<linearGradient id="fade"><stop stop-color="#f6f5f0"/><stop offset=".32" stop-color="#f6f5f0" stop-opacity="0"/><stop offset=".92" stop-color="#f6f5f0" stop-opacity="0"/><stop offset="1" stop-color="#f6f5f0"/></linearGradient>
+<linearGradient id="mist" x2="0" y2="1"><stop stop-color="#f6f5f0" stop-opacity="0"/><stop offset="1" stop-color="#f6f5f0"/></linearGradient>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#eeeadd" stroke-width=".6" d="M0 4L4 0"/></pattern></defs>
+<circle cx="329" cy="77" r="58" fill="#dd4735"/><path stroke="#f6f5f0" stroke-width="2" d="M248 81h59m-44 5h24m65-18h72m-58-6h44"/>
+<g id="mountains"></g><path stroke="#383b39" d="M127 54q6-2 10 3 2-6 10-7m-46 20q5 0 8 3 3-6 9-5m50-31q4-1 7 2 1-3 7-5"/><rect width="480" height="175" fill="url(#fade)"/><rect y="146" width="480" height="29" fill="url(#mist)"/></svg></div>
+<nav id="tabs"><button aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 17V9a8 8 0 0 1 16 0v8h-4v-7h4M4 10h4v7H4m16 0q0 5-8 4"/></svg>Support</button><button><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M8 5l9 5"/></svg>Inventory</button><button><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 6h6M9 11h.1M12 11h.1M15 11h.1M9 15h.1M12 15h.1M15 15h.1M9 18h.1M12 18h.1M15 18h.1"/></svg>Calculations</button></nav>
+<div id="status" class="notice" role="status"></div>
+<div class="grid"><section><div class="row"><h2 id="task">Customer message</h2><button class="small" id="reset"><svg viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></svg>Reset example</button></div>
+<div class="box" id="box"><textarea id="input" aria-labelledby="task" maxlength="3000"></textarea><div class="row"><small>Ctrl + Enter to run</small><small id="count"></small></div></div>
+<div id="fields" hidden></div><div class="row"><span id="method"></span><button id="try" class="primary"><span id="run">Route message</span><svg viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+<div class="result" id="result" role="status" hidden><small id="resultTitle"></small><strong id="resultText"></strong></div>
+<details id="feedback"><summary id="label">Teach with feedback</summary><p class="fine">Choose the right team for your message. Train on three different messages sharing a term. Reserve at least two more examples to test it. Test messages never train the model.</p><div class="actions"><select aria-label="Correct team" id="queue"><option>Accounts</option><option>Billing</option><option>Delivery</option></select><button id="save" class="ghost">Train on this</button><button id="reserve" class="ghost">Reserve for testing</button></div></details></section>
+<section><div class="row"><h2>Performance</h2><button class="link" id="inspect">View misses</button></div><small id="caption"></small><div class="metrics"><div id="ring" class="ring"><div><b id="accuracy"></b><small>correct</small></div></div><div class="legend" id="legend"></div></div><button class="dark" id="evaluate">Compare methods <svg viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button><p class="fine">Review the results before switching.</p><button class="link" id="rollback" hidden>Restore previous method</button></section></div>
+<section id="comparison" class="compare" hidden><div class="row"><h2 id="reason"></h2><button id="approve" class="primary">Approve change</button></div><p id="why" class="muted"></p><div id="scores"></div><details><summary>How it was tested</summary><div id="details"></div></details></section>
+<footer>Scores use samples and any reserved tests. No real messages are sent or orders placed.</footer></main>
+<dialog id="modal"><div class="row"><h2 id="heading"></h2><button id="close" aria-label="Close">✕</button></div><div id="content"></div></dialog>
+<dialog id="transferDialog" style="width:min(690px,95%);max-height:92vh">
+<div class="row"><div class="eyebrow">Mishima Genesis</div><button id="closeTransfer" aria-label="Close transfer">✕</button></div>
+<h2>Transfer a formula</h2>
+<p class="muted">Can a rule learned from sales predict a different outcome? Choose a sample or paste your own CSV.</p>
+<div class="actions"><button class="ghost" id="energy">Energy</button><button class="ghost" id="factory">Manufacturing</button></div>
+<p id="explanation"></p>
+<label for="sample">4–100 integer rows · lowercase column names · include target</label>
+<textarea rows="8" spellcheck="false" id="sample" wrap="off" style="border:1px solid #ddd;border-radius:10px;padding:10px;font:14px/1.5 Consolas,monospace;margin:8px 0"></textarea>
+<button class="primary" id="solve">Find a match →</button>
+<div class="result" id="answer" hidden role="status" style="white-space:pre-line"></div>
+<p class="fine">Only checks arithmetic fit. Multiple field mappings can represent the same formula. Confirm the units and meaning before using it.</p>
+</dialog>
+<script>
+const $=id=>document.getElementById(id),el=(tag,t,cls='')=>{const n=document.createElement(tag);n.textContent=t;n.className=cls;return n};
+let seed=73;const rand=()=>((seed=seed*16807%2147483647)/2147483647);
+const art=(d,c)=>{let path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',d);path.setAttribute('fill',c);$('mountains').append(path)};
+function ridge(points,c,trees=false){
+let d='M0 180',shade='';for(let i=1;i<points.length;i++){let [x,y]=points[i-1],[u,v]=points[i],h=0;
+for(let j=x;j<u;j++){h=h*.78+rand()*3-1.5;let l=Math.round(y+(v-y)*(j-x)/(u-x)+h);d+='L'+j+' '+l;if(trees&&rand()<.23){let t=rand()*14+3;d+='l-2 1 2 -'+t+' 2 '+t}
+if(rand()<.14)shade+='M'+j+' '+l+'l-'+Math.round(10+rand()*35)+' 31 6 -3Z'}}
+art(d+'L480 180Z',c);art(shade,'#f6f5f02e')}
+ridge([[0,130],[106,95],[165,112],[259,70],[338,109],[435,71],[480,93]],'#cac9c1');
+ridge([[0,146],[130,109],[190,85],[242,46],[261,46],[312,86],[390,124],[480,91]],'#555959');
+art('M179 93L242 45 261 45 320 93 277 66 282 78 260 58 254 67 253 53 236 74 240 59 207 88 225 62Z','#f6f5f0');
+ridge([[0,142],[72,120],[145,106],[248,133],[295,120],[366,109],[452,134],[480,144]],'#a5aaa6');
+ridge([[0,140],[60,151],[117,131],[172,127],[258,151],[366,123],[480,98]],'#535a58',true);
+ridge([[0,130],[82,137],[167,153],[210,167],[309,151],[438,123],[480,106]],'#282f2e',true);
+const info={Support:['Support routing','See where a customer message gets sent.','Customer message','Route message','Not an invoice issue. I cannot sign in.','Suggested team','sample messages'],Inventory:['Inventory','Turn a stock note into an item and a location.','Stock note','Read note','Product: Blue   Tape | Bin: east Dock','Stock record','sample notes'],Calculations:['Calculations','Calculate profit after shipping. Enter costs in cents.','Order details','Calculate',{units:10,price:2500,refund:1500,cost:1600,boxes:2,rate:200,fee:50},'Order breakdown','sample orders']};
+let domain='Support',state,rev=0,busy=false;
+const keys=['correct','review','wrong'],colors=['#33876d','#e5b263','#d85b50'],labels=['Correct','For review','Wrong'],total=s=>s.correct+s.review+s.wrong;
+function display(x){if(x==null)return 'Needs review';if(typeof x==='string')return x;return Object.entries(x).map(([k,v])=>(k==='result'?'Profit':k[0].toUpperCase()+k.slice(1))+': '+(domain==='Calculations'&&!['units','boxes'].includes(k)?'$'+(v/100).toFixed(2):v)).join(' · ')}
+function misses(box,errors){
+if(!errors.length)box.append(el('p','No misses on these samples.'));
+else box.append(el('p','Showing up to four examples.','fine'));
+for(const m of errors){let item=el('div',display(m.input),'entry');item.append(el('small','Expected: '+display(m.expected)),el('small','Got: '+display(m.actual)));box.append(item)}}
+function render(s){
+state=s;rev=s.revision;let sc=s.score,n=total(sc),a=100*sc.correct/n,b=100*sc.review/n;
+$('method').textContent=({original:'Basic rules',context:'Context rules',learned:'Learned terms','Partial library':'Not trained yet'})[s.method]||s.method;
+$('caption').textContent=s.checks?'30 samples + '+s.checks+' reserved tests':n+' '+info[domain][6];$('accuracy').textContent=Math.round(a)+'%';$('ring').style.background='conic-gradient('+colors[0]+' '+a+'%, '+colors[1]+' '+a+'% '+(a+b)+'%, '+colors[2]+' '+(a+b)+'%)';
+$('legend').replaceChildren(...keys.map((k,i)=>{let r=el('div',labels[i]),dot=el('i','','dot');dot.style.background=colors[i];r.prepend(dot);r.append(el('b',sc[k]));return r}));
+$('rollback').hidden=!s.rollback;$('label').textContent='Teach with feedback'+(s.feedback?' · '+s.feedback+' saved':'');
+let p=s.proposal;$('comparison').hidden=!p;if(!p)return;
+$('approve').hidden=!p.eligible;$('reason').textContent=p.eligible?'Better results available':p.reason==='Regression'?'A previous check got worse':p.reason==='Need two new passes'?'One more passing test needed':'No improvement yet';
+$('why').textContent=p.eligible?(p.score.correct-sc.correct)+' more correct out of '+n+'. Switch only if you’re happy with the results.':'Your current method stays active.';
+$('scores').replaceChildren();for(const [name,score] of [['Current',sc],['Proposed',p.score]]){let row=el('div','','row'),track=el('div','','track');row.append(el('b',name),el('small',score.correct+' correct · '+score.review+' for review · '+score.wrong+' wrong'));keys.forEach((k,i)=>{let part=el('i','');part.style.background=colors[i];part.style.width=100*score[k]/n+'%';track.append(part)});$('scores').append(row,track)}
+$('details').replaceChildren(el('p',p.why));for(let x of p.variants)$('details').append(el('div',x.method+': '+x.correct+'/'+x.total+' correct'));misses($('details'),p.errors)
+}
+function edit(){$('result').hidden=true;$('count').textContent=$('input').value.length+' / 3000'}
+const drafts={};function text(){return domain==='Calculations'?JSON.stringify(Object.fromEntries([...$('fields').querySelectorAll('input')].map(i=>[i.name,i.value===''?null:Number(i.value)]))):$('input').value}
+function reset(value){
+let calc=domain==='Calculations';$('fields').hidden=!calc;$('box').hidden=calc;$('feedback').hidden=domain!=='Support';$('feedback').open=false;
+if(calc){$('fields').replaceChildren();for(let [k,v] of Object.entries(value?JSON.parse(value):info[domain][4])){let l=el('label',({price:'Unit price ¢',cost:'Unit cost ¢',rate:'Per box ¢',units:'Units',refund:'Refund ¢',boxes:'Boxes',fee:'Fixed fee ¢'})[k]),i=el('input','');i.type='number';i.value=v;i.name=k;i.oninput=edit;l.append(i);$('fields').append(l)}}
+else $('input').value=value??info[domain][4];edit()}
+async function send(action){
+if(busy)return;busy=true;const buttons=document.querySelectorAll('button');buttons.forEach(b=>b.disabled=true);$('status').textContent=action==='evaluate'?'Comparing methods…':'';
+try{const res=await fetch('/cycle',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,domain,revision:rev,text:['try','feedback','reserve'].includes(action)?text():'',label:$('queue').value})});let s=await res.json();if(!res.ok)throw Error(s.error||'Could not load results');render(s);$('status').textContent='';
+if(action==='try'){$('result').hidden=false;$('resultText').textContent=s.result===null&&domain==='Calculations'?'Compare methods to discover the missing formula.':display(s.result);$('result').scrollIntoView({block:'nearest'})}
+if(action==='evaluate')$('comparison').scrollIntoView({block:'nearest',behavior:'smooth'});
+if(action==='feedback'||action==='reserve'){$('status').textContent=action==='feedback'?'Training message saved.':'Test saved separately. Compare methods to see the result.';$('input').value='';edit();}
+if(['approve','rollback'].includes(action)){$('result').hidden=true;$('status').textContent='Method updated. Run the example again to see the difference.';$('title').scrollIntoView({block:'nearest'})}
+}catch(e){$('status').textContent=e.message}finally{buttons.forEach(b=>b.disabled=false);busy=false}}
+function change(name){if(state)drafts[domain]=text();domain=name;for(let b of $('tabs').children)b.setAttribute('aria-pressed',b.textContent===name);['title','description','task','run','resultTitle'].forEach((id,i)=>$(id).textContent=info[name][i===4?5:i]);reset(drafts[name]);send('state')}
+for(let b of $('tabs').children)b.onclick=()=>change(b.textContent);
+$('input').oninput=edit;$('input').onkeydown=e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();send('try')}};
+$('reset').onclick=()=>reset();$('save').onclick=()=>send('feedback');$('reserve').onclick=()=>send('reserve');
+for(let a of ['evaluate','approve','rollback','try'])$(a).onclick=()=>{if(!['approve','rollback'].includes(a)||confirm(a==='approve'?'Switch to the proposed method? You can restore the current one later.':'Restore the previous method?'))send(a)};
+function modal(title){$('heading').textContent=title;$('content').replaceChildren();$('modal').showModal();return $('content')}
+$('close').onclick=()=>$('modal').close();$('inspect').onclick=()=>misses(modal('Missed examples'),state.errors);
+$('past').onclick=()=>{let box=modal(domain+' history');if(!state.history.length)box.append(el('p','Run a comparison to start your history.'));for(const a of state.history){let d=a.details,item=el('div',a.event+' · '+(d.method||d.label),'entry');item.append(el('small',a.stamp+' UTC'));if(d.before)item.append(el('p',d.before.correct+' → '+d.after.correct+' correct'));box.append(item)}};
+document.querySelector('.brand').onclick=()=>location.href='/';
+document.querySelector('.brand').onkeydown=e=>{if(e.key==='Enter')location.href='/'};
+change(domain);
+const samples={"energy": "hours,generated,draw,startup,sites,temp,target\n6,552,162,112,6,39,13368\n3,599,104,113,15,4,20580\n13,272,143,168,2,44,3018\n14,589,161,95,12,8,70764\n4,202,31,41,25,9,16075\n2,599,143,178,18,9,13212", "factory": "batches,output,rejects,scrap,reserve,shift,target\n5,780,140,187,3,7,3010\n9,587,128,1,3,23,4127\n9,881,169,152,23,34,6233\n7,883,172,176,8,16,4793\n9,531,143,69,14,44,3409\n13,852,58,61,16,42,10245"};
+function preset(name){
+ $('sample').value=samples[name];$('answer').hidden=true;
+ $('explanation').textContent=name==='energy'?'Predict total energy across sites after usage and startup losses.':'Predict usable units after rejects, scrap and reserves.';
+}
+preset('energy');
+$('openTransfer').onclick=()=>$('transferDialog').showModal();
+$('closeTransfer').onclick=()=>$('transferDialog').close();
+for(const name of Object.keys(samples))$(name).onclick=()=>preset(name);
+$('sample').oninput=()=>{$('answer').hidden=true;$('explanation').textContent='Custom examples'};
+$('solve').onclick=async()=>{
+ const raw=$('sample').value, box=$('answer');
+ box.hidden=false;box.textContent='Comparing formulas…';$('solve').disabled=true;
+ try{
+ const r=await fetch('/transfer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({csv:raw})});
+ const x=await r.json();
+ if(!r.ok)throw Error(x.error||'Unable to check input');
+ if(raw!==$('sample').value)return;
+ box.replaceChildren(el('small',x.examples+' examples matched · '+x.tested.toLocaleString()+' assignments checked'),el('strong',x.formula),el('p','Source: '+x.source+' · '+(x.extra?'one additional step':'direct reuse')),el('small','Unused: '+(x.unused.join(', ')||'none')))
+ }catch(e){box.textContent=e.message}
+ finally{$('solve').disabled=false;if(!box.hidden)box.scrollIntoView({block:'nearest'})}
+};
+</script></html>

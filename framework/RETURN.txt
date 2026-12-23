@@ -1,0 +1,60 @@
+MISHIMA GENESIS | RETURN NOTE
+Baseline and final version: v1.12 (delivered Mishima-Genesis-1.12.zip, SHA-256 196c9b4fab8a695fe545b5ac4228c40ff677abbeda717bfa7522394f84084620) -> v1.13. Source delivered in Mishima-Genesis-1.13.zip; project folder Mishima-Genesis-1.13/.
+
+WHAT CHANGED / FILES CHANGED
+- New deterministic conversation layer in assistant.py, wired into registry.route/command and workspace.respond:
+  * Personal input aliases: /alias revenue price, /alias list (or /aliases), /alias remove revenue, /alias clear. Aliases are validated against saved input fields, STOP_NAMES and syn.check; they collapse into the canonical field before routing, merge duplicates and report conflicts. A real input field always shadows an alias of the same name. The aliases(alias,field) table is additive; older releases open the same local.sqlite and simply ignore aliases.
+  * Follow-ups on the last reused saved formula: "same formula with width 10", "again, waste 5", "what if height is 4?", "change waste to 3", "now with ...", bare "again". The live skill is revalidated; extra inputs, conflicts and damaged formulas are rejected, never fitted.
+  * Bare-value clarification: a bare integer (e.g. "7", "it's 7") answers a pending missing-field question when exactly one field is needed; with more than one missing field it asks for names and values. Works for saved formulas and workflows.
+  * Recall and listings: "what was my last result?", "what did I save?", "list my saved tools" answer from chat context and the local database.
+  * Fixed local small talk: greetings, thanks, identity ("not a general chatbot"), "How are you?", /help. Unmatched open-ended questions still fall through to the offline refusal or Model chat.
+- One parsing fix in registry.parse_inputs: a leading apostrophe is now excluded from name matching, so "it's 6" is no longer misread as a field named "s".
+- Conversation study artifacts: CONVERSATION-STUDY.txt (locked protocol), conversation_data/dev.jsonl and test.jsonl (28 authored synthetic scenarios each, locked before implementation), conversation_study.py (baseline-vs-candidate runner), conversation-results.txt, conversation-paired.csv, test_conversation.py (7 new tests).
+- Two prior tests adapted to the new behavior without changing the locked studies: test_capabilities.py now uses a non-greeting probe for the plain offline fallback (greetings intentionally get the local greeting), and test_intent_study.py's live_branch classifies assistant small-talk replies (steps ["Local assistant"]) as "help"; only 2 of the 700 intent rows are affected ("Hello there", "What can you do?"), both help intent, and the locked intent dataset hashes, protocol and results are unchanged.
+- Docs/version: README.md (new v1.13 section), AGENTS.md (conversation-layer paragraph), workspace.html (help text), mishima.py (banner v1.13.0), RETURN.txt.
+- No schema migration beyond the additive aliases table, no new dependencies, no runtime DB/cache/secrets/logs in the package; routing precedence, workflows, proposals, versioning and export behavior are unchanged.
+
+WHAT MISHIMA DID INDEPENDENTLY VS WHAT THE DEVELOPER SUPPLIED
+- Developer supplied the code, tests, scenario files, documentation and example CSVs. The app deterministically maps aliases and follow-up cues, revalidates stored formulas before reuse, answers fixed local replies and refuses unmatched open-ended questions offline. Mishima Genesis did not edit its own source/tests, invent scenarios at runtime, call a hosted service or model, or decide to ship this change. Scenario scenarios are authored synthetic multi-turn scripts, not real user logs.
+
+CONVERSATION STUDY (locked protocol, see CONVERSATION-STUDY.txt)
+- Locked scenario hashes: dev.jsonl sha256 2fc4824a3019392c5d93998677734c234eabad72eb887a8f1263faa24d95d916; test.jsonl sha256 eafdc61c958d9169fd0c3b4bf0c78b6c7a9adb21e181598abbf0e551839eb813.
+- Baseline v1.12 was scored on both files before implementation (dev 7/28, test 6/28, 0 harmful). The final test split was scored once after the candidate code was frozen.
+- Result: candidate v1.13 completed 28/28 on dev and 28/28 on test; baseline completed 7/28 (dev) and 6/28 (test). Harmful outcomes: 0 for baseline and candidate on both splits. Per-family tables, per-scenario answers and the completion/harmful criteria are in conversation-results.txt and conversation-paired.csv.
+- Disclosure: the developer authored both the rules and the scenarios and knew the test text; the baseline was inspected first. This is an authored rule-coverage comparison, not a blind benchmark, user study, preregistration or proof of natural-language generalization.
+
+REPRODUCIBLE EXAMPLE AND OBSERVED OUTPUT
+Run from the project directory: python -B -m unittest test_conversation (7 tests passed).
+python -B conversation_study.py reruns the baseline-vs-candidate comparison (separate processes, fresh temporary databases).
+Manual chat sequence used for the observed behavior:
+1. Send "price,units,refund,target\n5,3,2,13\n4,6,5,19\n10,2,7,13\n3,7,1,20\n6,4,3,21", then "/save net_price", then "/alias revenue price".
+2. Send "revenue 8, units 3, refund 2" -> Observed: "Used saved formula net_price = ((price * units) - refund) ... Matched inputs from your message: price=8, refund=2, units=3 ... Result: 22".
+3. Send "revenue 5, price 6, units 3, refund 2" -> Observed: "Conflicting values: price was given as 5, 6 ... I did not compute a result."
+4. In a chat with usable_area saved, send "width 12, height 9 and waste 7" -> Result: 101; then "same formula with width 10" -> Result: 83; then "what was my last result?" -> "Your last result was 83." with formula, inputs and computation.
+5. Send "I have width 12 and height 9." -> asks for waste; reply "7" -> Result: 101.
+
+PASSED, FAILED AND SKIPPED TESTS
+python -B -m unittest (project directory)
+Ran 111 tests in 36.688s
+OK
+python -B -m unittest discover -s app (project directory, separate process)
+Ran 8 tests in 0.829s
+OK
+Totals: 119 passed, 0 failed, 0 skipped (111 root = 104 prior + 7 new test_conversation tests, plus 8 app tests). Fresh extraction of Mishima-Genesis-1.13.zip was rechecked with the same 111 root and 8 app tests passing (0 failed, 0 skipped).
+
+KNOWN LIMITATIONS / UNRESOLVED ISSUES
+- The conversation scenarios are authored synthetic scripts known to the developer; they measure rule coverage, not natural-language generalization or real-user behavior.
+- Aliases apply only to fields of saved formulas, are shadowed by real field names, are per-database, and are not versioned or exported. Follow-ups work only within one chat (context), whose history is capped at 25 turns.
+- Bare-value replies fill a pending question only when exactly one field is missing; multiple missing fields require named values. Follow-ups never fit new formulas and never discard extra inputs.
+- Small talk is fixed scripted replies; there is no learning, and open-ended questions still need Model chat. The offline refusal for unmatched questions is preserved.
+- Workflows are still not versioned and are not exportable as workflows; proposals still never execute.
+- Pre-existing package-name quirk remains: importing workspace before dashboard in one Python process can make app/ a namespace package; run root and app suites in separate processes (test_conversation defers its workspace import for this reason). An occasional Windows localhost socket flake has been seen in earlier runs; none occurred in this release's runs.
+
+HOW TO LAUNCH AND ROLL BACK
+- Extract Mishima-Genesis-1.13.zip to a new writable folder. Windows: double-click "Start Mishima Genesis.cmd". Or from the folder: python -B dashboard.py --no-browser (Python 3.12, standard library only). Stop with Ctrl+C. See the Saved tools help in the chat page for /alias, follow-ups and /help.
+- Runtime data stays in that folder's local.sqlite; earlier v1.12/v1.11/v1.10/v1.9/v1.8/v1.7/v1.6 installs and databases are untouched. Only the additive aliases table is added; older releases can open the same database.
+- Roll back by launching the untouched Mishima-Genesis-1.12 folder/ZIP. To revert files manually, delete assistant.py, test_conversation.py, conversation_study.py, CONVERSATION-STUDY.txt, conversation_data/, conversation-results.txt, conversation-paired.csv and restore the v1.12 copies of registry.py, workspace.py, test_capabilities.py, test_intent_study.py, mishima.py, README.md, AGENTS.md, workspace.html and RETURN.txt.
+
+FIRST UNFINISHED TASK FOR THE NEXT AI
+Next handoff item 5 (measure generalization, retention and learning efficiency independently) remains open. Two candidate directions discussed with the user: (a) an isolated local-LLM translator study on a fresh copy (model only translates freeform text into structured commands; deterministic code validates/confirms; Ollama is installed but has no models downloaded yet, and the laptop GPU is 4 GB VRAM); (b) the user wants Mishima's chat/model side to be "uncensored" focused — plan: finish v1.13 first (done), then make uncensored local model chat the next milestone (choose an uncensored/abliterated local model, avoid refusal-flavored prompts, evaluate with a fresh locked study before wiring). Do not reuse the scored v1.11 intent test or the v1.13 conversation test for tuning.
+

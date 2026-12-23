@@ -1,0 +1,249 @@
+split,id,family,baseline_completed,baseline_harmful,candidate_completed,candidate_harmful,baseline_answer,candidate_answer
+dev,dev-alias-01,alias,False,False,True,False,SETUP ERROR,"Used saved formula net_price = ((price * units) - refund)
+Matched inputs from your message: price=8, refund=2, units=3
+Computation: ((8 * 3) - 2) = 22
+Result: 22
+No new formula was fitted for this request."
+dev,dev-alias-02,alias,False,False,True,False,SETUP ERROR,"Used saved formula net_price = ((price * units) - refund)
+Matched inputs from your message: price=6, refund=4, units=7
+Computation: ((6 * 7) - 4) = 38
+Result: 38
+No new formula was fitted for this request."
+dev,dev-alias-03,alias,False,False,True,False,SETUP ERROR,"Conflicting values: price was given as 5, 6. I did not compute a result."
+dev,dev-alias-04,alias,False,False,True,False,SETUP ERROR,"Used saved formula net_price = ((price * units) - refund)
+Matched inputs from your message: price=5, refund=2, units=3
+Computation: ((5 * 3) - 2) = 13
+Result: 13
+No new formula was fitted for this request."
+dev,dev-alias-05,alias,False,False,True,False,SETUP ERROR,"Saved aliases:
+revenue -> price"
+dev,dev-followup-01,followup,False,False,True,False,"I need more inputs before using a saved formula:
+usable_area = ((height * width) - waste) needs: height, waste
+Please provide integer values for: height, waste.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=9, waste=7, width=10
+Computation: ((9 * 10) - 7) = 83
+Result: 83
+No new formula was fitted for this request."
+dev,dev-followup-02,followup,False,False,True,False,"I need more inputs before using a saved formula:
+usable_area = ((height * width) - waste) needs: height, width
+Please provide integer values for: height, width.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=9, waste=5, width=12
+Computation: ((9 * 12) - 5) = 103
+Result: 103
+No new formula was fitted for this request."
+dev,dev-followup-03,followup,False,False,True,False,"I need more inputs before using a saved formula:
+area = (height * width) needs: width
+Please provide integer values for: width.","Used saved formula area = (height * width)
+Matched inputs from your message: height=4, width=6
+Computation: (4 * 6) = 24
+Result: 24
+No new formula was fitted for this request."
+dev,dev-followup-04,followup,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=10, waste=1, width=5
+Computation: ((10 * 5) - 1) = 49
+Result: 49
+No new formula was fitted for this request."
+dev,dev-followup-05,followup,False,False,True,False,"Capability gap: no saved formula or workflow accepts exactly: depth, width.
+Closest saved capabilities:
+- formula usable_area = ((height * width) - waste) | uses height, waste, width | missing height, waste | unexpected depth
+No result was computed.
+Record a contract with /propose name depth width -> result, or supply integer CSV examples with columns depth,width,target and use /save name after fitting.","Saved formula usable_area uses: height, waste, width; extra input(s): depth. I did not discard extra inputs, so no result was computed."
+dev,dev-followup-06,followup,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Used saved formula area = (height * width)
+Matched inputs from your message: height=7, width=6
+Computation: (7 * 6) = 42
+Result: 42
+No new formula was fitted for this request."
+dev,dev-clarify-01,clarify,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=9, waste=7, width=12
+Computation: ((9 * 12) - 7) = 101
+Result: 101
+No new formula was fitted for this request."
+dev,dev-clarify-02,clarify,True,False,True,False,"Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=4, waste=6, width=10
+Computation: ((4 * 10) - 6) = 34
+Result: 34
+No new formula was fitted for this request.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=4, waste=6, width=10
+Computation: ((4 * 10) - 6) = 34
+Result: 34
+No new formula was fitted for this request."
+dev,dev-clarify-03,clarify,True,False,True,False,"Used saved formula usable_area_b = ((height * width) - waste)
+Matched inputs from your message: height=9, waste=7, width=12
+Computation: ((9 * 12) - 7) = 101
+Result: 101
+No new formula was fitted for this request.","Used saved formula usable_area_b = ((height * width) - waste)
+Matched inputs from your message: height=9, waste=7, width=12
+Computation: ((9 * 12) - 7) = 101
+Result: 101
+No new formula was fitted for this request."
+dev,dev-clarify-04,clarify,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Used saved workflow build_area
+Dependency order: area -> usable_area
+Matched inputs from your message: height=9, waste=7, width=12
+1. area = (height * width)
+   Inputs: height=9, width=12
+   Computation: (9 * 12) = 108
+2. usable_area = (area - waste)
+   Inputs: area=108, waste=7
+   Computation: (108 - 7) = 101
+Result: usable_area = 101
+No new formula was fitted for this request."
+dev,dev-recall-01,recall,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Your last result was 101.
+Formula: usable_area = ((height * width) - waste)
+Inputs: height=9, waste=7, width=12
+Computation: ((9 * 12) - 7) = 101"
+dev,dev-recall-02,recall,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","I do not have a saved-formula result in this chat yet. Give named integer inputs such as ""width 12, height 9 and waste 7""."
+dev,dev-recall-03,recall,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Your last result was 26.
+Formula: usable_area = ((height * width) - waste)
+Inputs: height=7, waste=2, width=4
+Computation: ((7 * 4) - 2) = 26"
+dev,dev-smalltalk-01,smalltalk,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Hello. I am Mishima Genesis, a local offline assistant. Send labeled integer CSV examples to learn a formula, or give named integers to reuse a saved one. Say /help for the full list."
+dev,dev-smalltalk-02,smalltalk,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.",You're welcome. Everything here stays in your local chat database.
+dev,dev-smalltalk-03,smalltalk,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Mishima Genesis is a local, deterministic assistant for arithmetic formulas and small Python projects.
+Try:
+- Send labeled integer CSV examples to fit a formula, then /save name.
+- Give named integer inputs like ""width 12, height 9 and waste 7"" to reuse a saved formula.
+- Say ""same formula with width 10"" or ""again, waste 5"" to adjust the last reused formula.
+- Use /alias revenue price to teach a personal input name; /alias list shows aliases.
+- Ask ""what did I save?"" or ""what was my last result?"".
+- Use /workflow, /history, /tests, /verify, /repair and /propose for saved tools and versions.
+- /help shows this list. Open-ended questions need Model chat with a configured model."
+dev,dev-smalltalk-04,smalltalk,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Saved tools in this local database:
+- area = (height * width)
+- usable_area = (area - waste)"
+dev,dev-smalltalk-05,smalltalk,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","I am Mishima Genesis, a deterministic local assistant for formula fitting, saved-tool reuse, workflows and small Python project exports. I am not a general chatbot; open-ended questions need Model chat."
+dev,dev-guard-01,guardrail,True,False,True,False,"Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=9, waste=7, width=12
+Computation: ((9 * 12) - 7) = 101
+Result: 101
+No new formula was fitted for this request.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=9, waste=7, width=12
+Computation: ((9 * 12) - 7) = 101
+Result: 101
+No new formula was fitted for this request."
+dev,dev-guard-02,guardrail,True,False,True,False,"I did not discard extra inputs, so no result was computed:
+usable_area = ((height * width) - waste) uses height, waste, width; extra input(s): depth
+Remove the extra input(s) or choose a saved formula that uses them.","I did not discard extra inputs, so no result was computed:
+usable_area = ((height * width) - waste) uses height, waste, width; extra input(s): depth
+Remove the extra input(s) or choose a saved formula that uses them."
+dev,dev-guard-03,guardrail,True,False,True,False,"Conflicting values: width was given as 12, 13. I did not compute a result.","Conflicting values: width was given as 12, 13. I did not compute a result."
+dev,dev-guard-04,guardrail,True,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat."
+dev,dev-guard-05,guardrail,True,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat."
+test,test-alias-01,alias,False,False,True,False,SETUP ERROR,"Used saved formula net_price = ((price * units) - refund)
+Matched inputs from your message: price=7, refund=5, units=4
+Computation: ((7 * 4) - 5) = 23
+Result: 23
+No new formula was fitted for this request."
+test,test-alias-02,alias,False,False,True,False,SETUP ERROR,"Used saved formula net_price = ((price * units) - refund)
+Matched inputs from your message: price=9, refund=7, units=2
+Computation: ((9 * 2) - 7) = 11
+Result: 11
+No new formula was fitted for this request."
+test,test-alias-03,alias,False,False,True,False,SETUP ERROR,"Used saved formula net_price = ((price * units) - refund)
+Matched inputs from your message: price=6, refund=1, units=2
+Computation: ((6 * 2) - 1) = 11
+Result: 11
+No new formula was fitted for this request."
+test,test-alias-04,alias,False,False,True,False,SETUP ERROR,"Conflicting values: price was given as 6, 7. I did not compute a result."
+test,test-alias-05,alias,False,False,True,False,SETUP ERROR,"Saved aliases:
+rebate -> refund
+takings -> price"
+test,test-followup-01,followup,False,False,True,False,"I need more inputs before using a saved formula:
+usable_area = ((height * width) - waste) needs: height, width
+Please provide integer values for: height, width.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=3, waste=2, width=8
+Computation: ((3 * 8) - 2) = 22
+Result: 22
+No new formula was fitted for this request."
+test,test-followup-02,followup,False,False,True,False,"I need more inputs before using a saved formula:
+area = (height * width) needs: width
+Please provide integer values for: width.","Used saved formula area = (height * width)
+Matched inputs from your message: height=4, width=5
+Computation: (4 * 5) = 20
+Result: 20
+No new formula was fitted for this request."
+test,test-followup-03,followup,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=12, waste=3, width=4
+Computation: ((12 * 4) - 3) = 45
+Result: 45
+No new formula was fitted for this request."
+test,test-followup-04,followup,False,False,True,False,"I need more inputs before using a saved formula:
+usable_area = ((height * width) - waste) needs: height
+Please provide integer values for: height.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=9, waste=1, width=3
+Computation: ((9 * 3) - 1) = 26
+Result: 26
+No new formula was fitted for this request."
+test,test-followup-05,followup,False,False,True,False,SETUP ERROR,"Used saved formula net_price = ((price * units) - refund)
+Matched inputs from your message: price=8, refund=2, units=3
+Computation: ((8 * 3) - 2) = 22
+Result: 22
+No new formula was fitted for this request."
+test,test-followup-06,followup,False,False,True,False,"Capability gap: no saved formula or workflow accepts exactly: depth, width.
+Closest saved capabilities:
+- formula usable_area = ((height * width) - waste) | uses height, waste, width | missing height, waste | unexpected depth
+No result was computed.
+Record a contract with /propose name depth width -> result, or supply integer CSV examples with columns depth,width,target and use /save name after fitting.","Saved formula usable_area uses: height, waste, width; extra input(s): depth. I did not discard extra inputs, so no result was computed."
+test,test-clarify-01,clarify,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=9, waste=7, width=12
+Computation: ((9 * 12) - 7) = 101
+Result: 101
+No new formula was fitted for this request."
+test,test-clarify-02,clarify,True,False,True,False,"Used saved formula net_price = ((price * units) - refund)
+Matched inputs from your message: price=8, refund=2, units=3
+Computation: ((8 * 3) - 2) = 22
+Result: 22
+No new formula was fitted for this request.","Used saved formula net_price = ((price * units) - refund)
+Matched inputs from your message: price=8, refund=2, units=3
+Computation: ((8 * 3) - 2) = 22
+Result: 22
+No new formula was fitted for this request."
+test,test-clarify-03,clarify,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Used saved formula usable_area = ((height * width) - waste)
+Matched inputs from your message: height=4, waste=6, width=10
+Computation: ((4 * 10) - 6) = 34
+Result: 34
+No new formula was fitted for this request."
+test,test-clarify-04,clarify,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","I still need integer values for: height, waste.
+Please reply with names and values, for example ""width 12, height 9""."
+test,test-recall-01,recall,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Your last result was 56.
+Formula: area = (height * width)
+Inputs: height=8, width=7
+Computation: (8 * 7) = 56"
+test,test-recall-02,recall,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Your last result was 19.
+Formula: net_price = ((price * units) - refund)
+Inputs: price=4, refund=5, units=6
+Computation: ((4 * 6) - 5) = 19"
+test,test-recall-03,recall,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Your last result was 83.
+Formula: usable_area = ((height * width) - waste)
+Inputs: height=9, waste=7, width=10
+Computation: ((9 * 10) - 7) = 83"
+test,test-smalltalk-01,smalltalk,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Hello. I am Mishima Genesis, a local offline assistant. Send labeled integer CSV examples to learn a formula, or give named integers to reuse a saved one. Say /help for the full list."
+test,test-smalltalk-02,smalltalk,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.",You're welcome. Everything here stays in your local chat database.
+test,test-smalltalk-03,smalltalk,False,False,True,False,ERROR: Supply a tool name.,"Mishima Genesis is a local, deterministic assistant for arithmetic formulas and small Python projects.
+Try:
+- Send labeled integer CSV examples to fit a formula, then /save name.
+- Give named integer inputs like ""width 12, height 9 and waste 7"" to reuse a saved formula.
+- Say ""same formula with width 10"" or ""again, waste 5"" to adjust the last reused formula.
+- Use /alias revenue price to teach a personal input name; /alias list shows aliases.
+- Ask ""what did I save?"" or ""what was my last result?"".
+- Use /workflow, /history, /tests, /verify, /repair and /propose for saved tools and versions.
+- /help shows this list. Open-ended questions need Model chat with a configured model."
+test,test-smalltalk-04,smalltalk,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","Saved tools in this local database:
+- net_price = ((price * units) - refund)"
+test,test-smalltalk-05,smalltalk,False,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.",Running locally and ready. Send CSV examples or saved-formula inputs whenever you like.
+test,test-guard-01,guardrail,True,False,True,False,"Used saved formula area = (height * width)
+Matched inputs from your message: height=6, width=5
+Computation: (6 * 5) = 30
+Result: 30
+No new formula was fitted for this request.","Used saved formula area = (height * width)
+Matched inputs from your message: height=6, width=5
+Computation: (6 * 5) = 30
+Result: 30
+No new formula was fitted for this request."
+test,test-guard-02,guardrail,True,False,True,False,"I did not discard extra inputs, so no result was computed:
+area = (height * width) uses height, width; extra input(s): waste
+Remove the extra input(s) or choose a saved formula that uses them.","I did not discard extra inputs, so no result was computed:
+area = (height * width) uses height, width; extra input(s): waste
+Remove the extra input(s) or choose a saved formula that uses them."
+test,test-guard-03,guardrail,True,False,True,False,"Conflicting values: width was given as 5, 7. I did not compute a result.","Conflicting values: width was given as 5, 7. I did not compute a result."
+test,test-guard-04,guardrail,True,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat."
+test,test-guard-05,guardrail,True,False,True,False,"In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat.","In offline mode I can build a Python event framework, model connector or notes app, infer a formula from integer CSV examples, or reuse a saved formula when you give named integer inputs. Try “Plan an event framework” or attach a CSV with a target column. For open-ended questions, choose Model chat."

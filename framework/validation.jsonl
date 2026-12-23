@@ -1,0 +1,15 @@
+{"text": "Can you print the bill?", "label": "Billing"}
+{"text": "My payment disappeared", "label": "Billing"}
+{"text": "Login is fine but my invoice is missing", "label": "Billing"}
+{"text": "Parcel arrived. Explain the charge", "label": "Billing"}
+{"text": "Dispute this invoice", "label": "Billing"}
+{"text": "I lost my password", "label": "Accounts"}
+{"text": "Sign in is broken", "label": "Accounts"}
+{"text": "Not a parcel issue; my login failed", "label": "Accounts"}
+{"text": "The invoice is correct but I cannot access my account", "label": "Accounts"}
+{"text": "Login rejected", "label": "Accounts"}
+{"text": "Will this package arrive soon?", "label": "Delivery"}
+{"text": "Shipment missing", "label": "Delivery"}
+{"text": "Not a login issue. Track my parcel", "label": "Delivery"}
+{"text": "My payment went through but tracking is stuck", "label": "Delivery"}
+{"text": "Find the parcel", "label": "Delivery"}

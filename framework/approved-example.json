@@ -1,0 +1,36 @@
+{
+  "model": {
+    "method": "context",
+    "cues": {
+      "login": "Accounts",
+      "invoice": "Billing",
+      "parcel": "Delivery",
+      "account": "Accounts",
+      "bill": "Billing",
+      "charge": "Billing",
+      "package": "Delivery",
+      "password": "Accounts",
+      "payment": "Billing",
+      "shipment": "Delivery",
+      "sign in": "Accounts",
+      "tracking": "Delivery"
+    }
+  },
+  "scores": {
+    "original": {
+      "correct": 3,
+      "review": 10,
+      "wrong": 2
+    },
+    "learned": {
+      "correct": 9,
+      "review": 6,
+      "wrong": 0
+    },
+    "context": {
+      "correct": 15,
+      "review": 0,
+      "wrong": 0
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{"template": "fit_train_01", "intent": "fit_formula", "text": "Fit a formula to these examples:\nx,y,target\n1,2,3\n2,3,5\n4,5,9\n6,1,7", "selected": false}
+{"template": "fit_train_01", "intent": "fit_formula", "text": "Fit a formula to these examples:\nwidth,height,target\n2,3,6\n4,5,20\n6,7,42\n3,8,24", "selected": false}
+{"template": "fit_train_01", "intent": "fit_formula", "text": "Fit a formula to these examples:\na,b,target\n1,4,5\n2,5,7\n3,6,9\n9,1,10", "selected": false}
+{"template": "fit_train_02", "intent": "fit_formula", "text": "Learn the calculation from this table:\na,b,target\n1,4,5\n2,5,7\n3,6,9\n9,1,10", "selected": false}
+{"template": "fit_train_02", "intent": "fit_formula", "text": "Learn the calculation from this table:\nprice,units,target\n2,3,6\n4,5,20\n6,2,12\n5,7,35", "selected": false}
+{"template": "fit_train_02", "intent": "fit_formula", "text": "Learn the calculation from this table:\nhours,rate,target\n1,4,4\n2,4,8\n3,4,12\n5,4,20", "selected": false}
+{"template": "fit_train_03", "intent": "fit_formula", "text": "Infer the relation from these labeled rows:\nhours,rate,target\n1,4,4\n2,4,8\n3,4,12\n5,4,20", "selected": false}
+{"template": "fit_train_03", "intent": "fit_formula", "text": "Infer the relation from these labeled rows:\nqty,cost,target\n3,2,6\n5,4,20\n7,1,7\n2,8,16", "selected": false}
+{"template": "fit_train_03", "intent": "fit_formula", "text": "Infer the relation from these labeled rows:\nx,y,target\n1,2,3\n2,3,5\n4,5,9\n6,1,7", "selected": false}
+{"template": "fit_train_04", "intent": "fit_formula", "text": "Find the arithmetic rule for this target column:\nx,y,target\n1,2,3\n2,3,5\n4,5,9\n6,1,7", "selected": false}
+{"template": "fit_train_04", "intent": "fit_formula", "text": "Find the arithmetic rule for this target column:\nwidth,height,target\n2,3,6\n4,5,20\n6,7,42\n3,8,24", "selected": false}
+{"template": "fit_train_04", "intent": "fit_formula", "text": "Find the arithmetic rule for this target column:\na,b,target\n1,4,5\n2,5,7\n3,6,9\n9,1,10", "selected": false}
+{"template": "fit_train_05", "intent": "fit_formula", "text": "Train a formula from the examples below:\na,b,target\n1,4,5\n2,5,7\n3,6,9\n9,1,10", "selected": false}
+{"template": "fit_train_05", "intent": "fit_formula", "text": "Train a formula from the examples below:\nprice,units,target\n2,3,6\n4,5,20\n6,2,12\n5,7,35", "selected": false}
+{"template": "fit_train_05", "intent": "fit_formula", "text": "Train a formula from the examples below:\nhours,rate,target\n1,4,4\n2,4,8\n3,4,12\n5,4,20", "selected": false}
+{"template": "fit_train_06", "intent": "fit_formula", "text": "Work out the equation matching this target column:\nhours,rate,target\n1,4,4\n2,4,8\n3,4,12\n5,4,20", "selected": false}
+{"template": "fit_train_06", "intent": "fit_formula", "text": "Work out the equation matching this target column:\nqty,cost,target\n3,2,6\n5,4,20\n7,1,7\n2,8,16", "selected": false}
+{"template": "fit_train_06", "intent": "fit_formula", "text": "Work out the equation matching this target column:\nx,y,target\n1,2,3\n2,3,5\n4,5,9\n6,1,7", "selected": false}
+{"template": "fit_train_07", "intent": "fit_formula", "text": "Discover the formula for these labeled examples:\nx,y,target\n1,2,3\n2,3,5\n4,5,9\n6,1,7", "selected": false}
+{"template": "fit_train_07", "intent": "fit_formula", "text": "Discover the formula for these labeled examples:\nwidth,height,target\n2,3,6\n4,5,20\n6,7,42\n3,8,24", "selected": false}
+{"template": "fit_train_07", "intent": "fit_formula", "text": "Discover the formula for these labeled examples:\na,b,target\n1,4,5\n2,5,7\n3,6,9\n9,1,10", "selected": false}
+{"template": "fit_train_08", "intent": "fit_formula", "text": "Use these rows to fit a rule with a target column:\na,b,target\n1,4,5\n2,5,7\n3,6,9\n9,1,10", "selected": false}
+{"template": "fit_train_08", "intent": "fit_formula", "text": "Use these rows to fit a rule with a target column:\nprice,units,target\n2,3,6\n4,5,20\n6,2,12\n5,7,35", "selected": false}
+{"template": "fit_train_08", "intent": "fit_formula", "text": "Use these rows to fit a rule with a target column:\nhours,rate,target\n1,4,4\n2,4,8\n3,4,12\n5,4,20", "selected": false}
+{"template": "fit_train_09", "intent": "fit_formula", "text": "Please learn a formula from this CSV:\nhours,rate,target\n1,4,4\n2,4,8\n3,4,12\n5,4,20", "selected": false}
+{"template": "fit_train_09", "intent": "fit_formula", "text": "Please learn a formula from this CSV:\nqty,cost,target\n3,2,6\n5,4,20\n7,1,7\n2,8,16", "selected": false}
+{"template": "fit_train_09", "intent": "fit_formula", "text": "Please learn a formula from this CSV:\nx,y,target\n1,2,3\n2,3,5\n4,5,9\n6,1,7", "selected": false}
+{"template": "fit_train_10", "intent": "fit_formula", "text": "Analyze these training examples and infer the formula:\nx,y,target\n1,2,3\n2,3,5\n4,5,9\n6,1,7", "selected": false}
+{"template": "fit_train_10", "intent": "fit_formula", "text": "Analyze these training examples and infer the formula:\nwidth,height,target\n2,3,6\n4,5,20\n6,7,42\n3,8,24", "selected": false}
+{"template": "fit_train_10", "intent": "fit_formula", "text": "Analyze these training examples and infer the formula:\na,b,target\n1,4,5\n2,5,7\n3,6,9\n9,1,10", "selected": false}
+{"template": "saved_train_01", "intent": "saved_calc", "text": "Use the saved formula with width=12, height=9, waste=7.", "selected": false}
+{"template": "saved_train_01", "intent": "saved_calc", "text": "Use the saved formula with price: 4, units: 6, refund: 5.", "selected": false}
+{"template": "saved_train_01", "intent": "saved_calc", "text": "Use the saved formula with depth 8, radius 5, height 3.", "selected": false}
+{"template": "saved_train_02", "intent": "saved_calc", "text": "Calculate the result using price: 8, units: 5, refund: 3.", "selected": false}
+{"template": "saved_train_02", "intent": "saved_calc", "text": "Calculate the result using depth 10, radius 3, height 2.", "selected": false}
+{"template": "saved_train_02", "intent": "saved_calc", "text": "Calculate the result using distance is 7, speed is 2, delay is 6.", "selected": false}
+{"template": "saved_train_03", "intent": "saved_calc", "text": "Run my saved tool with depth 7, radius 2, height 6.", "selected": false}
+{"template": "saved_train_03", "intent": "saved_calc", "text": "Run my saved tool with distance is 15, speed is 4, delay is 9.", "selected": false}
+{"template": "saved_train_03", "intent": "saved_calc", "text": "Run my saved tool with hours=3, power=11, offset=8.", "selected": false}
+{"template": "saved_train_04", "intent": "saved_calc", "text": "Apply the saved formula to distance is 3, speed is 11, delay is 8.", "selected": false}
+{"template": "saved_train_04", "intent": "saved_calc", "text": "Apply the saved formula to hours=6, power=7, offset=4.", "selected": false}
+{"template": "saved_train_04", "intent": "saved_calc", "text": "Apply the saved formula to width: 9, height: 2, waste: 5.", "selected": false}
+{"template": "saved_train_05", "intent": "saved_calc", "text": "What is the output for hours=9, power=2, offset=5?", "selected": false}
+{"template": "saved_train_05", "intent": "saved_calc", "text": "What is the output for width: 14, height: 6, waste: 3?", "selected": false}
+{"template": "saved_train_05", "intent": "saved_calc", "text": "What is the output for price 12, units 9, refund 7?", "selected": false}
+{"template": "saved_train_06", "intent": "saved_calc", "text": "Use the saved tool for width: 12, height: 9, waste: 7.", "selected": false}
+{"template": "saved_train_06", "intent": "saved_calc", "text": "Use the saved tool for price 4, units 6, refund 5.", "selected": false}
+{"template": "saved_train_06", "intent": "saved_calc", "text": "Use the saved tool for depth is 8, radius is 5, height is 3.", "selected": false}
+{"template": "saved_train_07", "intent": "saved_calc", "text": "Evaluate the saved formula using price 8, units 5, refund 3.", "selected": false}
+{"template": "saved_train_07", "intent": "saved_calc", "text": "Evaluate the saved formula using depth is 10, radius is 3, height is 2.", "selected": false}
+{"template": "saved_train_07", "intent": "saved_calc", "text": "Evaluate the saved formula using distance=7, speed=2, delay=6.", "selected": false}
+{"template": "saved_train_08", "intent": "saved_calc", "text": "Get the result from my saved tool with depth is 7, radius is 2, height is 6.", "selected": false}
+{"template": "saved_train_08", "intent": "saved_calc", "text": "Get the result from my saved tool with distance=15, speed=4, delay=9.", "selected": false}
+{"template": "saved_train_08", "intent": "saved_calc", "text": "Get the result from my saved tool with hours: 3, power: 11, offset: 8.", "selected": false}
+{"template": "saved_train_09", "intent": "saved_calc", "text": "What result comes from the saved formula for distance=3, speed=11, delay=8?", "selected": false}
+{"template": "saved_train_09", "intent": "saved_calc", "text": "What result comes from the saved formula for hours: 6, power: 7, offset: 4?", "selected": false}
+{"template": "saved_train_09", "intent": "saved_calc", "text": "What result comes from the saved formula for width 9, height 2, waste 5?", "selected": false}
+{"template": "saved_train_10", "intent": "saved_calc", "text": "Compute the output with hours: 9, power: 2, offset: 5.", "selected": false}
+{"template": "saved_train_10", "intent": "saved_calc", "text": "Compute the output with width 14, height 6, waste 3.", "selected": false}
+{"template": "saved_train_10", "intent": "saved_calc", "text": "Compute the output with price is 12, units is 9, refund is 7.", "selected": false}
+{"template": "export_train_01", "intent": "export_code", "text": "Turn that into a Python module.", "selected": true}
+{"template": "export_train_01", "intent": "export_code", "text": "Turn that into a Python module. Thanks.", "selected": true}
+{"template": "export_train_01", "intent": "export_code", "text": "Turn that into a Python module. When you can, please.", "selected": true}
+{"template": "export_train_02", "intent": "export_code", "text": "Export this saved formula as Python code.", "selected": true}
+{"template": "export_train_02", "intent": "export_code", "text": "Export this saved formula as Python code. Thanks.", "selected": true}
+{"template": "export_train_02", "intent": "export_code", "text": "Export this saved formula as Python code. When you can, please.", "selected": true}
+{"template": "export_train_03", "intent": "export_code", "text": "Package the calculator as a downloadable ZIP.", "selected": true}
+{"template": "export_train_03", "intent": "export_code", "text": "Package the calculator as a downloadable ZIP. Thanks.", "selected": true}
+{"template": "export_train_03", "intent": "export_code", "text": "Package the calculator as a downloadable ZIP. When you can, please.", "selected": true}
+{"template": "export_train_04", "intent": "export_code", "text": "Convert the result into a Python package.", "selected": true}
+{"template": "export_train_04", "intent": "export_code", "text": "Convert the result into a Python package. Thanks.", "selected": true}
+{"template": "export_train_04", "intent": "export_code", "text": "Convert the result into a Python package. When you can, please.", "selected": true}
+{"template": "export_train_05", "intent": "export_code", "text": "Give me the Python source for this saved tool.", "selected": true}
+{"template": "export_train_05", "intent": "export_code", "text": "Give me the Python source for this saved tool. Thanks.", "selected": true}
+{"template": "export_train_05", "intent": "export_code", "text": "Give me the Python source for this saved tool. When you can, please.", "selected": true}
+{"template": "export_train_06", "intent": "export_code", "text": "Download the generated calculator project.", "selected": true}
+{"template": "export_train_06", "intent": "export_code", "text": "Download the generated calculator project. Thanks.", "selected": true}
+{"template": "export_train_06", "intent": "export_code", "text": "Download the generated calculator project. When you can, please.", "selected": true}
+{"template": "export_train_07", "intent": "export_code", "text": "Bundle the saved formula into a zip file.", "selected": true}
+{"template": "export_train_07", "intent": "export_code", "text": "Bundle the saved formula into a zip file. Thanks.", "selected": true}
+{"template": "export_train_07", "intent": "export_code", "text": "Bundle the saved formula into a zip file. When you can, please.", "selected": true}
+{"template": "export_train_08", "intent": "export_code", "text": "Create a Python module from the saved formula.", "selected": true}
+{"template": "export_train_08", "intent": "export_code", "text": "Create a Python module from the saved formula. Thanks.", "selected": true}
+{"template": "export_train_08", "intent": "export_code", "text": "Create a Python module from the saved formula. When you can, please.", "selected": true}
+{"template": "export_train_09", "intent": "export_code", "text": "Wrap this saved formula in a Python package.", "selected": true}
+{"template": "export_train_09", "intent": "export_code", "text": "Wrap this saved formula in a Python package. Thanks.", "selected": true}
+{"template": "export_train_09", "intent": "export_code", "text": "Wrap this saved formula in a Python package. When you can, please.", "selected": true}
+{"template": "export_train_10", "intent": "export_code", "text": "Export the saved tool as a runnable module.", "selected": true}
+{"template": "export_train_10", "intent": "export_code", "text": "Export the saved tool as a runnable module. Thanks.", "selected": true}
+{"template": "export_train_10", "intent": "export_code", "text": "Export the saved tool as a runnable module. When you can, please.", "selected": true}
+{"template": "ev_train_01", "intent": "events_project", "text": "Build an event framework", "selected": false}
+{"template": "ev_train_01", "intent": "events_project", "text": "Please build an event framework", "selected": false}
+{"template": "ev_train_01", "intent": "events_project", "text": "Can you build an event framework?", "selected": false}
+{"template": "ev_train_02", "intent": "events_project", "text": "Plan a publish/subscribe service", "selected": false}
+{"template": "ev_train_02", "intent": "events_project", "text": "Please plan a publish/subscribe service", "selected": false}
+{"template": "ev_train_02", "intent": "events_project", "text": "Can you plan a publish/subscribe service?", "selected": false}
+{"template": "ev_train_03", "intent": "events_project", "text": "Create a pubsub API", "selected": false}
+{"template": "ev_train_03", "intent": "events_project", "text": "Please create a pubsub API", "selected": false}
+{"template": "ev_train_03", "intent": "events_project", "text": "Can you create a pubsub API?", "selected": false}
+{"template": "ev_train_04", "intent": "events_project", "text": "Design an event-driven backend", "selected": false}
+{"template": "ev_train_04", "intent": "events_project", "text": "Please design an event-driven backend", "selected": false}
+{"template": "ev_train_04", "intent": "events_project", "text": "Can you design an event-driven backend?", "selected": false}
+{"template": "ev_train_05", "intent": "events_project", "text": "Scaffold a message bus for events", "selected": false}
+{"template": "ev_train_05", "intent": "events_project", "text": "Please scaffold a message bus for events", "selected": false}
+{"template": "ev_train_05", "intent": "events_project", "text": "Can you scaffold a message bus for events?", "selected": false}
+{"template": "ev_train_06", "intent": "events_project", "text": "Set up an event processing pipeline", "selected": false}
+{"template": "ev_train_06", "intent": "events_project", "text": "Please set up an event processing pipeline", "selected": false}
+{"template": "ev_train_06", "intent": "events_project", "text": "Can you set up an event processing pipeline?", "selected": false}
+{"template": "ev_train_07", "intent": "events_project", "text": "Build a notification service using publish/subscribe", "selected": false}
+{"template": "ev_train_07", "intent": "events_project", "text": "Please build a notification service using publish/subscribe", "selected": false}
+{"template": "ev_train_07", "intent": "events_project", "text": "Can you build a notification service using publish/subscribe?", "selected": false}
+{"template": "ev_train_08", "intent": "events_project", "text": "Create an event source module", "selected": false}
+{"template": "ev_train_08", "intent": "events_project", "text": "Please create an event source module", "selected": false}
+{"template": "ev_train_08", "intent": "events_project", "text": "Can you create an event source module?", "selected": false}
+{"template": "ev_train_09", "intent": "events_project", "text": "Make a lightweight message broker", "selected": false}
+{"template": "ev_train_09", "intent": "events_project", "text": "Please make a lightweight message broker", "selected": false}
+{"template": "ev_train_09", "intent": "events_project", "text": "Can you make a lightweight message broker?", "selected": false}
+{"template": "ev_train_10", "intent": "events_project", "text": "Assemble an event emitter library", "selected": false}
+{"template": "ev_train_10", "intent": "events_project", "text": "Please assemble an event emitter library", "selected": false}
+{"template": "ev_train_10", "intent": "events_project", "text": "Can you assemble an event emitter library?", "selected": false}
+{"template": "cn_train_01", "intent": "connector_project", "text": "Build a provider connector", "selected": false}
+{"template": "cn_train_01", "intent": "connector_project", "text": "Please build a provider connector", "selected": false}
+{"template": "cn_train_01", "intent": "connector_project", "text": "Can you build a provider connector?", "selected": false}
+{"template": "cn_train_02", "intent": "connector_project", "text": "Create a model connector", "selected": false}
+{"template": "cn_train_02", "intent": "connector_project", "text": "Please create a model connector", "selected": false}
+{"template": "cn_train_02", "intent": "connector_project", "text": "Can you create a model connector?", "selected": false}
+{"template": "cn_train_03", "intent": "connector_project", "text": "Make an API connector project", "selected": false}
+{"template": "cn_train_03", "intent": "connector_project", "text": "Please make an API connector project", "selected": false}
+{"template": "cn_train_03", "intent": "connector_project", "text": "Can you make an API connector project?", "selected": false}
+{"template": "cn_train_04", "intent": "connector_project", "text": "Generate a provider adapter", "selected": false}
+{"template": "cn_train_04", "intent": "connector_project", "text": "Please generate a provider adapter", "selected": false}
+{"template": "cn_train_04", "intent": "connector_project", "text": "Can you generate a provider adapter?", "selected": false}
+{"template": "cn_train_05", "intent": "connector_project", "text": "Scaffold an adapter for a model provider", "selected": false}
+{"template": "cn_train_05", "intent": "connector_project", "text": "Please scaffold an adapter for a model provider", "selected": false}
+{"template": "cn_train_05", "intent": "connector_project", "text": "Can you scaffold an adapter for a model provider?", "selected": false}
+{"template": "cn_train_06", "intent": "connector_project", "text": "Assemble a connector module", "selected": false}
+{"template": "cn_train_06", "intent": "connector_project", "text": "Please assemble a connector module", "selected": false}
+{"template": "cn_train_06", "intent": "connector_project", "text": "Can you assemble a connector module?", "selected": false}
+{"template": "cn_train_07", "intent": "connector_project", "text": "Create a connector for an AI provider", "selected": false}
+{"template": "cn_train_07", "intent": "connector_project", "text": "Please create a connector for an AI provider", "selected": false}
+{"template": "cn_train_07", "intent": "connector_project", "text": "Can you create a connector for an AI provider?", "selected": false}
+{"template": "cn_train_08", "intent": "connector_project", "text": "Build an integration layer for external models", "selected": false}
+{"template": "cn_train_08", "intent": "connector_project", "text": "Please build an integration layer for external models", "selected": false}
+{"template": "cn_train_08", "intent": "connector_project", "text": "Can you build an integration layer for external models?", "selected": false}
+{"template": "cn_train_09", "intent": "connector_project", "text": "Design an adapter around a provider API", "selected": false}
+{"template": "cn_train_09", "intent": "connector_project", "text": "Please design an adapter around a provider API", "selected": false}
+{"template": "cn_train_09", "intent": "connector_project", "text": "Can you design an adapter around a provider API?", "selected": false}
+{"template": "cn_train_10", "intent": "connector_project", "text": "Wrap a model endpoint with a connector", "selected": false}
+{"template": "cn_train_10", "intent": "connector_project", "text": "Please wrap a model endpoint with a connector", "selected": false}
+{"template": "cn_train_10", "intent": "connector_project", "text": "Can you wrap a model endpoint with a connector?", "selected": false}
+{"template": "nt_train_01", "intent": "notes_project", "text": "Make a notes app", "selected": false}
+{"template": "nt_train_01", "intent": "notes_project", "text": "Please make a notes app", "selected": false}
+{"template": "nt_train_01", "intent": "notes_project", "text": "Can you make a notes app?", "selected": false}
+{"template": "nt_train_02", "intent": "notes_project", "text": "Build a document assistant", "selected": false}
+{"template": "nt_train_02", "intent": "notes_project", "text": "Please build a document assistant", "selected": false}
+{"template": "nt_train_02", "intent": "notes_project", "text": "Can you build a document assistant?", "selected": false}
+{"template": "nt_train_03", "intent": "notes_project", "text": "Create a notes management app", "selected": false}
+{"template": "nt_train_03", "intent": "notes_project", "text": "Please create a notes management app", "selected": false}
+{"template": "nt_train_03", "intent": "notes_project", "text": "Can you create a notes management app?", "selected": false}
+{"template": "nt_train_04", "intent": "notes_project", "text": "Plan a note-taking application", "selected": false}
+{"template": "nt_train_04", "intent": "notes_project", "text": "Please plan a note-taking application", "selected": false}
+{"template": "nt_train_04", "intent": "notes_project", "text": "Can you plan a note-taking application?", "selected": false}
+{"template": "nt_train_05", "intent": "notes_project", "text": "Build a journal app", "selected": false}
+{"template": "nt_train_05", "intent": "notes_project", "text": "Please build a journal app", "selected": false}
+{"template": "nt_train_05", "intent": "notes_project", "text": "Can you build a journal app?", "selected": false}
+{"template": "nt_train_06", "intent": "notes_project", "text": "Generate a documents project", "selected": false}
+{"template": "nt_train_06", "intent": "notes_project", "text": "Please generate a documents project", "selected": false}
+{"template": "nt_train_06", "intent": "notes_project", "text": "Can you generate a documents project?", "selected": false}
+{"template": "nt_train_07", "intent": "notes_project", "text": "Make a memo organizer", "selected": false}
+{"template": "nt_train_07", "intent": "notes_project", "text": "Please make a memo organizer", "selected": false}
+{"template": "nt_train_07", "intent": "notes_project", "text": "Can you make a memo organizer?", "selected": false}
+{"template": "nt_train_08", "intent": "notes_project", "text": "Create a notebook app", "selected": false}
+{"template": "nt_train_08", "intent": "notes_project", "text": "Please create a notebook app", "selected": false}
+{"template": "nt_train_08", "intent": "notes_project", "text": "Can you create a notebook app?", "selected": false}
+{"template": "nt_train_09", "intent": "notes_project", "text": "Build a notepad application", "selected": false}
+{"template": "nt_train_09", "intent": "notes_project", "text": "Please build a notepad application", "selected": false}
+{"template": "nt_train_09", "intent": "notes_project", "text": "Can you build a notepad application?", "selected": false}
+{"template": "nt_train_10", "intent": "notes_project", "text": "Create a diary app", "selected": false}
+{"template": "nt_train_10", "intent": "notes_project", "text": "Please create a diary app", "selected": false}
+{"template": "nt_train_10", "intent": "notes_project", "text": "Can you create a diary app?", "selected": false}
+{"template": "en_train_01", "intent": "energy_project", "text": "Build an energy calculator", "selected": false}
+{"template": "en_train_01", "intent": "energy_project", "text": "Please build an energy calculator", "selected": false}
+{"template": "en_train_01", "intent": "energy_project", "text": "Can you build an energy calculator?", "selected": false}
+{"template": "en_train_02", "intent": "energy_project", "text": "Create an energy usage calculator", "selected": false}
+{"template": "en_train_02", "intent": "energy_project", "text": "Please create an energy usage calculator", "selected": false}
+{"template": "en_train_02", "intent": "energy_project", "text": "Can you create an energy usage calculator?", "selected": false}
+{"template": "en_train_03", "intent": "energy_project", "text": "Plan an energy calculator project", "selected": false}
+{"template": "en_train_03", "intent": "energy_project", "text": "Please plan an energy calculator project", "selected": false}
+{"template": "en_train_03", "intent": "energy_project", "text": "Can you plan an energy calculator project?", "selected": false}
+{"template": "en_train_04", "intent": "energy_project", "text": "Generate an electricity bill calculator", "selected": false}
+{"template": "en_train_04", "intent": "energy_project", "text": "Please generate an electricity bill calculator", "selected": false}
+{"template": "en_train_04", "intent": "energy_project", "text": "Can you generate an electricity bill calculator?", "selected": false}
+{"template": "en_train_05", "intent": "energy_project", "text": "Make a power consumption calculator", "selected": false}
+{"template": "en_train_05", "intent": "energy_project", "text": "Please make a power consumption calculator", "selected": false}
+{"template": "en_train_05", "intent": "energy_project", "text": "Can you make a power consumption calculator?", "selected": false}
+{"template": "en_train_06", "intent": "energy_project", "text": "Scaffold an energy cost estimator", "selected": false}
+{"template": "en_train_06", "intent": "energy_project", "text": "Please scaffold an energy cost estimator", "selected": false}
+{"template": "en_train_06", "intent": "energy_project", "text": "Can you scaffold an energy cost estimator?", "selected": false}
+{"template": "en_train_07", "intent": "energy_project", "text": "Build an electricity usage template", "selected": false}
+{"template": "en_train_07", "intent": "energy_project", "text": "Please build an electricity usage template", "selected": false}
+{"template": "en_train_07", "intent": "energy_project", "text": "Can you build an electricity usage template?", "selected": false}
+{"template": "en_train_08", "intent": "energy_project", "text": "Make a power bill calculator", "selected": false}
+{"template": "en_train_08", "intent": "energy_project", "text": "Please make a power bill calculator", "selected": false}
+{"template": "en_train_08", "intent": "energy_project", "text": "Can you make a power bill calculator?", "selected": false}
+{"template": "en_train_09", "intent": "energy_project", "text": "Create a kilowatt hour calculator", "selected": false}
+{"template": "en_train_09", "intent": "energy_project", "text": "Please create a kilowatt hour calculator", "selected": false}
+{"template": "en_train_09", "intent": "energy_project", "text": "Can you create a kilowatt hour calculator?", "selected": false}
+{"template": "en_train_10", "intent": "energy_project", "text": "Design an energy consumption estimator", "selected": false}
+{"template": "en_train_10", "intent": "energy_project", "text": "Please design an energy consumption estimator", "selected": false}
+{"template": "en_train_10", "intent": "energy_project", "text": "Can you design an energy consumption estimator?", "selected": false}
+{"template": "fa_train_01", "intent": "factory_project", "text": "Build a manufacturing calculator", "selected": false}
+{"template": "fa_train_01", "intent": "factory_project", "text": "Please build a manufacturing calculator", "selected": false}
+{"template": "fa_train_01", "intent": "factory_project", "text": "Can you build a manufacturing calculator?", "selected": false}
+{"template": "fa_train_02", "intent": "factory_project", "text": "Create a factory output calculator", "selected": false}
+{"template": "fa_train_02", "intent": "factory_project", "text": "Please create a factory output calculator", "selected": false}
+{"template": "fa_train_02", "intent": "factory_project", "text": "Can you create a factory output calculator?", "selected": false}
+{"template": "fa_train_03", "intent": "factory_project", "text": "Plan a manufacturing template", "selected": false}
+{"template": "fa_train_03", "intent": "factory_project", "text": "Please plan a manufacturing template", "selected": false}
+{"template": "fa_train_03", "intent": "factory_project", "text": "Can you plan a manufacturing template?", "selected": false}
+{"template": "fa_train_04", "intent": "factory_project", "text": "Make a factory production calculator", "selected": false}
+{"template": "fa_train_04", "intent": "factory_project", "text": "Please make a factory production calculator", "selected": false}
+{"template": "fa_train_04", "intent": "factory_project", "text": "Can you make a factory production calculator?", "selected": false}
+{"template": "fa_train_05", "intent": "factory_project", "text": "Generate a plant output estimator", "selected": false}
+{"template": "fa_train_05", "intent": "factory_project", "text": "Please generate a plant output estimator", "selected": false}
+{"template": "fa_train_05", "intent": "factory_project", "text": "Can you generate a plant output estimator?", "selected": false}
+{"template": "fa_train_06", "intent": "factory_project", "text": "Scaffold a manufacturing batch calculator", "selected": false}
+{"template": "fa_train_06", "intent": "factory_project", "text": "Please scaffold a manufacturing batch calculator", "selected": false}
+{"template": "fa_train_06", "intent": "factory_project", "text": "Can you scaffold a manufacturing batch calculator?", "selected": false}
+{"template": "fa_train_07", "intent": "factory_project", "text": "Build a production line calculator", "selected": false}
+{"template": "fa_train_07", "intent": "factory_project", "text": "Please build a production line calculator", "selected": false}
+{"template": "fa_train_07", "intent": "factory_project", "text": "Can you build a production line calculator?", "selected": false}
+{"template": "fa_train_08", "intent": "factory_project", "text": "Create a factory yield calculator", "selected": false}
+{"template": "fa_train_08", "intent": "factory_project", "text": "Please create a factory yield calculator", "selected": false}
+{"template": "fa_train_08", "intent": "factory_project", "text": "Can you create a factory yield calculator?", "selected": false}
+{"template": "fa_train_09", "intent": "factory_project", "text": "Design a manufacturing cost estimator", "selected": false}
+{"template": "fa_train_09", "intent": "factory_project", "text": "Please design a manufacturing cost estimator", "selected": false}
+{"template": "fa_train_09", "intent": "factory_project", "text": "Can you design a manufacturing cost estimator?", "selected": false}
+{"template": "fa_train_10", "intent": "factory_project", "text": "Make a plant production template", "selected": false}
+{"template": "fa_train_10", "intent": "factory_project", "text": "Please make a plant production template", "selected": false}
+{"template": "fa_train_10", "intent": "factory_project", "text": "Can you make a plant production template?", "selected": false}
+{"template": "propose_train_01", "intent": "tool_proposal", "text": "Propose a new tool for pressure 4 and volume 7.", "selected": false}
+{"template": "propose_train_01", "intent": "tool_proposal", "text": "Propose a new tool for voltage 9 and current 12.", "selected": false}
+{"template": "propose_train_01", "intent": "tool_proposal", "text": "Propose a new tool for calories 14 and servings 17.", "selected": false}
+{"template": "propose_train_02", "intent": "tool_proposal", "text": "I need a new formula for salary 4 and commission 7.", "selected": false}
+{"template": "propose_train_02", "intent": "tool_proposal", "text": "I need a new formula for tax_rate 9 and income 12.", "selected": false}
+{"template": "propose_train_02", "intent": "tool_proposal", "text": "I need a new formula for discount_rate 14 and list_price 17.", "selected": false}
+{"template": "propose_train_03", "intent": "tool_proposal", "text": "Record a tool proposal for rating 4 and weight 7.", "selected": false}
+{"template": "propose_train_03", "intent": "tool_proposal", "text": "Record a tool proposal for speed_limit 9 and fine 12.", "selected": false}
+{"template": "propose_train_03", "intent": "tool_proposal", "text": "Record a tool proposal for dosage 14 and weight_kg 17.", "selected": false}
+{"template": "propose_train_04", "intent": "tool_proposal", "text": "Create a capability contract for hours_worked 4 and hourly_rate 7.", "selected": false}
+{"template": "propose_train_04", "intent": "tool_proposal", "text": "Create a capability contract for pressure 9 and volume 12.", "selected": false}
+{"template": "propose_train_04", "intent": "tool_proposal", "text": "Create a capability contract for voltage 14 and current 17.", "selected": false}
+{"template": "propose_train_05", "intent": "tool_proposal", "text": "I want a skill for calories 4 and servings 7.", "selected": false}
+{"template": "propose_train_05", "intent": "tool_proposal", "text": "I want a skill for salary 9 and commission 12.", "selected": false}
+{"template": "propose_train_05", "intent": "tool_proposal", "text": "I want a skill for tax_rate 14 and income 17.", "selected": false}
+{"template": "propose_train_06", "intent": "tool_proposal", "text": "Register a new tool for discount_rate 4 and list_price 7.", "selected": false}
+{"template": "propose_train_06", "intent": "tool_proposal", "text": "Register a new tool for rating 9 and weight 12.", "selected": false}
+{"template": "propose_train_06", "intent": "tool_proposal", "text": "Register a new tool for speed_limit 14 and fine 17.", "selected": false}
+{"template": "propose_train_07", "intent": "tool_proposal", "text": "Store a tool contract for dosage 4 and weight_kg 7.", "selected": false}
+{"template": "propose_train_07", "intent": "tool_proposal", "text": "Store a tool contract for hours_worked 9 and hourly_rate 12.", "selected": false}
+{"template": "propose_train_07", "intent": "tool_proposal", "text": "Store a tool contract for pressure 14 and volume 17.", "selected": false}
+{"template": "propose_train_08", "intent": "tool_proposal", "text": "Draft a non-executable tool proposal for voltage 4 and current 7.", "selected": false}
+{"template": "propose_train_08", "intent": "tool_proposal", "text": "Draft a non-executable tool proposal for calories 9 and servings 12.", "selected": false}
+{"template": "propose_train_08", "intent": "tool_proposal", "text": "Draft a non-executable tool proposal for salary 14 and commission 17.", "selected": false}
+{"template": "propose_train_09", "intent": "tool_proposal", "text": "I need a new tool to handle tax_rate 4 and income 7.", "selected": false}
+{"template": "propose_train_09", "intent": "tool_proposal", "text": "I need a new tool to handle discount_rate 9 and list_price 12.", "selected": false}
+{"template": "propose_train_09", "intent": "tool_proposal", "text": "I need a new tool to handle rating 14 and weight 17.", "selected": false}
+{"template": "propose_train_10", "intent": "tool_proposal", "text": "Request a new skill that computes speed_limit 4 and fine 7.", "selected": false}
+{"template": "propose_train_10", "intent": "tool_proposal", "text": "Request a new skill that computes dosage 9 and weight_kg 12.", "selected": false}
+{"template": "propose_train_10", "intent": "tool_proposal", "text": "Request a new skill that computes hours_worked 14 and hourly_rate 17.", "selected": false}
+{"template": "help_train_01", "intent": "help", "text": "What is the capital of France?", "selected": false}
+{"template": "help_train_02", "intent": "help", "text": "How do I bake bread?", "selected": false}
+{"template": "help_train_03", "intent": "help", "text": "Tell me a joke about dogs.", "selected": false}
+{"template": "help_train_04", "intent": "help", "text": "Who painted the Mona Lisa?", "selected": false}
+{"template": "help_train_05", "intent": "help", "text": "Explain gravity in simple terms.", "selected": false}
+{"template": "help_train_06", "intent": "help", "text": "Write a short poem about rain.", "selected": false}
+{"template": "help_train_07", "intent": "help", "text": "What is the weather like in Paris?", "selected": false}
+{"template": "help_train_08", "intent": "help", "text": "Recommend a book about history.", "selected": false}
+{"template": "help_train_09", "intent": "help", "text": "How far is London from Paris?", "selected": false}
+{"template": "help_train_10", "intent": "help", "text": "What time is it in Tokyo?", "selected": false}
+{"template": "help_train_11", "intent": "help", "text": "Define photosynthesis.", "selected": false}
+{"template": "help_train_12", "intent": "help", "text": "Hello there", "selected": false}
+{"template": "help_train_13", "intent": "help", "text": "Hi, how are you?", "selected": false}
+{"template": "help_train_14", "intent": "help", "text": "What can you do?", "selected": false}
+{"template": "help_train_15", "intent": "help", "text": "Help me plan a birthday party.", "selected": false}
+{"template": "help_train_16", "intent": "help", "text": "Give me a recipe for cookies.", "selected": false}
+{"template": "help_train_17", "intent": "help", "text": "Translate good morning into Spanish.", "selected": false}
+{"template": "help_train_18", "intent": "help", "text": "Who won the World Cup?", "selected": false}
+{"template": "help_train_19", "intent": "help", "text": "How tall is Mount Everest?", "selected": false}
+{"template": "help_train_20", "intent": "help", "text": "What is the meaning of life?", "selected": false}
+{"template": "help_train_21", "intent": "help", "text": "Explain how solar panels store energy.", "selected": false}
+{"template": "help_train_22", "intent": "help", "text": "What events led to World War I?", "selected": false}
+{"template": "help_train_23", "intent": "help", "text": "Explain how database connectors work.", "selected": false}
+{"template": "help_train_24", "intent": "help", "text": "What is a good note-taking strategy for students?", "selected": false}
+{"template": "help_train_25", "intent": "help", "text": "How do factories reduce emissions?", "selected": false}
+{"template": "help_train_26", "intent": "help", "text": "What providers offer cloud storage?", "selected": false}
+{"template": "help_train_27", "intent": "help", "text": "Explain how manufacturers plan production.", "selected": false}
+{"template": "help_train_28", "intent": "help", "text": "How does a calculator work?", "selected": false}
+{"template": "help_train_29", "intent": "help", "text": "Can you explain Python decorators?", "selected": false}
+{"template": "help_train_30", "intent": "help", "text": "What is a document database?", "selected": false}

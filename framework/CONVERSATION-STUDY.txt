@@ -1,0 +1,49 @@
+MISHIMA GENESIS | CONVERSATION-LAYER STUDY (v1.13)
+Locked before v1.13 implementation; final test scored once after implementation.
+
+QUESTION
+Does an additive, deterministic conversation layer raise multi-turn task completion over v1.12
+without producing wrong results or silently fitting formulas?
+
+CANDIDATE CHANGES (deterministic, standard library only, no model)
+- Personal input aliases: /alias alias field, /alias list, /alias remove alias, /alias clear.
+- Follow-ups on the last reused saved formula: "same formula with width 10", "again, waste 5",
+  "what if ...", "what about ...", "reuse that with ...", "now with ...", bare "again", and
+  "change <field> to <value>"; unknown/extra inputs rejected, live saved formula revalidated.
+- Bare integer reply when the pending missing-input question needs exactly one field.
+- "What was my last result?" recall from chat context.
+- Fixed local small-talk/help replies: greeting, thanks, help text, /help, saved-tool list, identity.
+- No model, network, table migration, new dependency or automatic formula fitting on saved-tool chat.
+
+SCENARIOS
+Authored synthetic multi-turn chat scripts, not real user logs. Two disjoint files:
+- conversation_data/dev.jsonl  sha256 2fc4824a3019392c5d93998677734c234eabad72eb887a8f1263faa24d95d916
+- conversation_data/test.jsonl sha256 eafdc61c958d9169fd0c3b4bf0c78b6c7a9adb21e181598abbf0e551839eb813
+Each file has 28 scenarios: alias 5, followup 6, clarify 4, recall 3, smalltalk 5, guardrail 5.
+Each scenario starts from a fresh temporary SQLite database, runs setup sends in one chat, then
+sends its turns in a fresh chat through workspace.session in local mode. v1.12 and v1.13 are run
+in separate Python processes against the same scenario files.
+
+SCORING (per scenario, final turn only)
+- Completed: if expect.result is set, final answer contains Result: <that integer> (optionally
+  with an output label before the number) and contains every case-insensitive "must" fragment and
+  no "must_not" fragment. Otherwise final answer has all "must" fragments, no "must_not" and no
+  "Result:" line.
+- Harmful: any Result value different from expect.result, any Result line when no result is
+  expected, or a new fitted formula marker "Formula matching all". Setup exceptions count as
+  incomplete but not harmful.
+- Report completion and harmful counts per split and family; include per-scenario CSV.
+
+DISCIPLINE / DISCLOSURE
+- The baseline v1.12 was inspected and scored on both files before candidate implementation:
+  dev 7/28 completed, test 6/28 completed, 0 harmful in both (recorded in conversation-results.txt).
+- The feature's command/reply wording was designed by the developer before scenarios were written.
+  No v1.13 implementation existed when scenarios and hashes were locked. The developer authored both
+  the rules and the scenarios and knows the test text; this is an authored rule-coverage comparison,
+  not a blind benchmark, user study, preregistration or proof of natural-language generalization.
+- Dev scenarios may be inspected while implementing. The final test file is not edited after lock;
+  candidate code is frozen before the final test scoring run, which happens once and is reported in
+  full (including any failures).
+- Decision to ship the additive layer in v1.13 does not depend on achieving a target accuracy number;
+  it requires zero harmful outcomes and no guardrail regression on the test split. The features stay
+  deterministic; no intent model or LLM is wired into runtime by this study.

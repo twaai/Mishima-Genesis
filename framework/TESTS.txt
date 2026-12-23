@@ -1,0 +1,95 @@
+test_ambiguous (test_auto.Composition.test_ambiguous) ... ok
+test_cycle (test_auto.Composition.test_cycle) ... ok
+test_duplicate (test_auto.Composition.test_duplicate) ... ok
+test_labels (test_auto.Composition.test_labels) ... ok
+test_missing (test_auto.Composition.test_missing) ... ok
+test_call (test_cli.Checks.test_call) ... ok
+test_demo (test_cli.Checks.test_demo) ... ok
+test_escape (test_cli.Checks.test_escape) ... ok
+test_stub (test_cli.Checks.test_stub) ... ok
+test_syntax (test_cli.Checks.test_syntax) ... ok
+test_data_separation (test_dashboard.Dashboard.test_data_separation) ... ok
+test_no_gain (test_dashboard.Dashboard.test_no_gain) ... ok
+test_origin (test_dashboard.Dashboard.test_origin) ... ok
+test_other_domains (test_dashboard.Dashboard.test_other_domains) ... ok
+test_pages (test_dashboard.Dashboard.test_pages) ... ok
+test_persistence_and_rollback (test_dashboard.Dashboard.test_persistence_and_rollback) ... ok
+test_regression (test_dashboard.Dashboard.test_regression) ... ok
+test_stale (test_dashboard.Dashboard.test_stale) ... ok
+test_identical_results (test_experience.ExperienceTests.test_identical_results) ... ok
+test_optin (test_experience.ExperienceTests.test_optin) ... ok
+test_rejection (test_experience.ExperienceTests.test_rejection) ... ok
+test_restart (test_experience.ExperienceTests.test_restart) ... ok
+test_reuse (test_experience.ExperienceTests.test_reuse) ... ok
+test_undo (test_experience.ExperienceTests.test_undo) ... ok
+test_abstain (test_feedback.FeedbackTests.test_abstain) ... ok
+test_fallback (test_feedback.FeedbackTests.test_fallback) ... ok
+test_overlap (test_feedback.FeedbackTests.test_overlap) ... ok
+test_phrase (test_feedback.FeedbackTests.test_phrase) ... ok
+test_preserve (test_feedback.FeedbackTests.test_preserve) ... ok
+test_unknown (test_feedback.FeedbackTests.test_unknown) ... ok
+test_ambiguity (test_learning.Learning.test_ambiguity) ... ok
+test_bad_inputs (test_learning.Learning.test_bad_inputs) ... ok
+test_cycle (test_learning.Learning.test_cycle) ... ok
+test_preserve (test_learning.Learning.test_preserve) ... ok
+test_preview (test_learning.Learning.test_preview) ... ok
+test_square (test_learning.Learning.test_square) ... ok
+test_cycle (test_planning.Planning.test_cycle) ... ok
+test_missing (test_planning.Planning.test_missing) ... ok
+test_stages (test_planning.Planning.test_stages) ... ok
+test_hidden_regression (test_retention.SafetyChecks.test_hidden_regression) ... ok
+test_negative_resolution (test_retention.SafetyChecks.test_negative_resolution) ... ok
+test_reserved_is_never_trained (test_retention.SafetyChecks.test_reserved_is_never_trained) ... ok
+test_conflict (test_text.TextTests.test_conflict) ... ok
+test_duplicate (test_text.TextTests.test_duplicate) ... ok
+test_no_guess (test_text.TextTests.test_no_guess) ... ok
+test_refuse_ambiguous (test_text.TextTests.test_refuse_ambiguous) ... ok
+test_reordered (test_text.TextTests.test_reordered) ... ok
+test_variable (test_text.TextTests.test_variable) ... ok
+test_duplicate (test_transfer.TransferTests.test_duplicate) ... ok
+test_formula (test_transfer.TransferTests.test_formula) ... ok
+test_http (test_transfer.TransferTests.test_http) ... ok
+test_no_unique_answer (test_transfer.TransferTests.test_no_unique_answer) ... ok
+test_wrong_fit (test_transfer.TransferTests.test_wrong_fit) ... ok
+test_ambiguous (test_workspace.WorkspaceTests.test_ambiguous) ... ok
+test_calculator (test_workspace.WorkspaceTests.test_calculator) ... ok
+test_connector (test_workspace.WorkspaceTests.test_connector) ... ok
+test_event (test_workspace.WorkspaceTests.test_event) ... ok
+test_notes (test_workspace.WorkspaceTests.test_notes) ... ok
+test_provider (test_workspace.WorkspaceTests.test_provider) ... ok
+test_transfer (test_workspace.WorkspaceTests.test_transfer) ... ok
+test_unknown (test_workspace.WorkspaceTests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 61 tests in 10.535s
+
+OK
+
+test_http (test_app.Tests.test_http) ... 127.0.0.1 - - [23/Dec/2026 13:12:35] "GET / HTTP/1.1" 200 -
+ok
+test_isolation (test_app.Tests.test_isolation) ... 127.0.0.1 - - [23/Dec/2026 13:12:35] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 13:12:35] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+ok
+test_model (test_app.Tests.test_model) ... 127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+ok
+test_origin (test_app.Tests.test_origin) ... 127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 403 -
+ok
+test_persistent (test_app.Tests.test_persistent) ... 127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+ok
+test_plugin (test_app.Tests.test_plugin) ... 127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+ok
+test_remove (test_app.Tests.test_remove) ... 127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+ok
+test_unknown (test_app.Tests.test_unknown) ... 127.0.0.1 - - [23/Dec/2026 13:12:36] "POST /api HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.178s
+
+OK

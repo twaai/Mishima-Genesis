@@ -1,0 +1,12 @@
+{"text": "case ab-100 ; write to ANN@Example.org ; please check invoice", "target": {"ticket": "AB-100", "email": "ann@example.org", "queue": "Billing"}}
+{"text": "write to ANN@Example.org ; please check login ; case ab-101", "target": {"ticket": "AB-101", "email": "ann@example.org", "queue": "Accounts"}}
+{"text": "please check parcel ; case ab-102 ; write to ANN@Example.org", "target": {"ticket": "AB-102", "email": "ann@example.org", "queue": "Delivery"}}
+{"text": "case tK-103 ; write to boB@Example.org ; invoice issue", "target": {"ticket": "TK-103", "email": "bob@example.org", "queue": "Billing"}}
+{"text": "write to boB@Example.org ; login issue ; case tK-104", "target": {"ticket": "TK-104", "email": "bob@example.org", "queue": "Accounts"}}
+{"text": "parcel issue ; case tK-105 ; write to boB@Example.org", "target": {"ticket": "TK-105", "email": "bob@example.org", "queue": "Delivery"}}
+{"text": "case Rs-106 ; write to cARL@Example.org ; where is the invoice", "target": {"ticket": "RS-106", "email": "carl@example.org", "queue": "Billing"}}
+{"text": "write to cARL@Example.org ; where is the login ; case Rs-107", "target": {"ticket": "RS-107", "email": "carl@example.org", "queue": "Accounts"}}
+{"text": "where is the parcel ; case Rs-108 ; write to cARL@Example.org", "target": {"ticket": "RS-108", "email": "carl@example.org", "queue": "Delivery"}}
+{"text": "case xy-109 ; write to Dan@Example.org ; invoice today", "target": {"ticket": "XY-109", "email": "dan@example.org", "queue": "Billing"}}
+{"text": "write to Dan@Example.org ; login today ; case xy-110", "target": {"ticket": "XY-110", "email": "dan@example.org", "queue": "Accounts"}}
+{"text": "parcel today ; case xy-111 ; write to Dan@Example.org", "target": {"ticket": "XY-111", "email": "dan@example.org", "queue": "Delivery"}}

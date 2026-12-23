@@ -1,0 +1,27 @@
+{"text": "My bill looks strange", "label": "Billing"}
+{"text": "Explain this bill", "label": "Billing"}
+{"text": "Fix bill please", "label": "Billing"}
+{"text": "This charge seems wrong", "label": "Billing"}
+{"text": "Unexpected charge yesterday", "label": "Billing"}
+{"text": "Question about a charge", "label": "Billing"}
+{"text": "An incorrect payment", "label": "Billing"}
+{"text": "Payment failed again", "label": "Billing"}
+{"text": "Review payment details", "label": "Billing"}
+{"text": "Shipment hasn't arrived", "label": "Delivery"}
+{"text": "Delayed shipment today", "label": "Delivery"}
+{"text": "Find my shipment", "label": "Delivery"}
+{"text": "Track my package", "label": "Delivery"}
+{"text": "The package was crushed", "label": "Delivery"}
+{"text": "Missing package yesterday", "label": "Delivery"}
+{"text": "Tracking says returned", "label": "Delivery"}
+{"text": "Where is tracking", "label": "Delivery"}
+{"text": "Explain tracking please", "label": "Delivery"}
+{"text": "I cannot sign in", "label": "Accounts"}
+{"text": "Help me sign in", "label": "Accounts"}
+{"text": "Sign in failed", "label": "Accounts"}
+{"text": "Reset my password", "label": "Accounts"}
+{"text": "Forgot password yesterday", "label": "Accounts"}
+{"text": "The password seems wrong", "label": "Accounts"}
+{"text": "Account locked again", "label": "Accounts"}
+{"text": "Unlock account please", "label": "Accounts"}
+{"text": "Review account details", "label": "Accounts"}

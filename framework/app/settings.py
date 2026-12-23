@@ -1,0 +1,1 @@
+WORKSPACES = ['Customer support', 'Engineering']

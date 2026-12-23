@@ -1,0 +1,17 @@
+Billing -> Accounts -> Delivery : 3 approvals; 18/18 cumulative probes; rollback passed
+Billing -> Delivery -> Accounts : 3 approvals; 18/18 cumulative probes; rollback passed
+Accounts -> Billing -> Delivery : 3 approvals; 18/18 cumulative probes; rollback passed
+Accounts -> Delivery -> Billing : 3 approvals; 18/18 cumulative probes; rollback passed
+Delivery -> Billing -> Accounts : 3 approvals; 18/18 cumulative probes; rollback passed
+Delivery -> Accounts -> Billing : 3 approvals; 18/18 cumulative probes; rollback passed
+single keyword {'matched': 25000, 'unexpected_review': 0, 'wrong_team': 0}
+two conflicting cues {'matched': 25000, 'unexpected_review': 0, 'wrong_team': 0}
+no known cue {'matched': 25000, 'unexpected_review': 0, 'wrong_team': 0}
+negated issue {'matched': 25000, 'unexpected_review': 0, 'wrong_team': 0}
+Separate hand-written cases:
+{'correct': 7, 'review': 4, 'wrong': 1}
+I forgot the passcode to check a surcharge => review expected Accounts
+Help me with my access code => review expected Accounts
+Where is the truck? => review expected Delivery
+Someone added an extra handling fee => review expected Billing
+Dispute the amount on a freight receipt => Delivery expected Billing

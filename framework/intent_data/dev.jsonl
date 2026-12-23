@@ -1,0 +1,100 @@
+{"template": "fit_dev_01", "intent": "fit_formula", "text": "Work out the formula from these examples:\ndepth,width,target\n1,2,2\n3,4,12\n5,6,30\n7,2,14", "selected": false}
+{"template": "fit_dev_02", "intent": "fit_formula", "text": "Train a formula on this labeled data:\nm,n,target\n5,2,7\n6,1,7\n9,4,13\n3,8,11", "selected": false}
+{"template": "fit_dev_03", "intent": "fit_formula", "text": "Fit a rule to the attached labeled rows:\nprice,count,target\n3,4,12\n6,2,12\n5,5,25\n8,3,24", "selected": false}
+{"template": "fit_dev_04", "intent": "fit_formula", "text": "Learn what calculation produces the target values:\nhours,power,target\n2,5,10\n4,3,12\n6,2,12\n1,8,8", "selected": false}
+{"template": "fit_dev_05", "intent": "fit_formula", "text": "Infer a formula from this small training table:\nlength,height,target\n4,3,12\n5,2,10\n7,4,28\n6,5,30", "selected": false}
+{"template": "fit_dev_06", "intent": "fit_formula", "text": "Find the formula that explains these target values:\ndepth,width,target\n1,2,2\n3,4,12\n5,6,30\n7,2,14", "selected": false}
+{"template": "fit_dev_07", "intent": "fit_formula", "text": "Derive a rule from the sample CSV below:\nm,n,target\n5,2,7\n6,1,7\n9,4,13\n3,8,11", "selected": false}
+{"template": "fit_dev_08", "intent": "fit_formula", "text": "Determine the formula matching the target column:\nprice,count,target\n3,4,12\n6,2,12\n5,5,25\n8,3,24", "selected": false}
+{"template": "fit_dev_09", "intent": "fit_formula", "text": "Study these examples and infer the relation:\nhours,power,target\n2,5,10\n4,3,12\n6,2,12\n1,8,8", "selected": false}
+{"template": "fit_dev_10", "intent": "fit_formula", "text": "Build a formula from these labeled examples:\nlength,height,target\n4,3,12\n5,2,10\n7,4,28\n6,5,30", "selected": false}
+{"template": "saved_dev_01", "intent": "saved_calc", "text": "Use my saved tool when length=10, width=3, thickness=2.", "selected": false}
+{"template": "saved_dev_02", "intent": "saved_calc", "text": "Calculate the output for price: 7, units: 2, refund: 6.", "selected": false}
+{"template": "saved_dev_03", "intent": "saved_calc", "text": "Work out the result from the saved formula for depth 15, radius 4, height 9.", "selected": false}
+{"template": "saved_dev_04", "intent": "saved_calc", "text": "Apply the saved tool to distance is 3, speed is 11, delay is 8.", "selected": false}
+{"template": "saved_dev_05", "intent": "saved_calc", "text": "Using hours=6, power=7, offset=4, what does the saved formula give?", "selected": false}
+{"template": "saved_dev_06", "intent": "saved_calc", "text": "Get the output from the saved formula using length: 9, width: 2, thickness: 5.", "selected": false}
+{"template": "saved_dev_07", "intent": "saved_calc", "text": "Run the saved formula on price 14, units 6, refund 3.", "selected": false}
+{"template": "saved_dev_08", "intent": "saved_calc", "text": "Evaluate the saved tool for depth is 12, radius is 9, height is 7.", "selected": false}
+{"template": "saved_dev_09", "intent": "saved_calc", "text": "What do I get from the saved formula with distance=4, speed=6, delay=5?", "selected": false}
+{"template": "saved_dev_10", "intent": "saved_calc", "text": "Compute the saved result using hours: 8, power: 5, offset: 3.", "selected": false}
+{"template": "export_dev_01", "intent": "export_code", "text": "Export the tool as a runnable Python module.", "selected": true}
+{"template": "export_dev_02", "intent": "export_code", "text": "Wrap this into a package I can download.", "selected": true}
+{"template": "export_dev_03", "intent": "export_code", "text": "Convert this saved tool into python code.", "selected": true}
+{"template": "export_dev_04", "intent": "export_code", "text": "Package the saved formula for download.", "selected": true}
+{"template": "export_dev_05", "intent": "export_code", "text": "Turn the saved formula into a downloadable python project.", "selected": true}
+{"template": "export_dev_06", "intent": "export_code", "text": "Give me a zip of this calculator module.", "selected": true}
+{"template": "export_dev_07", "intent": "export_code", "text": "Build a python package from the saved tool.", "selected": true}
+{"template": "export_dev_08", "intent": "export_code", "text": "Download the saved tool as python source.", "selected": true}
+{"template": "export_dev_09", "intent": "export_code", "text": "Create a downloadable code package for this formula.", "selected": true}
+{"template": "export_dev_10", "intent": "export_code", "text": "Export the calculator with python tests.", "selected": true}
+{"template": "ev_dev_01", "intent": "events_project", "text": "Plan an event-driven service", "selected": false}
+{"template": "ev_dev_02", "intent": "events_project", "text": "Build a pub/sub pipeline", "selected": false}
+{"template": "ev_dev_03", "intent": "events_project", "text": "Create an event messaging backend", "selected": false}
+{"template": "ev_dev_04", "intent": "events_project", "text": "Design a publish/subscribe framework", "selected": false}
+{"template": "ev_dev_05", "intent": "events_project", "text": "Scaffold an events API project", "selected": false}
+{"template": "ev_dev_06", "intent": "events_project", "text": "Generate an event framework starter", "selected": false}
+{"template": "ev_dev_07", "intent": "events_project", "text": "Make a pub/sub module", "selected": false}
+{"template": "ev_dev_08", "intent": "events_project", "text": "Prepare an event-driven application", "selected": false}
+{"template": "ev_dev_09", "intent": "events_project", "text": "Assemble a message bus backend", "selected": false}
+{"template": "ev_dev_10", "intent": "events_project", "text": "Draft an event handling service", "selected": false}
+{"template": "cn_dev_01", "intent": "connector_project", "text": "Build a connector for an AI provider", "selected": false}
+{"template": "cn_dev_02", "intent": "connector_project", "text": "Create an adapter to connect services", "selected": false}
+{"template": "cn_dev_03", "intent": "connector_project", "text": "Plan a provider connector project", "selected": false}
+{"template": "cn_dev_04", "intent": "connector_project", "text": "Make a model provider adapter", "selected": false}
+{"template": "cn_dev_05", "intent": "connector_project", "text": "Generate a connector template for an API", "selected": false}
+{"template": "cn_dev_06", "intent": "connector_project", "text": "Scaffold a provider connector service", "selected": false}
+{"template": "cn_dev_07", "intent": "connector_project", "text": "Assemble a model connector package", "selected": false}
+{"template": "cn_dev_08", "intent": "connector_project", "text": "Design an adapter around an external provider API", "selected": false}
+{"template": "cn_dev_09", "intent": "connector_project", "text": "Build a connector layer for model providers", "selected": false}
+{"template": "cn_dev_10", "intent": "connector_project", "text": "Create a provider bridge module", "selected": false}
+{"template": "nt_dev_01", "intent": "notes_project", "text": "Create a journaling app", "selected": false}
+{"template": "nt_dev_02", "intent": "notes_project", "text": "Build a document store", "selected": false}
+{"template": "nt_dev_03", "intent": "notes_project", "text": "Plan a notes organizer", "selected": false}
+{"template": "nt_dev_04", "intent": "notes_project", "text": "Make a memo manager", "selected": false}
+{"template": "nt_dev_05", "intent": "notes_project", "text": "Design a notebook template", "selected": false}
+{"template": "nt_dev_06", "intent": "notes_project", "text": "Scaffold a document assistant project", "selected": false}
+{"template": "nt_dev_07", "intent": "notes_project", "text": "Build a personal journaling tool", "selected": false}
+{"template": "nt_dev_08", "intent": "notes_project", "text": "Create a notes app template", "selected": false}
+{"template": "nt_dev_09", "intent": "notes_project", "text": "Assemble a memo collection app", "selected": false}
+{"template": "nt_dev_10", "intent": "notes_project", "text": "Generate a diary template", "selected": false}
+{"template": "en_dev_01", "intent": "energy_project", "text": "Create a power usage calculator", "selected": false}
+{"template": "en_dev_02", "intent": "energy_project", "text": "Plan an energy estimator", "selected": false}
+{"template": "en_dev_03", "intent": "energy_project", "text": "Build an electricity calculator", "selected": false}
+{"template": "en_dev_04", "intent": "energy_project", "text": "Design a power cost calculator", "selected": false}
+{"template": "en_dev_05", "intent": "energy_project", "text": "Scaffold a kilowatt hour estimator", "selected": false}
+{"template": "en_dev_06", "intent": "energy_project", "text": "Generate an energy bill template", "selected": false}
+{"template": "en_dev_07", "intent": "energy_project", "text": "Make an energy usage estimator", "selected": false}
+{"template": "en_dev_08", "intent": "energy_project", "text": "Plan an electricity consumption calculator", "selected": false}
+{"template": "en_dev_09", "intent": "energy_project", "text": "Create an electricity bill template", "selected": false}
+{"template": "en_dev_10", "intent": "energy_project", "text": "Build a power cost estimator", "selected": false}
+{"template": "fa_dev_01", "intent": "factory_project", "text": "Create a production calculator", "selected": false}
+{"template": "fa_dev_02", "intent": "factory_project", "text": "Build a manufacturing cost template", "selected": false}
+{"template": "fa_dev_03", "intent": "factory_project", "text": "Plan a factory yield estimator", "selected": false}
+{"template": "fa_dev_04", "intent": "factory_project", "text": "Design a plant output calculator", "selected": false}
+{"template": "fa_dev_05", "intent": "factory_project", "text": "Scaffold a manufacturing production template", "selected": false}
+{"template": "fa_dev_06", "intent": "factory_project", "text": "Generate a factory batch cost calculator", "selected": false}
+{"template": "fa_dev_07", "intent": "factory_project", "text": "Make a production yield estimator", "selected": false}
+{"template": "fa_dev_08", "intent": "factory_project", "text": "Create a plant batch calculator", "selected": false}
+{"template": "fa_dev_09", "intent": "factory_project", "text": "Plan a manufacturing output calculator", "selected": false}
+{"template": "fa_dev_10", "intent": "factory_project", "text": "Build a factory cost template", "selected": false}
+{"template": "propose_dev_01", "intent": "tool_proposal", "text": "Put in a proposal for a calculator that handles depth_m 7 and density 10.", "selected": false}
+{"template": "propose_dev_02", "intent": "tool_proposal", "text": "Add a missing capability for current_a 7 and resistance_ohm 10.", "selected": false}
+{"template": "propose_dev_03", "intent": "tool_proposal", "text": "Store a skill request for principal_x 7 and interest_rate 10.", "selected": false}
+{"template": "propose_dev_04", "intent": "tool_proposal", "text": "Submit a proposal for a new formula covering capacity_l 7 and consumption 10.", "selected": false}
+{"template": "propose_dev_05", "intent": "tool_proposal", "text": "Queue a tool proposal for population 7 and area_km 10.", "selected": false}
+{"template": "propose_dev_06", "intent": "tool_proposal", "text": "I need a capability contract for price_old 7 and discount_pct 10.", "selected": false}
+{"template": "propose_dev_07", "intent": "tool_proposal", "text": "Draft a proposal for a new tool that computes speed_mps 7 and time_s 10.", "selected": false}
+{"template": "propose_dev_08", "intent": "tool_proposal", "text": "Create a new tool contract for width_m 7 and length_m 10.", "selected": false}
+{"template": "propose_dev_09", "intent": "tool_proposal", "text": "Log a missing capability for units_sold 7 and unit_cost 10.", "selected": false}
+{"template": "propose_dev_10", "intent": "tool_proposal", "text": "I want a new calculator that works out calorie_count 7 and portion_size 10.", "selected": false}
+{"template": "help_dev_01", "intent": "help", "text": "What's a good name for a cat?", "selected": false}
+{"template": "help_dev_02", "intent": "help", "text": "Explain the theory of relativity.", "selected": false}
+{"template": "help_dev_03", "intent": "help", "text": "Tell me about ancient Rome.", "selected": false}
+{"template": "help_dev_04", "intent": "help", "text": "How do I brew coffee?", "selected": false}
+{"template": "help_dev_05", "intent": "help", "text": "Recommend a book about astronomy.", "selected": false}
+{"template": "help_dev_06", "intent": "help", "text": "Who invented the telephone?", "selected": false}
+{"template": "help_dev_07", "intent": "help", "text": "Tell me a story about a dragon.", "selected": false}
+{"template": "help_dev_08", "intent": "help", "text": "Explain how electric cars store energy.", "selected": false}
+{"template": "help_dev_09", "intent": "help", "text": "What events happen during mitosis?", "selected": false}
+{"template": "help_dev_10", "intent": "help", "text": "Describe a good note-taking method.", "selected": false}

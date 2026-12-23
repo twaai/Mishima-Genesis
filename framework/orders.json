@@ -1,0 +1,1 @@
+{"name":"Mishima Genesis","template":"routing","fields":["size","fragile"],"default":"Standard","rules":[{"when":{"fragile":"yes"},"queue":"Hand pack","priority":10},{"when":{"size":"large"},"queue":"Oversize","priority":5}]}
