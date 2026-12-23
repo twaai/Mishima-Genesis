@@ -4,11 +4,13 @@ Mishima Genesis is a local-first, deterministic arithmetic workflow engine and c
 
 This repository contains the actual working framework and the evidence behind the paper **Improving Without Forgetting**.
 
+**Read the whitepaper:** [Improving Without Forgetting (PDF)](WHITEPAPER.pdf)
+
 ## What is in this repository
 
+- `WHITEPAPER.pdf` - the current paper. The canonical copy is also published in the [Whitepapers repository](https://github.com/twaai/Whitepapers).
 - `framework/` - the working Mishima Genesis framework used in the experiments. It needs Python 3.12 and uses the standard library only. Its offline tools require no model, network, or API key. Saved formulas, workflows, independent tests, version history, staged repairs, rollback and provenance are stored in a local SQLite database created at runtime.
 - `rsi-proof/` - the autonomous loop harness, the locked generated task stream, archived per-iteration decisions, command logs, experiment reports, and a verifier. It covers the mandatory-audit-gate experiment and the expanded-proposal experiment that broke the ceiling.
-- `docs/Improving-Without-Forgetting-Whitepaper.pdf` - the current paper. The canonical copy is also published in the [Whitepapers repository](https://github.com/twaai/Whitepapers).
 
 ## What the proof shows - and what it does not
 
