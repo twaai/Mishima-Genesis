@@ -1,7 +1,7 @@
 import argparse, ast, json, re, sys
 from pathlib import Path
 from mainland import _safe_prompt_slug
-from onyx import _python_call_issues
+from ast_checks import _python_call_issues
 from quality import check_slot_quality
 
 from graphlib import TopologicalSorter, CycleError
