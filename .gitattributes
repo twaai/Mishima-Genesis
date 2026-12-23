@@ -1,2 +1,4 @@
 * text=auto eol=lf
 *.pdf -text
+rsi-proof/generated_stream.json -text
+rsi-proof/*/archive/** -text
