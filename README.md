@@ -10,13 +10,15 @@ This repository contains the actual working framework and the evidence behind th
 
 - `WHITEPAPER.pdf` - the current paper. The canonical copy is also published in the [Whitepapers repository](https://github.com/twaai/Whitepapers).
 - `framework/` - the working Mishima Genesis framework used in the experiments. It needs Python 3.12 and uses the standard library only. Its offline tools require no model, network, or API key. Saved formulas, workflows, independent tests, version history, staged repairs, rollback and provenance are stored in a local SQLite database created at runtime.
-- `rsi-proof/` - the autonomous loop harness, the locked generated task stream, archived per-iteration decisions, command logs, experiment reports, and a verifier. It covers the mandatory-audit-gate experiment and the expanded-proposal experiment that broke the ceiling.
+- `rsi-proof/` - the autonomous loop harnesses, locked generated task streams, archived per-iteration decisions, command logs, experiment reports, and a verifier. It covers the mandatory-audit-gate experiment, the expanded-proposal experiment that broke the ceiling, and the 20-iteration nested-branch replication across three fresh streams.
 
 ## What the proof shows - and what it does not
 
 On exact integer arithmetic workflows, the expanded-proposal experiment produced 10 autonomous proposals and shipped 9 changes, all of them branches (iterations 1 and 3-10). Generated gate scores moved from 0% to 100% on shipped iterations, the independent holdout passed, and the original 48-task audit battery stayed exactly at its baseline of 13.8462% with zero regressions. No human repair step was used.
 
 The mandatory-audit-gate run with only single-formula overwrites shipped 0 changes. A candidate that solved the generated tasks was rejected because it also regressed 8 original audit tasks.
+
+A follow-up ran 20 iterations on three independent fresh streams (seeds 20261225, 20261226 and 20261227), each with 20 gate and 20 holdout batteries exposed exactly once. Every run shipped 20 nested-branch changes, generated gate and holdout scores reached 100%, the audit battery stayed exactly at 13.8462% on every iteration, and there were zero audit regressions and zero range violations. Across the three seeds: 60 iterations, 60 nested-branch ships, 0 human steps. Router depth stayed at 2; cumulative deeper nesting and branch-dependent target formulas were not tested.
 
 The gate checks:
 
@@ -26,7 +28,7 @@ The gate checks:
 - an independent holdout with no regressions or range violations;
 - the original audit battery at or above baseline with zero per-task regressions.
 
-This is a demonstration on exact arithmetic formulas, not on model weights, natural-language reasoning, open-ended code, or general reasoning self-rewrites. It does not show that RSI has been achieved, and it does not claim that Mishima Genesis will be the project that achieves it. The proposer searches a finite rule-based space, the branch selector is provided by the harness, the audit battery has 48 tasks, and the 20-iteration nested-branch run is prepared but not executed. Read the paper and `rsi-proof/README.md` for the full limits.
+This is a demonstration on exact arithmetic formulas, not on model weights, natural-language reasoning, open-ended code, or general reasoning self-rewrites. It does not show that RSI has been achieved, and it does not claim that Mishima Genesis will be the project that achieves it. The proposer searches a finite rule-based space, the branch selector is provided by the harness, the audit battery has 48 tasks, and the nested runs kept router depth at 2 rather than building deeper cumulative nesting. Read the paper and `rsi-proof/README.md` for the full limits.
 
 ## Run the framework
 
@@ -56,7 +58,7 @@ cd rsi-proof
 python -B verify_evidence.py
 ```
 
-The verifier checks the locked generated stream, every archived diff hash, the framework file manifest, and the headline values in both manifests. It does not need to run Mishima.
+The verifier checks the locked generated streams, every archived diff hash, the framework file manifest, and the headline values in all manifests. It does not need to run Mishima.
 
 To rerun an experiment (it rewrites that experiment's `archive/`, `data/` and `state/` directories, so copy the folder first if you want to keep the archived run):
 
@@ -64,9 +66,10 @@ To rerun an experiment (it rewrites that experiment's `archive/`, `data/` and `s
 cd rsi-proof
 python -B expanded-proposal/expanded_proposal_loop.py
 python -B audit-gate/audit_gated_stream_loop.py
+python -B nested-20/nested_branch_loop.py
 ```
 
-Both scripts default to the local `framework/` folder. Set `MISHIMA_SCRATCH` to another clean copy of the framework if needed.
+All three scripts default to the local `framework/` folder. Set `MISHIMA_SCRATCH` to another clean copy of the framework if needed.
 
 ## Safety and data hygiene
 

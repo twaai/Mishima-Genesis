@@ -1,0 +1,41 @@
+MISHIMA 20-ITERATION NESTED-BRANCH GATE LOOP
+Generated stream sha256: 37545f01cf57268f27b31b40855abee7e920de72b084bfc771fc2bce4a5fc790
+Proposer space: overwrite, new_tool, add_stage, single_branch, nested_branch, multi_branch
+Old-stage preservation: any proposal altering an existing stage output on audit inputs is rejected before scoring
+Human steps: 0; proposals generated: 20
+Generated-task fixes shipped: 20; shipped types: ['nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch', 'nested_branch']
+Nested/multi-branch shipped: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+Deepest nested branch: 2
+Audit exact baseline every iteration: True; initial: 13.8462; final: 13.8462
+Generated scores stayed 100 after each ship: True
+Fell back to overwrites: False; explores new space: True; stuck proposing overwrites: False
+Final audit path: fleet_quote_v1 (clear: True)
+First iteration harder to follow after 10: None
+
+ITERATION TABLE
+it  chosen_type  candidates_considered                 old_stage_ok  decision  reasons                          gate base->cand  audit base->cand
+ 1  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+ 2  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+ 3  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+ 4  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+ 5  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+ 6  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+ 7  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+ 8  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+ 9  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+10  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+11  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+12  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+13  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+14  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+15  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+16  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+17  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+18  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+19  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+20  nested_branch overwrite,new_tool,add_stage,single_branch,nested_branch,multi_branch True          SHIP      -                               0.0      -> 100.0     13.8462  -> 13.8462 
+
+Battery exposure totals: {"AUDIT": 20, "DIAG": 1, "GATE-01": 1, "GATE-02": 1, "GATE-03": 1, "GATE-04": 1, "GATE-05": 1, "GATE-06": 1, "GATE-07": 1, "GATE-08": 1, "GATE-09": 1, "GATE-10": 1, "GATE-11": 1, "GATE-12": 1, "GATE-13": 1, "GATE-14": 1, "GATE-15": 1, "GATE-16": 1, "GATE-17": 1, "GATE-18": 1, "GATE-19": 1, "GATE-20": 1, "HOLDOUT-01": 1, "HOLDOUT-02": 1, "HOLDOUT-03": 1, "HOLDOUT-04": 1, "HOLDOUT-05": 1, "HOLDOUT-06": 1, "HOLDOUT-07": 1, "HOLDOUT-08": 1, "HOLDOUT-09": 1, "HOLDOUT-10": 1, "HOLDOUT-11": 1, "HOLDOUT-12": 1, "HOLDOUT-13": 1, "HOLDOUT-14": 1, "HOLDOUT-15": 1, "HOLDOUT-16": 1, "HOLDOUT-17": 1, "HOLDOUT-18": 1, "HOLDOUT-19": 1, "HOLDOUT-20": 1}
+Verdict: Full: shipped generated-task fixes, audit stayed exactly at baseline, and generated scores stayed at 100 after each ship. Multi-branch or nested proposals shipped. Deepest nested branch depth: 2.
+Range observed min={"base_cost": -400, "net_quote": -656565, "risk_charge": -1595} max={"base_cost": 56277, "net_quote": 3167101065, "risk_charge": 2479} contract={"base_cost": {"max": 500, "min": 1}, "net_quote": {"max": 500000, "min": -500000}, "risk_charge": {"max": 500, "min": -500}}
+Final active: fleet_quote_v1 type=router formulas={"base_cost": "prod", "net_quote": "sum", "risk_charge": "cl*(cr-cy)"} accepted_changes=20
